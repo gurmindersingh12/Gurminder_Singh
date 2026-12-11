@@ -138,8 +138,12 @@
     return Number.parseInt(item?.citations ?? item?.citingPapers?.length, 10) || 0;
   }
 
+  // Use a publication's ID as its directory once the static page is available.
+  const publishedIds = new Set(['2020-ms-thesis']);
+
   function publicationPage(item) {
-    return isSafeURL(item.page) ? escapeHTML(item.page) : '';
+    const path = item.page || (publishedIds.has(item.id) ? `publications/${item.id}/` : '');
+    return isSafeURL(path) ? escapeHTML(path) : '';
   }
 
   function getYears(items) {
