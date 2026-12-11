@@ -135,7 +135,11 @@
   }
 
   function getCitationCount(item) {
-    return Number.parseInt(item?.citations, 10) || 0;
+    return Number.parseInt(item?.citations ?? item?.citingPapers?.length, 10) || 0;
+  }
+
+  function publicationPage(item) {
+    return isSafeURL(item.page) ? escapeHTML(item.page) : '';
   }
 
   function getYears(items) {
@@ -242,6 +246,7 @@
     const tags = inferTags(item, type);
     const year = item.year || 'Year n/a';
     const title = sanitizeHTML(item.title || 'Untitled');
+    const page = publicationPage(item);
     const venueText = venue ? sanitizeHTML(venue) : 'Not listed';
     const authors = truncate(item.authors || 'Authors not listed', 178);
     const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
@@ -251,13 +256,14 @@
         <div class="result-card-top">
           <span class="meta-pill accent">${escapeHTML(year)}</span>
           ${isPublication && citationCount > 0 ? `<span class="meta-pill">${citationCount} citation${citationCount === 1 ? '' : 's'}</span>` : ''}
+          ${!isPublication && citationCount > 0 ? `<span class="meta-pill">Cited by ${citationCount}</span>` : ''}
           ${isConferenceGroup ? `<span class="meta-pill">${item.presentationCount} presentations</span>` : ''}
         </div>
 
         <h3>
-          <button class="title-button" type="button" data-detail-type="${type}" data-detail-index="${item._index}">
-            ${title}
-          </button>
+          ${page
+            ? `<a class="title-button" href="${page}">${title}</a>`
+            : `<button class="title-button" type="button" data-detail-type="${type}" data-detail-index="${item._index}">${title}</button>`}
         </h3>
 
         <p class="card-meta-line"><strong>${venueLabel}:</strong> ${venueText}</p>
@@ -383,6 +389,7 @@
     const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
     const venue = isPublication ? item.journal : item.conference;
     const citationCount = getCitationCount(item);
+    const page = publicationPage(item);
     const presentationList = isConferenceGroup
       ? `<div class="presentation-list"><strong>Presented at:</strong><ul>${item._items.map((entry) => `<li><span>${escapeHTML(entry.year || '')}</span>${sanitizeHTML(entry.conference || 'Not listed')}</li>`).join('')}</ul></div>`
       : '';
@@ -394,14 +401,15 @@
         <div><strong>Authors:</strong> ${sanitizeHTML(item.authors || 'Not listed')}</div>
         <div><strong>${venueLabel}:</strong> ${sanitizeHTML(venue || 'Not listed')}</div>
         ${isConferenceGroup ? `<div><strong>Presentations:</strong> ${item._items.length}</div>` : ''}
-        ${isPublication && citationCount > 0 ? `<div><strong>Citations:</strong> ${citationCount}</div>` : ''}
+        ${citationCount > 0 ? `<div><strong>Citations:</strong> ${citationCount}</div>` : ''}
       </div>
       <div class="dialog-body">
         ${item.abstract ? `<p>${sanitizeHTML(item.abstract)}</p>` : '<p>No abstract text is currently listed for this item.</p>'}
         ${presentationList}
       </div>
       <div class="dialog-actions">
-        ${isSafeURL(item.url) ? `<a class="button button-primary" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Open ${isPublication ? 'publication' : 'abstract'} ↗</a>` : ''}
+        ${page ? `<a class="button button-primary" href="${page}">View publication page</a>` : ''}
+        ${isSafeURL(item.url) ? `<a class="button ${page ? 'button-secondary' : 'button-primary'}" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Open ${isPublication ? 'publication' : 'abstract'} ↗</a>` : ''}
       </div>
     `);
   }

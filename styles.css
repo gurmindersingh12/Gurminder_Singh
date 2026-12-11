@@ -450,6 +450,17 @@ h1 {
   font-size: 1.02rem;
 }
 
+.section-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.section-link:hover,
+.section-link:focus-visible {
+  color: var(--accent-strong);
+}
+
 .with-action {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -700,6 +711,9 @@ h1 {
   line-height: inherit;
   text-align: left;
 }
+
+a.title-button { display: block; }
+.button[hidden] { display: none; }
 
 .title-button:hover,
 .title-button:focus-visible {
