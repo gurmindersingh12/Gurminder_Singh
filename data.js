@@ -297,14 +297,21 @@ const publications = [
   },
   {
     id: "2023-wheat-cultivars",
-    title: "Evaluation of wheat cultivars and germplasm lines for resistance to <i>Pratylenchus neglectus</i> populations collected in North Dakota",
-    authors: "<u><strong>Singh G</strong></u>, KC A, Sandhu KS, Friskop AJ, Liu Z, and Yan GP",
-    journal: "<i>Plant Disease</i> 107:3817–3824",
+    page: "publications/2023-wheat-cultivars/",
+    title: "Evaluation of Wheat Cultivars and Germplasm Lines for Resistance to <i>Pratylenchus neglectus</i> Populations Collected in North Dakota",
+    authors: "<u><strong>Singh G</strong></u>, KC A, Sandhu KS, Friskop AJ, Liu Z, and Yan G",
+    journal: "<i>Plant Disease</i> 107(12)",
     year: 2023,
-    citations: 7,
     url: "https://apsjournals.apsnet.org/doi/abs/10.1094/PDIS-03-23-0590-RE",
     abstract: "<strong>Abstract:</strong> Root-lesion nematode (RLN; <i>Pratylenchus neglectus</i>) is a migratory endoparasite and a major soilborne pathogen that affects wheat (<i>Triticum</i> spp.) production worldwide. Genetic resistance is one of the most economical and effective ways to manage <i>P. neglectus</i> in wheat. This study evaluated 37 local cultivars and germplasm lines in seven greenhouse experiments, including 26 hexaploid wheat, six durum wheat, two synthetic hexaploid wheat, one emmer wheat, and two triticale for <i>P. neglectus</i> resistance from 2016 to 2020. North Dakota field soils infested with two RLN populations (350 to 1,125 nematodes per kilogram of soil) were used for resistance screening under controlled greenhouse conditions. The final nematode population density for each cultivar and line was counted under the microscope to categorize the resistance ranking of these entries as resistant, moderately resistant, moderately susceptible, and susceptible. Out of the 37 cultivars and lines, one was classified as resistant (Brennan); 18 were moderately resistant (Divide, Carpio, Prosper, Advance, Alkabo, SY Soren, Barlow, Bolles, Select, Faller, Briggs, WB Mayville, SY Ingmar, W7984, PI 626573, Ben, Grandin, and Villax St. Jose); 11 were moderately susceptible; and seven were susceptible to <i>P. neglectus</i>. The resistant to moderately resistant lines identified in this study could be used in breeding programs after the resistance genes or loci are further elucidated. This research provides valuable information about <i>P. neglectus</i> resistance among wheat and triticale cultivars used in the Upper Midwest region of the United States.",
     citingPapers: [
+      {
+        title: "Collaborative innovation in biological breeding for wheat leaf rust resistance: a tripartite evolutionary game analysis",
+        authors: "Zhao Z, Ren X, Wang H, Li Z, and Yin S",
+        journal: "<i>Scientific Reports</i> 16",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41598-026-67906-y"
+      },
       {
         title: "Accelerated breeding in bajra using genomic approaches",
         authors: "Kashyap R, Saini DK, Sandhu SS, Puri H, Ahmed S, Singh J, Sandhu K, and Kapoor R",
@@ -324,7 +331,7 @@ const publications = [
         authors: "Ranabhat S",
         journal: "<i>MS Thesis</i>, North Dakota State University, Fargo, ND, USA",
         year: 2025,
-        url: "https://www.proquest.com/docview/3248170780/fulltextPDF/640077CA10604592PQ/1?accountid=6766&sourcetype=Dissertations%20&%20Theses"
+        url: "https://www.proquest.com/docview/3248170780"
       },
       {
         title: "Evaluation of field pea cultivars for resistance to pin nematode (<i>Paratylenchus nanus</i> type B) in North Dakota",
@@ -338,7 +345,7 @@ const publications = [
         authors: "Singh, Gurminder",
         journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
         year: 2025,
-        url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
+        url: "https://www.proquest.com/docview/3217054618"
       },
       {
         title: "Reproduction and molecular detection of plant-parasitic nematodes associated with potato",
