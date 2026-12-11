@@ -13,13 +13,16 @@ nav, main { width: min(54rem, 100% - 2.5rem); margin: auto; }
 nav { display: flex; align-items: center; gap: 1.25rem; padding: .9rem 0; font-size: .9375rem; }
 .name { font-size: 1.18rem; color: #333; }
 main { padding: 1.75rem 0 3rem; }
-h1, h2, h3, p, dl, dd, ol { margin: 0; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
 h1, h2, h3, .work { font-weight: 400; line-height: 1.32; }
 h1 { font-size: 1.5rem; margin-bottom: 1.1rem; }
 h2 { font-size: 1.2rem; }
 h3, .work { font-size: 1.125rem; }
 dl > div { display: grid; grid-template-columns: 8.25rem minmax(0, 1fr); gap: 1.4rem; margin: .45rem 0; }
 dt { color: #555; text-align: right; }
+.authors dd { font-size: 1.125rem; }
+.abstract { margin-block: .8rem; }
+.abstract dd { line-height: 1.46; }
 dd, td:first-child { overflow-wrap: anywhere; }
 td:not(:first-child) { white-space: nowrap; }
 .species { display: inline-block; max-width: 100%; }
@@ -37,7 +40,7 @@ details[open] summary { color: #555; }
 details p { margin: .4rem 0 .6rem; }
 button { border: 0; padding: 0; background: none; font: inherit; }
 section { border-top: 1px solid #ddd; margin-top: 1.5rem; padding-top: 1.05rem; }
-ol { list-style: none; padding: 0; }
+ul { list-style: none; padding: 0; }
 li { margin-top: 1rem; }
 .source, .note { font-size: .915rem; margin-top: .1rem; }
 .source { color: #006621; }
