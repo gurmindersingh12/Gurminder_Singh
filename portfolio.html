@@ -1,294 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Gurminder Singh, PhD — plant genomics and bioinformatics scientist focused on crop disease resistance, functional genomics, molecular markers, AI-assisted phenotyping, and reproducible R/Python workflows." />
-  <meta name="author" content="Gurminder Singh" />
-  <meta name="theme-color" content="#061611" />
-  <meta property="og:title" content="Gurminder Singh, PhD | Postdoctoral Scientist" />
-  <meta property="og:description" content="Research portfolio for crop disease genetics, functional genomics, molecular marker development, AI phenotyping, publications, and conference outputs." />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Gurminder Singh Portfolio" />
-  <meta property="og:image" content="assets/profile.webp" />
-  <meta name="twitter:card" content="summary" />
-  <title>Gurminder Singh, PhD | Postdoctoral Scientist</title>
-  <link rel="canonical" href="https://gurmindersingh12.github.io/Gurminder_Singh/portfolio.html" />
-  <link rel="preload" href="assets/profile.webp" as="image" />
-  <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Gurminder Singh, PhD</title>
+  <meta name="description" content="Research, experience and selected awards of Gurminder Singh, a scientist working in plant pathology, genetics and bioinformatics.">
+  <meta name="author" content="Gurminder Singh">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Portfolio | Gurminder Singh, PhD">
+  <meta property="og:description" content="Research, experience and conference presentations in plant pathology, genetics and bioinformatics.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://gurmindersingh12.github.io/Gurminder_Singh/portfolio.html">
+  <meta property="og:image" content="https://gurmindersingh12.github.io/Gurminder_Singh/assets/profile.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://gurmindersingh12.github.io/Gurminder_Singh/portfolio.html">
+  <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml">
   <script>
     try {
-      const savedTheme = localStorage.getItem('portfolio-theme');
-      document.documentElement.dataset.theme = ['dark', 'light'].includes(savedTheme)
-        ? savedTheme
-        : 'dark';
-    } catch (_) {
-      document.documentElement.dataset.theme = 'dark';
-    }
+      if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (_) {}
   </script>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Gurminder Singh",
-      "jobTitle": "Plant Genomics and Bioinformatics Scientist",
-      "description": "Plant genomics and bioinformatics scientist focused on crop disease resistance, functional genomics, molecular marker development, genome editing validation, AI-assisted phenotyping, and reproducible analytics workflows.",
-      "email": "mailto:singh.gurminder456@outlook.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Fargo",
-        "addressRegion": "ND",
-        "addressCountry": "US"
-      },
-      "sameAs": [
-        "https://linkedin.com/in/singh-gurminder1/",
-        "https://github.com/gurmindersingh12",
-        "https://x.com/Gurmnder_Singh"
-      ]
-    }
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://gurmindersingh12.github.io/Gurminder_Singh/#author",
+    "name": "Gurminder Singh",
+    "description": "Plant pathology, genetics and bioinformatics",
+    "image": "https://gurmindersingh12.github.io/Gurminder_Singh/assets/profile.webp",
+    "email": "mailto:singh.gurminder456@outlook.com",
+    "sameAs": [
+      "https://orcid.org/0000-0002-2637-7282",
+      "https://scholar.google.com/citations?user=1fAZ1kUAAAAJ",
+      "https://linkedin.com/in/singh-gurminder1/",
+      "https://github.com/gurmindersingh12",
+      "https://x.com/Gurmnder_Singh"
+    ]
+  }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header class="site-header" data-elevated="false">
-    <a class="brand" href="#home" aria-label="Gurminder Singh home">
-      <span class="brand-mark" aria-hidden="true">GS</span>
-      <span class="brand-text">
-        <strong>Gurminder Singh</strong>
-        <small>Plant genomics · Bioinformatics</small>
-      </span>
-    </a>
-
-    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
-      <span class="sr-only">Toggle navigation</span>
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
-      <a href="#work" class="nav-link">Work</a>
-      <a href="#experience" class="nav-link">Experience</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="./" class="nav-link">Publications</a>
-      <a href="talks/" class="nav-link">Talks</a>
-      <a href="#contact" class="nav-link nav-cta">Contact</a>
+  <header>
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="./">Publications</a>
+      <a href="talks/">Talks and posters</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme" hidden><span aria-hidden="true">☾</span></button>
     </nav>
-
-    <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
-      <span aria-hidden="true">☼</span>
-    </button>
   </header>
 
   <main id="main-content">
-    <section id="home" class="hero section-shell" aria-labelledby="hero-title">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Plant genomics · bioinformatics · disease resistance · AI/ML · computer vision</p>
-          <p class="hero-lead">
-            My work combines QTL/GWAS, NGS analysis, functional genomics, molecular marker development, genome editing validation, and R/Python workflows to move from gene discovery to practical breeding decisions.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="#work">View research focus</a>
-            <a class="button button-secondary" href="./">Browse publications</a>
-            <a class="button button-secondary" href="mailto:singh.gurminder456@outlook.com?subject=Portfolio%20inquiry">Email</a>
-          </div>
-        </div>
-
-        <aside class="profile-card" aria-label="Profile summary">
-          <picture>
-            <source srcset="assets/profile.webp" type="image/webp" />
-            <img src="assets/profile.jpg" width="480" height="480" alt="Portrait of Gurminder Singh" class="profile-photo" fetchpriority="high" decoding="async" />
-          </picture>
-          <div>
-            <p class="profile-name">Gurminder Singh, PhD</p>
-            <p class="profile-role">Postdoctoral Scientist</p>
-            <p class="profile-location">Fargo, North Dakota</p>
-          </div>
-        </aside>
-      </div>
-
-      <div class="metric-strip" aria-label="Portfolio metrics">
-        <div>
-          <strong id="stat-publications">—</strong>
-          <span>Research Publications</span>
-        </div>
-        <div>
-          <strong id="stat-conferences">—</strong>
-          <span>Scientific Talks &amp; Posters</span>
-        </div>
-        <div>
-          <strong id="stat-citations">—</strong>
-          <span>Total Citations</span>
-        </div>
+    <section id="home" class="profile" aria-labelledby="profile-name">
+      <img class="portrait" src="assets/profile.webp" width="640" height="640" alt="Portrait of Gurminder Singh" fetchpriority="high">
+      <div class="profile-copy">
+        <h1 id="profile-name">Gurminder Singh<span>, PhD</span></h1>
+        <p class="discipline">Plant pathology, genetics and bioinformatics</p>
+        <p class="intro">I study how crops resist disease. My work links genetic mapping and greenhouse experiments with molecular markers and image analysis to help breeders select resistant plants.</p>
+        <ul class="metrics" aria-label="Research outputs" hidden>
+          <li><a href="./"><strong id="stat-publications"></strong> papers and theses</a></li>
+          <li><a href="talks/"><strong id="stat-conferences"></strong> talks and posters</a></li>
+          <li><a href="./#citation-heading"><strong id="stat-citations"></strong> citations</a></li>
+        </ul>
       </div>
     </section>
 
-    <section id="work" class="section-shell" aria-labelledby="work-title">
-      <div class="section-heading compact-heading">
-        <p class="eyebrow">Research focus</p>
-      </div>
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="#work">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#talks">Presentations</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
+    </nav>
 
-      <div class="focus-grid">
-        <article class="focus-card feature-card">
-          <h3>Disease gene discovery and validation</h3>
-          <p>Mapped, cloned, and functionally validated crop disease genes using high-resolution mapping, mutagenesis, expression analysis, transgenic complementation, and CRISPR/Cas9 validation.</p>
-          <ul class="clean-list">
-            <li><i>Tsc2</i> / <i>Exo70FX15</i> tan spot susceptibility</li>
-            <li>QTL/GWAS and candidate gene prioritization</li>
-            <li>Phenotype-to-genotype interpretation</li>
-          </ul>
+    <section id="work" class="cv-section" aria-labelledby="work-title">
+      <h2 id="work-title">Research focus</h2>
+      <div class="entries">
+        <article>
+          <h3>Disease resistance genetics</h3>
+          <p>I study the genes behind resistance and susceptibility in crops. In wheat, I mapped and validated <a href="publications/2026-wheat-exo70/"><i>Tsc2</i></a>, a gene that helps explain why some varieties are susceptible to tan spot.</p>
         </article>
-
-        <article class="focus-card">
-          <h3>Markers and breeding decisions</h3>
-          <p>Translate discovery into assays and decision support for selection, screening, and resistance deployment.</p>
-          <ul class="clean-list">
-            <li>KASP, PACE, and FAASA marker workflows</li>
-            <li>Presence/absence and indel-based diagnostics</li>
-            <li>Marker-assisted selection support</li>
-          </ul>
+        <article>
+          <h3>Molecular markers for breeding</h3>
+          <p>I develop and evaluate markers that breeders can use to select for disease resistance. This includes <a href="publications/2025-tsn1-markers/">diagnostic markers for <i>Tsn1</i></a> and assays that distinguish an absent gene from a failed test.</p>
         </article>
-
-        <article class="focus-card">
-          <h3>Bioinformatics and AI/ML phenotyping</h3>
-          <p>Build reproducible workflows that help research teams review, clean, analyze, and interpret phenotypic and genomic data.</p>
-          <ul class="clean-list">
-            <li>R Shiny, Python, SQL, automated reporting</li>
-            <li>Image-based nematode phenotyping and QC</li>
-            <li>Breeder-facing data workflows</li>
-          </ul>
+        <article>
+          <h3>Bioinformatics and image analysis</h3>
+          <p>I use R and Python to analyze genomic and phenotypic data, and computer vision to <a href="talks/2026-ai-soybean-cyst-nematode/">identify and count soybean cyst nematodes</a> in microscopy images.</p>
         </article>
       </div>
     </section>
 
-    <section id="experience" class="section-shell">
-      <div class="section-heading compact-heading">
-        <p class="eyebrow">Experience</p>
-      </div>
-
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-date">Oct 2025 — Present</div>
-          <div class="timeline-card">
-            <h3>Postdoctoral Researcher · NDSU</h3>
-            <p>Working on soybean cyst nematode resistance, dry bean host-pathogen genetics, dry bean rust, diagnostic molecular markers, and AI-assisted image phenotyping.</p>
-          </div>
+    <section id="experience" class="cv-section" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div class="entries">
+        <article>
+          <p class="date">Started Oct 2025</p>
+          <h3>Postdoctoral Researcher</h3>
+          <p class="institution">North Dakota State University</p>
+          <p>Research on soybean cyst nematode resistance, dry bean genetics and rust, diagnostic markers, and image-based phenotyping.</p>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">Jun 2025 — Oct 2025</div>
-          <div class="timeline-card">
-            <h3>Bioinformatics Data Scientist Intern · NDSU Agriculture Data Analytics</h3>
-            <p>Built breeder-facing R Shiny and Python-supported QA/QC workflows for phenotypic data, automated reporting, and analysis-ready handoff.</p>
-          </div>
+        <article>
+          <p class="date">Jun 2025 – Oct 2025</p>
+          <h3>Bioinformatics Data Scientist Intern</h3>
+          <p class="institution">NDSU Agriculture Data Analytics</p>
+          <p>Built R Shiny and Python tools for breeders to check phenotypic data, automate reports and prepare datasets for analysis.</p>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">Aug 2017 — May 2025</div>
-          <div class="timeline-card">
-            <h3>Graduate Research (MS and PhD) · USDA-ARS / NDSU</h3>
-            <p>Led disease-resistance genetics work across wheat and triticale using QTL mapping, GBS, high-resolution mapping, marker development, and functional genomics.</p>
-          </div>
+        <article>
+          <p class="date">Aug 2017 – May 2025</p>
+          <h3>Graduate Researcher, MS and PhD</h3>
+          <p class="institution">USDA Agricultural Research Service and North Dakota State University</p>
+          <p>Studied disease resistance in wheat and triticale through genetic mapping, marker development and functional genomics.</p>
         </article>
       </div>
     </section>
 
-    <section id="skills" class="section-shell">
-      <div class="section-heading compact-heading">
-        <p class="eyebrow">Skills</p>
-      </div>
+    <section id="skills" class="cv-section" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl class="skills-list">
+        <div><dt>Genomics and bioinformatics</dt><dd>Genotyping by sequencing, sequence quality control, alignment, SNP and haplotype analysis, genome annotation, QTL mapping and GWAS.</dd></div>
+        <div><dt>Functional validation</dt><dd>CRISPR/Cas9, qRT-PCR, Sanger sequencing, EMS mutagenesis, TILLING, gene expression analysis and disease assays.</dd></div>
+        <div><dt>Data analysis</dt><dd>R, Python, SQL, R Shiny, visualization, quality control and reproducible reporting.</dd></div>
+        <div><dt>Breeding applications</dt><dd>KASP, PACE and FAASA assays, molecular diagnostics, and marker-assisted selection.</dd></div>
+      </dl>
+    </section>
 
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3>Genomics &amp; bioinformatics</h3>
-          <p>GBS, NGS QC, alignment, SNP discovery, variant calling, BLAST, haplotypes, annotation, QTL/GWAS.</p>
-        </article>
-        <article class="skill-card">
-          <h3>Functional validation</h3>
-          <p>CRISPR/Cas9 validation, qRT-PCR, Sanger sequencing, EMS/TILLING, disease assays, gene-expression analysis.</p>
-        </article>
-        <article class="skill-card">
-          <h3>Data workflows</h3>
-          <p>R, Python, SQL, R Shiny, dashboards, QA/QC, automated reports, visualization, reproducible scripting.</p>
-        </article>
-        <article class="skill-card">
-          <h3>Breeding translation</h3>
-          <p>KASP, PACE, FAASA, molecular diagnostics, marker-assisted selection, phenotype-genotype integration.</p>
-        </article>
+    <section id="talks" class="cv-section" aria-labelledby="talks-title">
+      <div class="section-label">
+        <h2 id="talks-title">Talks and posters</h2>
+        <a href="talks/">All conference abstracts</a>
+      </div>
+      <div class="conference-browser" hidden>
+        <div class="toolbar" role="search" aria-label="Filter conference presentations">
+          <label>Search talks and posters<input id="conference-search" type="search" autocomplete="off"></label>
+          <label>Year<select id="conference-year"><option value="all">All years</option></select></label>
+        </div>
+        <p id="conference-summary" class="count" role="status"></p>
+        <div id="conferences-list"></div>
+        <button id="toggle-conferences" class="text-button" type="button" hidden>Show all talks</button>
       </div>
     </section>
 
-    <section id="talks" class="section-shell">
-      <div class="section-heading compact-heading with-action">
-        <div>
-          <p class="eyebrow">Talks &amp; posters</p>
-          <p><a class="section-link" href="talks/">Browse all conference abstracts</a></p>
-        </div>
-        <p class="section-count" id="conference-summary" aria-live="polite">Loading talks…</p>
-      </div>
-
-      <div class="toolbar two-column" role="search" aria-label="Conference filters">
-        <label class="field search-field">
-          <span>Search talks and posters</span>
-          <input id="conference-search" type="search" placeholder="Search PAG, NAPB, SCN, wheat, AI…" autocomplete="off" />
-        </label>
-        <label class="field compact-field">
-          <span>Year</span>
-          <select id="conference-year">
-            <option value="all">All years</option>
-          </select>
-        </label>
-      </div>
-
-      <div id="conferences-list" class="result-list compact-results" aria-live="polite">
-        <p class="loading-note">Loading conference outputs…</p>
-      </div>
-      <div class="center-action">
-        <button id="toggle-conferences" class="button button-secondary" type="button" hidden>Show all talks</button>
-      </div>
+    <section id="recognition" class="cv-section" aria-labelledby="recognition-title">
+      <h2 id="recognition-title">Awards and leadership</h2>
+      <ul class="awards-list">
+        <li><span>NAPB Borlaug Scholar Award</span><span class="date">2025</span></li>
+        <li><span>Genomics for Plant Pathologists Workshop, co-organizer</span><span class="date">2025</span></li>
+        <li><span>NAPB George Washington Carver Scholar Award</span><span class="date">2024</span></li>
+        <li><span>NDSU GPB Outstanding Graduate Research Award</span><span class="date">2023, 2024</span></li>
+      </ul>
     </section>
 
-    <section id="recognition" class="section-shell" aria-labelledby="recognition-title">
-      <div class="recognition-card">
-        <div>
-          <p class="eyebrow">Recognition</p>
-          <h2 id="recognition-title">Selected awards and leadership.</h2>
-        </div>
-        <div class="recognition-list">
-          <div><strong>NAPB Borlaug Scholar Award</strong><span>2025</span></div>
-          <div><strong>NAPB George Washington Carver Scholar Award</strong><span>2024</span></div>
-          <div><strong>NDSU GPB Outstanding Graduate Research Award</strong><span>2023 &amp; 2024</span></div>
-          <div><strong>Genomics for Plant Pathologists Workshop co-organizer</strong><span>2025</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section-shell contact-section">
-      <div class="contact-card">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <p>Reach out for collaborations, research opportunities, or questions about my publications and ongoing work.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:singh.gurminder456@outlook.com?subject=Portfolio%20inquiry">Email me</a>
-          <a class="button button-secondary" href="https://linkedin.com/in/singh-gurminder1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="button button-secondary" href="https://github.com/gurmindersingh12" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
+    <section id="contact" class="cv-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:singh.gurminder456@outlook.com">singh.gurminder456@outlook.com</a>
+        <div><a href="https://linkedin.com/in/singh-gurminder1/">LinkedIn</a><a href="https://github.com/gurmindersingh12">GitHub</a><a href="https://orcid.org/0000-0002-2637-7282">ORCID</a></div>
       </div>
     </section>
   </main>
 
-  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
     <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
     <div id="dialog-content"></div>
   </dialog>
-
-  <template id="empty-state-template">
-    <div class="empty-state">
-      <strong>No matches found.</strong>
-      <p>Try a broader keyword or reset the year filter.</p>
-    </div>
-  </template>
-
+  <template id="empty-state-template"><p class="empty-state">No matching presentations. Try another keyword or year.</p></template>
   <script src="data.js?v=3"></script>
   <script src="scripts.js"></script>
 </body>
