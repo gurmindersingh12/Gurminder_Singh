@@ -9,6 +9,7 @@
   <link rel="icon" href="../assets/site-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="publications.css">
   <link rel="stylesheet" href="citations.css">
+  <script src="sort.js" defer></script>
   <script src="../data.js" defer></script>
   <script src="citations.js" defer></script>
   <meta property="og:title" content="Publications | Gurminder Singh">
@@ -53,9 +54,13 @@
         <div class="chart-years"></div>
       </div>
     </aside>
-    <table aria-label="Publications">
+    <table id="publication-list" aria-label="Publications">
       <thead>
-        <tr><th scope="col">Title</th><th scope="col">Cited by</th><th scope="col">Year</th></tr>
+        <tr>
+          <th scope="col">Title</th>
+          <th scope="col" data-sort="citations">Cited by</th>
+          <th scope="col" data-sort="year" aria-sort="descending">Year</th>
+        </tr>
       </thead>
       <tbody>
         <tr>

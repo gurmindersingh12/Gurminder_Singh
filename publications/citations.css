@@ -1,3 +1,31 @@
+/* Keep the column widths fixed when the sort indicator moves. */
+#publication-list th:has(button) { padding: 0; vertical-align: middle; }
+#publication-list th button {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  text-align: right;
+  text-transform: inherit;
+  white-space: nowrap;
+  outline-offset: -3px;
+}
+#publication-list th button::before {
+  content: "";
+  display: inline-block;
+  margin-right: .3em;
+  vertical-align: .2em;
+  border: .3em solid transparent;
+  border-bottom: 0;
+  border-top-width: .4em;
+}
+#publication-list th[aria-sort] button { color: #222; }
+#publication-list th[aria-sort="descending"] button::before { border-top-color: currentColor; }
+@media (max-width: 600px) {
+  #publication-list th { vertical-align: middle; }
+  #publication-list th button { padding-inline: .3rem; }
+}
+
 /* The wider layout only applies to the publications index. */
 .citation-panel {
   padding: 0 0 1rem 1rem;
