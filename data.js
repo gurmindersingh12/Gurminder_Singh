@@ -10,14 +10,37 @@ const publications = [
     citingPapers: []
   },
   {
+    id: "2026-timstein",
+    page: "publications/2026-timstein/",
     title: "A reference-grade chromosome-level genome assembly of a historically important U.S. bread wheat cultivar Timstein",
     authors: "Singh J, Gudi S, Maughan PJ, Seneviratne S, Running KLD, <u><strong>Singh G</strong></u>, Gill U, Faris JD, and Gupta R",
-    journal: "<i>Scientific Data</i>",
+    journal: "<i>Scientific Data</i> 13(1), Article 1558",
     year: 2026,
-    citations: 0,
-    url: "https://doi.org/10.1038/s41597-026-07930-9",
-    abstract: "We report a near telomere-to-telomere, high-quality genome assembly of the historically important spring wheat cultivar Timstein, generated using PacBio HiFi long-read sequencing followed by Hi-C scaffolding. The assembly spans 14.76 Gb and resolves all 21 chromosomes across the A, B, and D subgenomes. Gene annotation identified approximately 105,000 high-confidence gene models, while about 85% of the genome was composed of transposable elements, primarily from the Gypsy, Copia, and CACTA families. BUSCO completeness scores ranged from 97.4 to 99.6% across the three subgenomes, and LTR Assembly Index values exceeded 13, supporting reference-grade assembly quality. Synteny analysis with the IWGSC Chinese Spring RefSeq v2.1 genome revealed strong chromosomal collinearity. Timstein has played an important role in classical genetic studies of stem rust and leaf rust resistance and septoria nodorum blotch susceptibility. This cultivar-resolved reference expands the wheat pangenome and provides a valuable resource for structural and functional genomics, fine mapping of disease resistance and susceptibility loci, and wheat genetics and breeding.",
-    citingPapers: []
+    url: "https://www.nature.com/articles/s41597-026-07930-9",
+    abstract: "<strong>Abstract:</strong> We report a near telomere-to-telomere high quality genome assembly of the historically important spring wheat cultivar, Timstein, generated using PacBio HiFi long-read sequencing data followed by Hi-C scaffolding. The assembly spanned 14.76 Gb, accounting for all 21 chromosomes of the A, B, and D subgenomes. Gene annotations identified around 105 K high-confidence (HC) gene models. The genome was comprised of ~85% transposable elements, primarily from the Gypsy, Copia, and CACTA families. For each subgenome, the BUSCO completeness score ranging from 97.4 to 99.6% and LTR Assembly Index (LAI) values surpassing 13 indicated the assembly quality was reference grade. Synteny analysis with IWGSC Chinese Spring (CS) RefSeq v2.1 revealed strong chromosomal collinearity between two genomes. Timstein has been extensively studied in classical genetics research for stem and leaf rust resistance and septoria nodorum blotch (SNB) susceptibility. This cultivar-resolved reference expands the wheat pangenome and provides a valuable resource for structural and functional genomics, fine mapping of disease resistance and susceptibility loci, and wheat genetics and breeding.",
+    citingPapers: [
+      {
+        title: "Identification and dissection of the thousand-grain weight gene <i>TaPTC52</i> and its distal functional variant in wheat",
+        authors: "C Kou, M Zhao, W Ren, Y Zhang, X Zan, L Han, X Qi, H Dong",
+        journal: "<i>Molecular Breeding</i> 46(12)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s11032-026-01744-8"
+      },
+      {
+        title: "A subgenome-resolved and chromosome-scale reference genome assembly of allotetraploid wheat wild relative <i>Aegilops peregrina</i>",
+        authors: "J Singh, S Gudi, PJ Maughan, U Gill, R Gupta",
+        journal: "<i>bioRxiv</i> preprint",
+        year: 2026,
+        url: "https://doi.org/10.64898/2026.08.28.747929"
+      },
+      {
+        title: "Divergent immune trajectories distinguish resistance and susceptibility to bacterial leaf streak in wheat",
+        authors: "J Singh, S Gudi, PJ Maughan, Z Liu, S Seneviratne, KLD Running, K Acharya, AJ Green, KD Glover, U Gill, JD Faris, R Gupta",
+        journal: "<i>bioRxiv</i> preprint",
+        year: 2026,
+        url: "https://doi.org/10.64898/2026.11.19.767916"
+      }
+    ]
   },
   {
     id: "2026-faasa",
