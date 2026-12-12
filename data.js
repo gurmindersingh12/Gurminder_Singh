@@ -20,18 +20,33 @@ const publications = [
     citingPapers: []
   },
   {
-    title: "Fluorescence-based absent allele-specific amplification (FAASA) for high-throughput detection of absent alleles",
-    authors: "Running K, Seneviratne S, Zhang Z, <u><strong>Singh G</strong></u>, Fiedler J, and Faris JD",
-    journal: "<i>Bio-protocol 16(6): e5633</i>",
+    id: "2026-faasa",
+    page: "publications/2026-faasa/",
+    title: "Fluorescence-Based Absent Allele-Specific Amplification (FAASA) for High-Throughput Detection of Absent Alleles",
+    authors: "Running KLD, Seneviratne S, Zhang Z, <u><strong>Singh G</strong></u>, Fiedler JD, and Faris JD",
+    journal: "<i>Bio-protocol</i> 16(6), Article e5633",
     year: 2026,
-    citations: 1,
-    url: "https://doi.org/10.21769/BioProtoc.5633",
-    abstract: "In wheat and other crops, some genes display presence/absence variation, and it is occasionally beneficial to select for the absent allele to remove a functional gene. However, current high-throughput genotyping methods used to detect the absence of genes tend to be inconsistent and inconclusive. Kompetitive allele-specific PCR (KASP) and PCR allele competitive extension (PACE) are two well-established methods for allele-specific polymerase chain reaction (AS-PCR) assays, each using fluorescence resonance energy transfer (FRET) to generate a signal for each allele, typically targeting biallelic single-nucleotide polymorphisms. KASP and PACE methods are more difficult to apply to alleles with presence/absence variation because the lack of amplification of the absent allele is indistinguishable from a failed PCR. Here, we present a multiplex fluorescence-based absent allele–specific amplification (FAASA) method using the PACE marker system (compatible with KASP markers) to detect the absence of one particular or all alleles of a target sequence using a primer mix consisting of one target-specific primer pair (TSP) and a second primer set specific to a highly conserved endogenous gene known as a core gene–specific primer pair (CGSP). The forward primer of each pair is tagged with a 5′ terminal tail complementary to dye-labeled oligonucleotides in commercially available FRET cassettes. Lines that amplify only the core gene do not carry the target, while lines that amplify both the core gene and the target carry alleles of both the core gene and the target. The inclusion of the CGSPs allows researchers to confidently distinguish lines with absent alleles of the target from lines with failed PCR reactions, which can happen due to various reasons, including inadequate DNA quality or quantity.",
+    url: "https://en.bio-protocol.org/en/bpdetail?id=5633&type=0",
+    abstract: "<strong>Abstract:</strong> In wheat and other crops, some genes display presence/absence variation, and it is occasionally beneficial to select for the absent allele to remove a functional gene. However, current high-throughput genotyping methods used to detect the absence of genes tend to be inconsistent and inconclusive. Kompetitive allele-specific PCR (KASP) and PCR allele competitive extension (PACE) are two well-established methods for allele-specific polymerase chain reaction (AS-PCR) assays, each using fluorescence resonance energy transfer (FRET) to generate a signal for each allele, typically targeting biallelic single-nucleotide polymorphisms. KASP and PACE methods are more difficult to apply to alleles with presence/absence variation because the lack of amplification of the absent allele is indistinguishable from a failed PCR. Here, we present a multiplex fluorescence-based absent allele–specific amplification (FAASA) method using the PACE marker system (compatible with KASP markers) to detect the absence of one particular or all alleles of a target sequence using a primer mix consisting of one target-specific primer pair (TSP) and a second primer set specific to a highly conserved endogenous gene known as a core gene–specific primer pair (CGSP). The forward primer of each pair is tagged with a 5′ terminal tail complementary to dye-labeled oligonucleotides in commercially available FRET cassettes. Lines that amplify only the core gene do not carry the target, while lines that amplify both the core gene and the target carry alleles of both the core gene and the target. The inclusion of the CGSPs allows researchers to confidently distinguish lines with absent alleles of the target from lines with failed PCR reactions, which can happen due to various reasons, including inadequate DNA quality or quantity.",
     citingPapers: [
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "Genomic Regions Associated with Resistance to Soybean Cyst Nematode (<i>Heterodera glycines</i>) Population HG Type 1.2.5.7 in Dry Beans (<i>Phaseolus vulgaris</i>)",
+        authors: "P Poudyal, J Figueroa-Cerna, JM Osorno, G Singh, G Yan",
+        journal: "<i>Phytopathology</i>",
+        year: 2026,
+        url: "https://doi.org/10.1094/PHYTO-05-26-0166-R"
+      },
+      {
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Research Square</i> preprint",
         year: 2026,
         url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       }
