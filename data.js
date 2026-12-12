@@ -222,74 +222,117 @@ const publications = [
     ]
   },
   {
+    id: "2024-snn1-wheat",
+    page: "publications/2024-snn1-wheat/",
     title: "Evolution, diversity, and function of the disease susceptibility gene <i>Snn1</i> in wheat",
-    authors: "Seneviratne S, Shi G, Szabo-Hever A, Zhang Z, Haugrud A, Running K, <u><strong>Singh G</strong></u>, Nandety R, Fiedler J, McClean PE, Xu SS, Friesen TL, and Faris JD",
-    journal: "<i>The Plant Journal</i> 119:1720-1736",
+    authors: "Seneviratne S, Shi G, Szabo-Hever A, Zhang Z, Peters Haugrud AR, Running KLD, <u><strong>Singh G</strong></u>, Nandety RS, Fiedler JD, McClean PE, Xu SS, Friesen TL, and Faris JD",
+    journal: "<i>The Plant Journal</i> 119(4), 1720–1736",
     year: 2024,
-    citations: 9,
     url: "https://onlinelibrary.wiley.com/doi/abs/10.1111/tpj.16879",
-    abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB), caused by <i>Parastagonospora nodorum</i>, is a disease of durum and common wheat initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by specific wheat genes. The wheat gene Snn1 was previously cloned, and it encodes a wall-associated kinase that directly interacts with the NE SnTox1 leading to programmed cell death and ultimately the development of SNB. Here, sequence analysis of <i>Snn1</i> from 114 accessions including diploid, tetraploid, and hexaploid wheat species revealed that some wheat lines possess two copies of Snn1 (designated <i>Snn1-B1</i> and <i>Snn1-B2</i>) approximately 120 kb apart. <i>Snn1-B2</i> evolved relatively recently as a paralog of <i>Snn1-B1</i>, and both genes have undergone diversifying selection. Three point mutations associated with the formation of the first SnTox1-sensitive <i>Snn1-B1</i> allele from a primitive wild wheat were identified. Four subsequent and independent SNPs, three in <i>Snn1-B1</i> and one in <i>Snn1-B2</i>, converted the sensitive alleles to insensitive forms. Protein modeling indicated these four mutations could abolish Snn1–SnTox1 compatibility either through destabilization of the Snn1 protein or direct disruption of the protein–protein interaction. A high-throughput marker was developed for the absent allele of Snn1, and it was 100% accurate at predicting SnTox1-insensitive lines in both durum and spring wheat. Results of this study increase our understanding of the evolution, diversity, and function of Snn1-B1 and Snn1-B2 genes and will be useful for marker-assisted elimination of these genes for better host resistance.",
+    abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB), caused by <i>Parastagonospora nodorum</i>, is a disease of durum and common wheat initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by specific wheat genes. The wheat gene <i>Snn1</i> was previously cloned, and it encodes a wall-associated kinase that directly interacts with the NE SnTox1 leading to programmed cell death and ultimately the development of SNB. Here, sequence analysis of <i>Snn1</i> from 114 accessions including diploid, tetraploid, and hexaploid wheat species revealed that some wheat lines possess two copies of <i>Snn1</i> (designated <i>Snn1-B1</i> and <i>Snn1-B2</i>) approximately 120 kb apart. <i>Snn1-B2</i> evolved relatively recently as a paralog of <i>Snn1-B1</i>, and both genes have undergone diversifying selection. Three point mutations associated with the formation of the first SnTox1-sensitive <i>Snn1-B1</i> allele from a primitive wild wheat were identified. Four subsequent and independent SNPs, three in <i>Snn1-B1</i> and one in <i>Snn1-B2</i>, converted the sensitive alleles to insensitive forms. Protein modeling indicated these four mutations could abolish Snn1–SnTox1 compatibility either through destabilization of the Snn1 protein or direct disruption of the protein–protein interaction. A high-throughput marker was developed for the absent allele of <i>Snn1</i>, and it was 100% accurate at predicting SnTox1-insensitive lines in both durum and spring wheat. Results of this study increase our understanding of the evolution, diversity, and function of <i>Snn1-B1</i> and <i>Snn1-B2</i> genes and will be useful for marker-assisted elimination of these genes for better host resistance.",
     citingPapers: [
       {
-        title: "Identification of Septoria Nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
-        authors: "Ara AM",
-        journal: "<i>MS Thesis</i>, Oklahoma State University, Stillwater, OK, USA",
+        title: "Differential genetic resistance identified in <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i>-wheat pathosystems",
+        authors: "HTT Phan, E Furuki, F Kamphuis, K Rybak, L Lenzo, CF Cupitt, K Marathamuthu, PT See",
+        journal: "<i>BMC Plant Biology</i>",
         year: 2026,
-        url: "https://www.proquest.com/docview/3304216296?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
+        url: "https://doi.org/10.1186/s12870-026-10441-9"
+      },
+      {
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
+      },
+      {
+        title: "Genetic dissection of seedling resistance to septoria nodorum blotch resistance in a nested association mapping panel derived from synthetic hexaploid wheat lines and bread wheat",
+        authors: "A Karmacharya, D Lhamo, H-C Chang, J Fiedler, TL Friesen, JD Faris, S Yang, YQ Gu, SS Xu, Z Liu, X Zhang",
+        journal: "<i>Plant Disease</i>",
+        year: 2026,
+        url: "https://doi.org/10.1094/PDIS-01-26-0156-RE"
       },
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "Transcriptomic analysis reveals SnTox8-mediated reprogramming of wheat defence signalling",
+        authors: "AA Padukka Vidanalage, KK Gagalova, E Furuki, F Kamphuis, K Rybak, S Periyannan, M Gibberd, HTT Phan",
+        journal: "<i>bioRxiv</i> preprint",
+        year: 2026,
+        url: "https://doi.org/10.64898/2026.07.02.736222"
+      },
+      {
+        title: "Fluorescence-Based Absent Allele-Specific Amplification (FAASA) for High-Throughput Detection of Absent Alleles",
+        authors: "KLD Running, S Seneviratne, Z Zhang, G Singh, JD Fiedler, JD Faris",
+        journal: "<i>Bio-protocol</i> 16(6)",
+        year: 2026,
+        url: "https://doi.org/10.21769/BioProtoc.5633"
+      },
+      {
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Research Square</i> preprint",
         year: 2026,
         url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
-        title: "Fluorescence-based absent allele-specific amplification (FAASA) for high-throughput detection of absent alleles",
-        authors: "Running KLD, Seneviratne S, Zhang Z, Singh G, Fiedler J, and Faris JD",
-        journal: "<i>Bio-protocol</i>",
-        year: 2026,
-        url: ""
-      },
-      {
         title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "Singh G, Acharya K, Mumia B, Ranabhat S, Ojha E, Singh J, Gill U, Walkowiak S, Chawla HS, Li X, Faris JD, Liu Z, and Yan G",
-        journal: "<i>Theoretical and Applied Genetics</i>",
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(1)",
         year: 2026,
         url: "https://doi.org/10.1007/s00122-025-05112-6"
       },
       {
-        title: "Genomic and functional characterization of the tan spot susceptibility gene <i>Tsc2</i> in wheat",
-        authors: "Singh, Gurminder",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
-        url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
+      },
+      {
+        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Research Square</i> preprint",
+        year: 2025,
+        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
       },
       {
         title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
-        authors: "Running K, Acharya K, Roth T, Singh G, Szabo-Hever A, Haugrud A, Fiedler J, Friesen TL, and Faris JD",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "KLD Running, K Acharya, TM Roth, G Singh, A Szabo-Hever, AR Peters Haugrud, JD Fiedler, TL Friesen, JD Faris",
+        journal: "<i>Theoretical and Applied Genetics</i> 138(7)",
         year: 2025,
         url: "https://doi.org/10.1007/s00122-025-04952-6"
       },
       {
-        title: "Protein kinase-major sperm protein (PK-MSP) genes mediate recognition of the fungal necrotrophic effector SnTox3 to cause septoria nodorum blotch in wheat",
-        authors: "Zhang Z, Running K, Seneviratne S, Haugrud A, Szabo-Hever A, Singh G, Holušová K, Molnár I, Doležel J, Friesen TL, and Faris JD",
-        journal: "<em>Molecular Plant-Microbe Interactions</em>",
+        title: "Genomic and Functional Characterization of the Tan Spot Susceptibility Gene <i>Tsc2</i> in Wheat",
+        authors: "G Singh",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3217054618"
+      },
+      {
+        title: "Evaluation of Durum and Hard Red Spring Wheat Panels for Sensitivity to Necrotrophic Effectors Produced by <i>Parastagonospora nodorum</i>",
+        authors: "A Szabo-Hever, KLD Running, S Seneviratne, G Singh, Z Zhang, AR Peters Haugrud, M Maccaferri, R Tuberosa, TL Friesen, SS Xu, JD Faris",
+        journal: "<i>Plant Disease</i> 109(4)",
+        year: 2025,
+        url: "https://doi.org/10.1094/PDIS-05-24-0990-RE"
+      },
+      {
+        title: "Protein Kinase-Major Sperm Protein (PK-MSP) Genes Mediate Recognition of the Fungal Necrotrophic Effector SnTox3 to Cause Septoria nodorum Blotch in Wheat",
+        authors: "Z Zhang, KLD Running, S Seneviratne, AR Peters Haugrud, A Szabo-Hever, G Singh, K Holušová, I Molnár, J Doležel, TL Friesen, JD Faris",
+        journal: "<i>Molecular Plant-Microbe Interactions</i> 38(2)",
         year: 2025,
         url: "https://doi.org/10.1094/MPMI-10-24-0125-FI"
       },
       {
-        title: "Evaluation of durum and hard red spring wheat panels for sensitivity to necrotrophic effectors produced by <i>Parastagonospora nodorum</i>",
-        authors: "Szabo-Hever A, Running K, Seneviratne S, Singh G, Zhang Z, Haugrud A, Maccaferri M, Tuberosa R, Friesen TL, Xu SS, Faris JD",
-        journal: "<em>Plant Disease</em>",
-        year: 2024,
-        url: "https://doi.org/10.1094/PDIS-05-24-0990-RE"
-      },
-      {
         title: "Association mapping of tan spot and septoria nodorum blotch resistance in cultivated emmer wheat",
-        authors: "Lhamo D, Sun Q, Friesen TL, Karmacharya A, Li X, Fiedler J, Faris JD, Xia G, Luo M, Gu Y, Liu Z, Xu SS",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "D Lhamo, Q Sun, TL Friesen, A Karmacharya, X Li, JD Fiedler, JD Faris, G Xia, M Luo, Y-Q Gu, Z Liu, SS Xu",
+        journal: "<i>Theoretical and Applied Genetics</i> 137(8)",
         year: 2024,
         url: "https://doi.org/10.1007/s00122-024-04700-2"
       }
