@@ -120,41 +120,105 @@ const publications = [
     ]
   },  
   {
+    id: "2025-tsn1-markers",
+    page: "publications/2025-tsn1-markers/",
     title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
-    authors: "Running K, Acharya K, Roth T, <u><strong>Singh G</strong></u>, Szabo-Hever A, Haugrud A, Fiedler J, Friesen TL, and Faris JD",
-    journal: "<i>Theoretical and Applied Genetics</i> 138(7):1-14",
+    authors: "Running KLD, Acharya K, Roth TM, <u><strong>Singh G</strong></u>, Szabo-Hever A, Peters Haugrud AR, Fiedler JD, Friesen TL, and Faris JD",
+    journal: "<i>Theoretical and Applied Genetics</i> 138(7), Article 164",
     year: 2025,
-    citations: 4,
-    url: "https://doi.org/10.1007/s00122-025-04952-6",
-    abstract: "The wheat <i>Tsn1</i> gene recognizes the necrotrophic effector ToxA, which is produced by three different necrotrophic fungal pathogens. A compatible <i>Tsn1</i>–ToxA interaction leads to host-induced responses that result in the development of disease. Therefore, marker-assisted elimination of functional <i>Tsn1</i> alleles is an effective strategy for the development of disease resistant varieties. To develop such markers, available wheat genome assemblies were used to compare gene and transposable element content in lines with and without <i>Tsn1</i> (<i>Tsn1</i>- and <i>Tsn1</i> +), revealing two conserved haplotypes. Because <i>Tsn1</i> is almost always absent in insensitive lines, Kompetitive allele-specific PCR (KASP) markers were designed in flanking syntenic regions of <i>Tsn1</i>- and <i>Tsn1</i> + assemblies. The KASP markers were validated in more than 1,500 diverse lines. The markers correctly predicted a ToxA-insensitive phenotype in 99.33–100% of the lines, but they were less effective at predicting a ToxA-sensitive phenotype (89.50–94.55%) due to 60 insensitive lines with sensitive marker alleles. Sequence analysis of <i>Tsn1</i> from these lines revealed that some were not transcribed and others contained point mutations. However, some carried and expressed the dominant <i>Tsn1</i> allele, and subsequent analysis of two such lines revealed a second locus controlling ToxA sensitivity on chromosome 2B, termed <i>Tsn1-B2</i>. Genetic mapping of <i>Tsn1-B2</i> in a biparental durum population defined the locus to a 4.8 cM region corresponding to 8.6 Mb in Svevo Rel 2.0. The markers presented here could be used for reliable and robust marker-assisted elimination of <i>Tsn1</i> in a high-throughput manner, furthering the development of wheat genetically resistant to multiple pathogens.",
+    url: "https://link.springer.com/article/10.1007/s00122-025-04952-6",
+    abstract: "<strong>Abstract:</strong> The wheat <i>Tsn1</i> gene recognizes the necrotrophic effector ToxA, which is produced by three different necrotrophic fungal pathogens. A compatible <i>Tsn1</i>–ToxA interaction leads to host-induced responses that result in the development of disease. Therefore, marker-assisted elimination of functional <i>Tsn1</i> alleles is an effective strategy for the development of disease resistant varieties. To develop such markers, available wheat genome assemblies were used to compare gene and transposable element content in lines with and without <i>Tsn1</i> (<i>Tsn1</i>- and <i>Tsn1</i> +), revealing two conserved haplotypes. Because <i>Tsn1</i> is almost always absent in insensitive lines, Kompetitive allele-specific PCR (KASP) markers were designed in flanking syntenic regions of <i>Tsn1</i>- and <i>Tsn1</i> + assemblies. The KASP markers were validated in more than 1,500 diverse lines. The markers correctly predicted a ToxA-insensitive phenotype in 99.33–100% of the lines, but they were less effective at predicting a ToxA-sensitive phenotype (89.50–94.55%) due to 60 insensitive lines with sensitive marker alleles. Sequence analysis of <i>Tsn1</i> from these lines revealed that some were not transcribed and others contained point mutations. However, some carried and expressed the dominant <i>Tsn1</i> allele, and subsequent analysis of two such lines revealed a second locus controlling ToxA sensitivity on chromosome 2B, termed <i>Tsn1-B2</i>. Genetic mapping of <i>Tsn1-B2</i> in a biparental durum population defined the locus to a 4.8 cM region corresponding to 8.6 Mb in Svevo Rel 2.0. The markers presented here could be used for reliable and robust marker-assisted elimination of <i>Tsn1</i> in a high-throughput manner, furthering the development of wheat genetically resistant to multiple pathogens.",
     citingPapers: [
       {
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
+      },
+      {
+        title: "Motion for Release of MTD19011 spring durum wheat with supporting documentation",
+        authors: "MJ Giroux, AC Hogg",
+        journal: "Variety release report, Montana State University",
+        year: 2026,
+        url: "https://plantsciences.montana.edu/foundationseed/varietyrelease/MTD19011%20Variety%20Release%202%202026.pdf"
+      },
+      {
+        title: "Motion for Release of MTD19241 spring durum wheat with supporting documentation",
+        authors: "MJ Giroux, AC Hogg",
+        journal: "Variety release report, Montana State University",
+        year: 2026,
+        url: "https://plantsciences.montana.edu/foundationseed/varietyrelease/MTD19241%20Variety%20Release%202%202026.pdf"
+      },
+      {
+        title: "Genome-wide association mapping of tan spot resistance in a modified NAM population derived from synthetic hexaploid wheat",
+        authors: "A Karmacharya, D Lhamo, MM Islam, H-C Chang, JD Fiedler, TL Friesen, JD Faris, S Yang, X Zhang, YQ Gu, Z Liu, SS Xu",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(11)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05382-8"
+      },
+      {
+        title: "Genetic dissection of seedling resistance to septoria nodorum blotch resistance in a nested association mapping panel derived from synthetic hexaploid wheat lines and bread wheat",
+        authors: "A Karmacharya, D Lhamo, H-C Chang, J Fiedler, TL Friesen, JD Faris, S Yang, YQ Gu, SS Xu, Z Liu, X Zhang",
+        journal: "<i>Plant Disease</i>",
+        year: 2026,
+        url: "https://doi.org/10.1094/PDIS-01-26-0156-RE"
+      },
+      {
         title: "The emerging role of kinase fusion proteins in cereal immunity",
-        authors: "Powell OR, Guzmán-Vega FJ, Yu DS, Wang YL, Lu P, Arold ST, Liu Z, Banfield MJ, Wulff BBH, and Chen R",
-        journal: "<i>Nature Genetics</i>",
+        authors: "OR Powell, FJ Guzmán-Vega, DS Yu, YL Wang, P Lu, ST Arold, Z Liu, MJ Banfield, BBH Wulff, R Chen",
+        journal: "<i>Nature Genetics</i> 58(4)",
         year: 2026,
         url: "https://doi.org/10.1038/s41588-026-02515-z"
       },
       {
+        title: "From pathogen to pathobiome: Rethinking helminthosporium leaf blight resistance in wheat",
+        authors: "M Rathore, N Aggarwal, F Jan, RT Nisa, M Shakeel, MA Khan, MA Bhat, X He, F Naim, PK Singh, RR Mir",
+        journal: "<i>Current Plant Biology</i> 49",
+        year: 2026,
+        url: "https://doi.org/10.1016/j.cpb.2026.100650"
+      },
+      {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(1)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-025-05112-6"
+      },
+      {
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Research Square</i> preprint",
         year: 2026,
         url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
-        title: "Features of the relationship between the parasite and the host in the pathosystem “<i>Triticum aestivum</i> – <i>Pyrenophora tritici-repentis</i>”",
-        authors: "Mironenko NV",
-        journal: "<i>Plant Protection News (Vestnik Zashchity Rasteniy), 108:132-140</i>",
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
+        year: 2025,
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
+      },
+      {
+        title: "Особенности взаимоотношений паразита и хозяина в патосистеме “<i>Triticum aestivum</i> – <i>Pyrenophora tritici-repentis</i>”",
+        authors: "НВ Мироненко",
+        journal: "<i>Вестник защиты растений</i> (Plant Protection News) 108(3)",
         year: 2025,
         url: "https://doi.org/10.31993/2308-6459-2025-108-3-17254"
       },
       {
         title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "Singh G, Acharya K, Mumia B, Ranabhat S, Ojha E, Singh J, Gill U, Walkowiak S, Chawla HS, Li X, Faris JD, Liu Z, and Yan G",
-        journal: "<i>Theoretical and Applied Genetics</i>",
-        year: 2026,
-        url: "https://doi.org/10.1007/s00122-025-05112-6"
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Research Square</i> preprint",
+        year: 2025,
+        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
       }
     ]
   },    
