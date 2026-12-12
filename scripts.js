@@ -250,7 +250,7 @@
     const tags = inferTags(item, type);
     const year = item.year || 'Year n/a';
     const title = sanitizeHTML(item.title || 'Untitled');
-    const page = publicationPage(item);
+    const page = isPublication ? publicationPage(item) : '';
     const venueText = venue ? sanitizeHTML(venue) : 'Not listed';
     const authors = truncate(item.authors || 'Authors not listed', 178);
     const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
@@ -260,7 +260,6 @@
         <div class="result-card-top">
           <span class="meta-pill accent">${escapeHTML(year)}</span>
           ${isPublication && citationCount > 0 ? `<span class="meta-pill">${citationCount} citation${citationCount === 1 ? '' : 's'}</span>` : ''}
-          ${!isPublication && citationCount > 0 ? `<span class="meta-pill">Cited by ${citationCount}</span>` : ''}
           ${isConferenceGroup ? `<span class="meta-pill">${item.presentationCount} presentations</span>` : ''}
         </div>
 
@@ -394,7 +393,7 @@
     const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
     const venue = isPublication ? item.journal : item.conference;
     const citationCount = getCitationCount(item);
-    const page = publicationPage(item);
+    const page = isPublication ? publicationPage(item) : '';
     const presentationList = isConferenceGroup
       ? `<div class="presentation-list"><strong>Presented at:</strong><ul>${item._items.map((entry) => `<li><span>${escapeHTML(entry.year || '')}</span>${sanitizeHTML(entry.conference || 'Not listed')}</li>`).join('')}</ul></div>`
       : '';
@@ -406,7 +405,7 @@
         <div><strong>Authors:</strong> ${sanitizeHTML(item.authors || 'Not listed')}</div>
         <div><strong>${venueLabel}:</strong> ${sanitizeHTML(venue || 'Not listed')}</div>
         ${isConferenceGroup ? `<div><strong>Presentations:</strong> ${item._items.length}</div>` : ''}
-        ${citationCount > 0 ? `<div><strong>Citations:</strong> ${citationCount}</div>` : ''}
+        ${isPublication && citationCount > 0 ? `<div><strong>Citations:</strong> ${citationCount}</div>` : ''}
       </div>
       <div class="dialog-body">
         ${item.abstract ? `<p>${sanitizeHTML(item.abstract)}</p>` : '<p>No abstract text is currently listed for this item.</p>'}

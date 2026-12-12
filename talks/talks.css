@@ -1,0 +1,36 @@
+#meetings li { margin: 0; border-bottom: 1px solid #eee; }
+#meetings li, #meetings button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: .8rem;
+  align-items: baseline;
+  text-align: left;
+}
+#meetings button, #meetings li:not(:has(button)) { padding: .6rem .5rem; }
+#meetings .years { white-space: nowrap; font-size: .8rem; color: #666; }
+#meetings button[aria-pressed="true"] { background: #f4f4f4; color: #222; }
+#meetings button[aria-pressed="true"] span:first-child { font-weight: 600; }
+.index-panel select { display: none; }
+@media (max-width: 61.999rem) {
+  .index-panel:has(select) { display: flex; align-items: center; gap: 1rem; }
+  .index-panel:has(select) .index-heading { padding: 0; border: 0; }
+  .index-panel:has(select) :is(#meetings, #view-all) { display: none; }
+  .index-panel select {
+    display: block;
+    min-width: 0;
+    flex: 1;
+    padding: .55rem .3rem;
+    border: 1px solid #d4d4d4;
+    border-radius: 2px;
+    font: inherit;
+    background: white;
+    color: #1a0dab;
+    text-overflow: ellipsis;
+  }
+  main { display: flex; flex-direction: column; }
+  .index-panel:not(:has(select)) { order: 1; }
+}
+@media print {
+  #meetings, #view-all, .index-panel { display: none; }
+}

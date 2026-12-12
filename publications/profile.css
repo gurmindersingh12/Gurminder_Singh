@@ -1,0 +1,65 @@
+/* Keep the column widths fixed when the sort indicator moves. */
+th[data-sort]:has(button) { padding: 0; vertical-align: middle; }
+th[data-sort] button {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  text-align: right;
+  text-transform: inherit;
+  white-space: nowrap;
+  outline-offset: -3px;
+}
+th[data-sort] button::before {
+  content: "";
+  display: inline-block;
+  margin-right: .3em;
+  vertical-align: .2em;
+  border: .3em solid transparent;
+  border-bottom: 0;
+  border-top-width: .4em;
+}
+th[data-sort][aria-sort] button { color: #222; }
+th[data-sort][aria-sort] button::before { border-top-color: currentColor; }
+th[aria-sort="ascending"] button::before { transform: rotate(180deg); }
+@media (max-width: 600px) {
+  :is(#publication-list, #talk-list) th { vertical-align: middle; }
+  th[data-sort] button { padding-inline: .3rem; }
+}
+
+/* Shared sidebar layout on the two profile pages. */
+.index-panel {
+  padding: 0 0 1rem 1rem;
+  border-left: 1px solid #eee;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+.index-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .35rem .5rem .65rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+.index-heading h2 { font-size: 1rem; }
+.index-heading button { text-transform: uppercase; font-size: .8rem; }
+@media (min-width: 62rem) {
+  body:has(.index-panel:not([hidden])) :is(nav, main) {
+    width: min(76rem, 100% - 3rem);
+  }
+  main:has(.index-panel:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    grid-template-rows: auto 1fr;
+    column-gap: 2rem;
+    align-items: start;
+  }
+  .index-panel { grid-area: 1 / 2 / 3 / 3; }
+}
+@media (max-width: 61.999rem) {
+  .index-panel {
+    margin-top: 1.3rem;
+    padding: 0;
+    border: 0;
+  }
+}

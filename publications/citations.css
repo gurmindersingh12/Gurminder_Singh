@@ -1,47 +1,3 @@
-/* Keep the column widths fixed when the sort indicator moves. */
-#publication-list th:has(button) { padding: 0; vertical-align: middle; }
-#publication-list th button {
-  display: block;
-  width: 100%;
-  min-height: 2.75rem;
-  padding: .5rem .75rem;
-  text-align: right;
-  text-transform: inherit;
-  white-space: nowrap;
-  outline-offset: -3px;
-}
-#publication-list th button::before {
-  content: "";
-  display: inline-block;
-  margin-right: .3em;
-  vertical-align: .2em;
-  border: .3em solid transparent;
-  border-bottom: 0;
-  border-top-width: .4em;
-}
-#publication-list th[aria-sort] button { color: #222; }
-#publication-list th[aria-sort="descending"] button::before { border-top-color: currentColor; }
-@media (max-width: 600px) {
-  #publication-list th { vertical-align: middle; }
-  #publication-list th button { padding-inline: .3rem; }
-}
-
-/* The wider layout only applies to the publications index. */
-.citation-panel {
-  padding: 0 0 1rem 1rem;
-  border-left: 1px solid #eee;
-  font-size: .875rem;
-  font-variant-numeric: tabular-nums;
-}
-.citation-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: .35rem .5rem .65rem;
-  border-bottom: 1px solid #e5e5e5;
-}
-.citation-heading h2 { font-size: 1rem; }
-.citation-heading button { text-transform: uppercase; font-size: .8rem; }
 .citation-metrics { margin: 0; }
 .citation-metrics th, .citation-metrics td {
   padding: 0 .5rem;
@@ -108,25 +64,7 @@
 .chart-years button:is(:hover, :focus-visible) .year-bar { background: #444; }
 .chart-years button:is(:hover, :focus-visible) .year-bar span { visibility: visible; }
 
-@media (min-width: 62rem) {
-  body:has(.citation-panel:not([hidden])) :is(nav, main) {
-    width: min(76rem, 100% - 3rem);
-  }
-  main:has(.citation-panel:not([hidden])) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 20rem;
-    grid-template-rows: auto 1fr;
-    column-gap: 2rem;
-    align-items: start;
-  }
-  .citation-panel { grid-area: 1 / 2 / 3 / 3; }
-}
 @media (max-width: 61.999rem) {
-  .citation-panel {
-    margin-top: 1.3rem;
-    padding: 0;
-    border: 0;
-  }
   .citation-chart { height: 7rem; margin-block: 2rem; }
 }
 @media (min-width: 38rem) and (max-width: 61.999rem) {

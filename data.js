@@ -964,6 +964,8 @@ const conferences = [
   {
   title: "Artificial intelligence (AI)-based detection and quantification of soybean cyst nematode",
   authors: "<u><strong>Singh G</strong></u>, Omotosho JP, Roy S, Kumar V, Poudel D, Dhami DS, Simkhada K, Plaisance A, Heilman-Morales AM, and Yan G",
+  talkId: "2026-ai-soybean-cyst-nematode",
+  series: "Society of Nematologists (SON)",
   conference: "<i>65th Society of Nematologists (SON 2026) Annual Meeting</i>, Baltimore, MD",
   year: 2026,
   url: "",
@@ -973,6 +975,8 @@ const conferences = [
   {
   title: "QTL mapping and KASP marker development for resistance to <i>Pratylenchus neglectus</i> in triticale",
   authors: "Yan G, <u><strong>Singh G</strong></u>, and Acharya K",
+  talkId: "2026-triticale-kasp",
+  series: "Society of Nematologists (SON)",
   conference: "<i>65th Society of Nematologists (SON 2026) Annual Meeting</i>, Baltimore, MD",
   year: 2026,
   url: "",
@@ -982,6 +986,8 @@ const conferences = [
   {
     title: "Artificial intelligence for soybean cyst nematode egg detection and quantification",
     authors: "Omotosho J, <u><strong>Singh G</strong></u>, Plaisance A, and Yan G",
+    talkId: "2026-scn-egg-detection",
+    series: "NDSU Soybean Symposium",
     conference: "<i>2026 NDSU Soybean Symposium</i>, North Dakota State University (NDSU), Fargo, ND",
     year: 2026,
     url: "",
@@ -991,6 +997,8 @@ const conferences = [
   {
     title: "High-quality T2T genomes of spring wheat cultivars Boost and Timstein provide cultivar-resolved frameworks for wheat disease resistance genetics",
     authors: "Singh J, Gudi S, Maughan PJ, Seneviratne S, <u><strong>Singh G</strong></u>, Running KLD, Acharya K, Green AJ, Glover K, Faris JD, and Gupta R",
+    talkId: "2026-boost-timstein",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXXIII (PAG 33)</i> Conference, San Diego, California",
     year: 2026,
     url: "",
@@ -1000,6 +1008,8 @@ const conferences = [
   {
     title: "Development and validation of SNP-based KASP markers for detection of rare earliness <i>Hope-FTB1</i> gene and mapping of novel genetic loci for yield component traits in hard red spring wheat (<i>Triticum aestivum</i> L.)",
     authors: "Kumari P, Peters Haugrud AR, Seneviratne S, Acharya K, <u><strong>Singh G</strong></u>, Xu SS, Zhang Q, Green AJ, and Faris JD",
+    talkId: "2025-hope-ftb1",
+    series: "CANVAS",
     conference: "<i>CANVAS 2025</i>, Salt Lake City, Utah",
     year: 2025,
     url: "https://scisoc.confex.com/scisoc/2025am/meetingapp.cgi/Paper/170320",
@@ -1009,6 +1019,8 @@ const conferences = [
   {
     title: "Genome-wide association study to identify genomic regions associated with resistance to soybean cyst nematode HG type 2.5.7 in dry beans",
     authors: "Singh D, Poudyal P, <u><strong>Singh G</strong></u>, Neupane R, Cerna JF, Osorno JM, and Yan G",
+    talkId: "2025-dry-bean-scn",
+    series: "BIC and NAPIA Biennial Meeting",
     conference: "<i>International Bean Improvement Cooperative (BIC) and North American Pulse Improvement Association (NAPIA)</i> Biennial Meeting, Lincoln, Nebraska",
     year: 2025,
     url: "https://agronomy.unl.edu/bic-napia-speakers/#:~:text=Gurminder%20Singh",
@@ -1018,6 +1030,8 @@ const conferences = [
   {
     title: "Genomic and functional characterization of an <i>Exo70-like</i> gene governing susceptibility to tan spot in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Seneviratne S, Acharya K, Roth T, Haugrud A, Zhang Z, Szabo-Hever A, Kumari P, Liu Z, and Faris JD",
+    talkId: "2025-exo70-tan-spot",
+    series: "Corteva New Frontiers",
     conference: "<i>Corteva New Frontiers: Innovation in Genome Editing: Algorithms to On-Farm Solutions</i> Meeting, Johnston, Iowa",
     year: 2025,
     url: "",
@@ -1027,6 +1041,8 @@ const conferences = [
   {
     title: "Genomic and functional characterization of an <i>Exo70-like</i> gene governing susceptibility to tan spot in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Seneviratne S, Acharya K, Roth T, Haugrud A, Zhang Z, Szabo-Hever A, Kumari P, Liu Z, and Faris JD",
+    talkId: "2025-exo70-tan-spot",
+    series: "National Association of Plant Breeders (NAPB)",
     conference: "<i>2025 National Association of Plant Breeders (NAPB)</i> Meeting, Kona, Big Island, Hawaii",
     year: 2025,
     url: "https://napbannualmeeting.org/wp-content/uploads/2025/05/NAPB_2025_Booklet_Digital_VF2.pdf",
@@ -1036,6 +1052,8 @@ const conferences = [
   {
     title: "Genomic and functional characterization of an <i>Exo70-like</i> gene governing susceptibility to tan spot in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Seneviratne S, Acharya K, Roth T, Haugrud A, Zhang Z, Szabo-Hever A, Kumari P, Liu Z, and Faris JD",
+    talkId: "2025-exo70-tan-spot",
+    series: "Bayer Crop Science – Bring Them In",
     conference: "<i>Bayer Crop Science - Bring Them In</i> Event, Chesterfield, Missouri",
     year: 2025,
     url: "",
@@ -1045,6 +1063,8 @@ const conferences = [
   {
     title: "Genomic and functional characterization of an <i>Exo70-like</i> gene governing susceptibility to tan spot in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Seneviratne S, Acharya K, Roth T, Haugrud A, Zhang Z, Szabo-Hever A, Kumari P, Liu Z, and Faris JD",
+    talkId: "2025-exo70-tan-spot",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXXII (PAG 32)</i> Conference, San Diego, California",
     year: 2025,
     url: "https://plan.core-apps.com/pag32/abstract/0d2898dc-9da9-49f8-8f92-e5c77817cf59",
@@ -1054,6 +1074,8 @@ const conferences = [
   {
     title: "Characterization of wheat genes governing sensitivity to the <i>Parastagonospora nodorum</i> necrotrophic effector SnTox5",
     authors: "Running K, Sharma S, Seneviratne S, Poddar S, Szabo-Hever A, Haugrud A, Pfaff T, <u><strong>Singh G</strong></u>, Acharya K, Kariyawasam G, Zhang Z, Staskawicz BJ, Xu SS, Friesen TL, and Faris JD",
+    talkId: "2024-sntox5",
+    series: "International Symposium on Cereal Leaf Blight",
     conference: "<i>International Symposium on Cereal Leaf Blight</i>, Zurich, Switzerland",
     year: 2024,
     url: "",
@@ -1063,6 +1085,8 @@ const conferences = [
   {
     title: "Molecular Cloning of the Septoria nodorum Blotch Susceptibility Gene <i>Snn2</i> in Wheat",
     authors: "Seneviratne S, Zhang Z, Running K, Peters Haugrud AR, Szabo-Hever A, <u><strong>Singh G</strong></u>, Acharya K, Fiedler JD, Mclean P, Xu SS, Yang S, Friesen TL, and Faris JD",
+    talkId: "2024-snn2-wheat",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXXI (PAG 31)</i> Conference, San Diego, California",
     year: 2024,
     page: "publications/2024-snn2-wheat/",
@@ -1088,6 +1112,8 @@ const conferences = [
   {
     title: "Molecular mapping of a novel genetic locus governing enhanced susceptibility to tan spot in durum wheat",
     authors: "Pfaff T, <u><strong>Singh G</strong></u>, Running K, Szabo-Hever A, and Faris JD",
+    talkId: "2024-durum-tan-spot",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXXI (PAG 31)</i> Conference, San Diego, California",
     year: 2024,
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=410373",
@@ -1097,6 +1123,8 @@ const conferences = [
   {
     title: "Molecular cloning and validation of candidate genes for the tan spot susceptibility locus <i>Tsc2</i> in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Haugrud A, Seneviratne S, Zhang Z, Szabo-Hever A, Acharya K, Liu Z, and Faris JD",
+    talkId: "2023-tsc2-validation",
+    series: "ASA, CSSA, SSSA International Annual Meeting",
     conference: "<i>ASA, CSSA, SSSA International Annual Meeting</i>, St. Louis, Missouri",
     year: 2023,
     url: "https://scisoc.confex.com/scisoc/2023am/meetingapp.cgi/Paper/148627",
@@ -1106,6 +1134,8 @@ const conferences = [
   {
     title: "Development of diagnostic molecular markers for the multi-pathogen susceptibility gene <i>Tsn1</i>",
     authors: "Running K, Pfaff T, <u><strong>Singh G</strong></u>, Szabo-Hever A, Peters Haugrud A, Zhang Z, Seneviratne S, McClean PE, Fiedler JD, Friesen TL, and Faris JD",
+    talkId: "2023-tsn1-markers",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXX (PAG 30)</i> Conference, San Diego, California",
     year: 2023,
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=399522",
@@ -1115,6 +1145,8 @@ const conferences = [
   {
     title: "Towards the molecular cloning of tan spot susceptibility gene <i>Tsc2</i> in wheat",
     authors: "<u><strong>Singh G</strong></u>, Running K, Peters Haugrud A, Seneviratne S, Zhang Z, Szabo-Hever A, Acharya K, Liu Z, Dubcovsky J, and Faris JD",
+    talkId: "2023-cloning-tsc2",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXX (PAG 30)</i> Conference, San Diego, California",
     year: 2023,
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=399524",
@@ -1124,6 +1156,8 @@ const conferences = [
   {
     title: "Genome-wide association mapping of resistance to the foliar diseases septoria nodorum blotch and tan spot in a global winter wheat (<i>Triticum aestivum</i> L.) collection",
     authors: "Peters Haugrud A, Shi G, Seneviratne S, Running K, Zhang Z, <u><strong>Singh G</strong></u>, Szabo-Hever A, Acharya K, Friesen TL, Liu Z, and Faris JD",
+    talkId: "2023-winter-wheat-gwas",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXX (PAG 30)</i> Conference, San Diego, California",
     year: 2023,
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=399529",
@@ -1133,6 +1167,8 @@ const conferences = [
   {
     title: "Genetic diversity and marker-assisted elimination of <i>Snn1</i> in wheat",
     authors: "Seneviratne S, Shi G, Szabo-Hever A, Zhang Z, Peters Haugrud A, Running K, <u><strong>Singh G</strong></u>, Nandety RS, Fiedler JD, Xu SS, Friesen TL, McClean PE, and Faris JD",
+    talkId: "2023-snn1-diversity",
+    series: "Plant and Animal Genome Conference (PAG)",
     conference: "<i>Plant and Animal Genome XXX (PAG 30)</i> Conference, San Diego, California",
     year: 2023,
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=399503",
@@ -1142,6 +1178,8 @@ const conferences = [
   {
     title: "Identification of quantitative trait loci for resistance to <i>Pratylenchus neglectus</i> in triticale",
     authors: "<u><strong>Singh G</strong></u>, Yan GP, Liu Z, and Faris JD",
+    talkId: "2022-triticale-qtl",
+    series: "International Congress of Nematology",
     conference: "<i>7th International Congress of Nematology</i>, Antibes Juan-les-Pins, France",
     year: 2022,
     url: "https://www.esn-online.org/assets/Uploads/meetings/e9d266eb07/Book-of-Abstracts_ICN2022.pdf",
@@ -1151,6 +1189,8 @@ const conferences = [
   {
     title: "Identification of QTL associated with resistance to root-lesion nematode (<i>Pratylenchus neglectus</i>) in wheat using genotyping-by-sequencing",
     authors: "<u><strong>Singh G</strong></u>, Li X, Smiley R, and Yan GP",
+    talkId: "2019-wheat-nematode-qtl",
+    series: "APS Plant Health",
     conference: "<i>APS Plant Health 2019 Annual Meeting</i>, Cleveland, Ohio",
     year: 2019,
     url: "https://doi.org/10.1094/PHYTO-109-10-S2.1",
@@ -1160,6 +1200,8 @@ const conferences = [
   {
     title: "Methodology to study the resistance of root-lesion nematode (<i>Pratylenchus neglectus</i>) in wheat under greenhouse conditions",
     authors: "<u><strong>Singh G</strong></u> and Yan GP",
+    talkId: "2018-wheat-root-lesion-nematode",
+    series: "APS North Central Division Meeting",
     conference: "<i>APS North Central Division Meeting</i>, Fargo, North Dakota",
     year: 2018,
     page: "publications/2018-wheat-root-lesion-nematode/",
@@ -1174,3 +1216,5 @@ if (typeof window !== 'undefined') {
   window.publications = publications;
   window.conferences = conferences;
 }
+
+if (typeof module !== 'undefined') module.exports = { conferences };
