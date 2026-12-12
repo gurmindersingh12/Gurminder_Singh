@@ -198,46 +198,75 @@ const publications = [
     ]
   },  
   {
-    title: "Evaluation of durum and hard red spring wheat panels for sensitivity to necrotrophic effectors produced by <i>Parastagonospora nodorum</i>",
-    authors: "Szabo-Hever A, Running K, Seneviratne S, <u><strong>Singh G</strong></u>, Zhang Z, Haugrud A, Maccaferri M, Tuberosa R, Friesen TL, Xu SS, and Faris JD",
-    journal: "<i>Plant Disease</i> 109:851-861",
+    id: "2025-durum-hrsw",
+    page: "publications/2025-durum-hrsw/",
+    title: "Evaluation of Durum and Hard Red Spring Wheat Panels for Sensitivity to Necrotrophic Effectors Produced by <i>Parastagonospora nodorum</i>",
+    authors: "Szabo-Hever A, Running KLD, Seneviratne S, <u><strong>Singh G</strong></u>, Zhang Z, Peters Haugrud AR, Maccaferri M, Tuberosa R, Friesen TL, Xu SS, and Faris JD",
+    journal: "<i>Plant Disease</i> 109(4), 851–861",
     year: 2025,
-    citations: 5,
-    url: "https://doi.org/10.1094/PDIS-05-24-0990-RE",
-    abstract: "<strong>Abstract:</strong> Septoria nodorum blotch is an important disease of both durum and hard red spring wheat (HRSW) worldwide. The disease is caused by the necrotrophic fungal pathogen Parastagonospora nodorum when compatible gene-for-gene interactions occur between pathogen-produced necrotrophic effectors (NEs) and corresponding host sensitivity genes. To date, nine sensitivity gene-NE interactions have been identified, but there is little information available regarding their overall frequency in durum and HRSW. Here, we infiltrated a global HRSW panel (HRSWP) and the Global Durum Panel (GDP) with P. nodorum NEs SnToxA, SnTox1, SnTox267, SnTox3, and SnTox5. Frequencies of sensitivity to SnTox1 and SnTox5 were higher in durum compared to HRSW and vice versa for SnTox267 and SnTox3. Strong associations for the known sensitivity loci <i>Tsn1</i>, <i>Snn1</i>, <i>Snn2</i>, <i>Snn3</i>, <i>Snn5</i>, and <i>Snn7</i> along with potentially novel sensitivity loci on chromosome arms 7DS and 3BL associated with SnToxA and SnTox267, respectively, were identified in the HRSWP. In the GDP, <i>Snn1</i>, <i>Snn3</i>, and <i>Snn5</i> were identified along with novel loci associated with sensitivity to SnTox267 on chromosome arms 2AS, 2AL, and 6AS and with SnTox5 sensitivity on 2BS and 7BL. These results reveal additional NE sensitivity loci beyond those previously described demonstrating a higher level of genetic complexity of the wheat-<i>P. nodorum</i> system than previously thought. Knowledge regarding the prevalence and genomic locations of SNB susceptibility genes in HRSW and durum will prove useful for developing efficient breeding strategies and improving varieties for SNB resistance.",
+    url: "https://apsjournals.apsnet.org/doi/abs/10.1094/PDIS-05-24-0990-RE",
+    abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB) is an important disease of both durum and hard red spring wheat (HRSW) worldwide. The disease is caused by the necrotrophic fungal pathogen <i>Parastagonospora nodorum</i> when compatible gene-for-gene interactions occur between pathogen-produced necrotrophic effectors (NEs) and corresponding host sensitivity genes. To date, nine sensitivity gene–NE interactions have been identified, but there is little information available regarding their overall frequency in durum and HRSW. Here, we infiltrated a global HRSW panel (HRSWP) and the Global Durum Panel (GDP) with <i>P. nodorum</i> NEs SnToxA, SnTox1, SnTox267, SnTox3, and SnTox5. Frequencies of sensitivity to SnTox1 and SnTox5 were higher in durum compared with HRSW and vice versa for SnTox267 and SnTox3. Strong associations for the known sensitivity loci <i>Tsn1</i>, <i>Snn1</i>, <i>Snn2</i>, <i>Snn3</i>, <i>Snn5</i>, and <i>Snn7</i> along with potentially novel sensitivity loci on chromosome arms 7DS and 3BL, associated with SnToxA and SnTox267, respectively, were identified in the HRSWP. In the GDP, <i>Snn1</i>, <i>Snn3</i>, and <i>Snn5</i> were identified along with novel loci associated with sensitivity to SnTox267 on chromosome arms 2AS, 2AL, and 6AS and with SnTox5 sensitivity on 2BS and 7BL. These results reveal additional NE sensitivity loci beyond those previously described, demonstrating a higher level of genetic complexity of the wheat–<i>P. nodorum</i> system than was previously thought. Knowledge regarding the prevalence and genomic locations of SNB susceptibility genes in HRSW and durum will prove useful for developing efficient breeding strategies and improving varieties for SNB resistance.",
     citingPapers: [
       {
-        title: "Identification of Septoria Nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
-        authors: "Ara AM",
-        journal: "<i>MS Thesis</i>, Oklahoma State University, Stillwater, OK, USA",
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
         year: 2026,
-        url: "https://www.proquest.com/docview/3304216296?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
       },
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "A reference-grade chromosome-level genome assembly of a historically important U.S. bread wheat cultivar Timstein",
+        authors: "J Singh, S Gudi, PJ Maughan, S Seneviratne, KLD Running, G Singh, U Gill, JD Faris, R Gupta",
+        journal: "<i>Scientific Data</i> 13",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41597-026-07930-9"
+      },
+      {
+        title: "Standardized and rapid protocol for drought tolerance screening at seedling stage in small grain cereals and their wild relatives",
+        authors: "S Gudi, J Singh, U Gill, R Gupta",
+        journal: "<i>bioRxiv</i> preprint",
+        year: 2026,
+        url: "https://doi.org/10.64898/2026.09.14.751556"
+      },
+      {
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Research Square</i> preprint",
         year: 2026,
         url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
-        title: "Genomic and functional characterization of the tan spot susceptibility gene <i>Tsc2</i> in wheat",
-        authors: "Singh, Gurminder",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
-        url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
       },
       {
         title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
-        authors: "Running K, Acharya K, Roth T, Singh G, Szabo-Hever A, Haugrud A, Fiedler J, Friesen TL, and Faris JD",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "KLD Running, K Acharya, TM Roth, G Singh, A Szabo-Hever, AR Peters Haugrud, JD Fiedler, TL Friesen, JD Faris",
+        journal: "<i>Theoretical and Applied Genetics</i> 138(7)",
         year: 2025,
         url: "https://doi.org/10.1007/s00122-025-04952-6"
       },
       {
-        title: "Protein kinase-major sperm protein (PK-MSP) genes mediate recognition of the fungal necrotrophic effector SnTox3 to cause septoria nodorum blotch in wheat",
-        authors: "Zhang Z, Running K, Seneviratne S, Haugrud A, Szabo-Hever A, Singh G, Holušová K, Molnár I, Doležel J, Friesen TL, and Faris JD",
-        journal: "<em>Molecular Plant-Microbe Interactions</em>",
+        title: "Genomic and Functional Characterization of the Tan Spot Susceptibility Gene <i>Tsc2</i> in Wheat",
+        authors: "G Singh",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3217054618"
+      },
+      {
+        title: "Protein Kinase-Major Sperm Protein (PK-MSP) Genes Mediate Recognition of the Fungal Necrotrophic Effector SnTox3 to Cause Septoria nodorum Blotch in Wheat",
+        authors: "Z Zhang, KLD Running, S Seneviratne, AR Peters Haugrud, A Szabo-Hever, G Singh, K Holušová, I Molnár, J Doležel, TL Friesen, JD Faris",
+        journal: "<i>Molecular Plant-Microbe Interactions</i> 38(2)",
         year: 2025,
         url: "https://doi.org/10.1094/MPMI-10-24-0125-FI"
       }
