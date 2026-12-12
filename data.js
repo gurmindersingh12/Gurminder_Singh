@@ -452,109 +452,138 @@ const publications = [
     ]
   },
   {
+    id: "2023-winter-wheat-gwas",
+    page: "publications/2023-winter-wheat-gwas/",
     title: "Genome-wide association mapping of resistance to the foliar diseases septoria nodorum blotch and tan spot in a global winter wheat collection",
-    authors: "Haugrud A, Shi G, Seneviratne S, Running K, Zhang Z, <u><strong>Singh G</strong></u>, Szabo-Hever A, Acharya K, Friesen TL, Liu Z, and Faris JD",
-    journal: "<i>Molecular Breeding</i> 43:54",
+    authors: "Peters Haugrud AR, Shi G, Seneviratne S, Running KLD, Zhang Z, <u><strong>Singh G</strong></u>, Szabo-Hever A, Acharya K, Friesen TL, Liu Z, and Faris JD",
+    journal: "<i>Molecular Breeding</i> 43(7), Article 54",
     year: 2023,
-    citations: 14,
     url: "https://link.springer.com/article/10.1007/s11032-023-01400-5",
     abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB) and tan spot, caused by the necrotrophic fungal pathogens <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i>, respectively, often occur together as a leaf spotting disease complex on wheat (<i>Triticum aestivum</i> L.). Both pathogens produce necrotrophic effectors (NEs) that contribute to the development of disease. Here, genome-wide association analysis of a diverse panel of 264 winter wheat lines revealed novel loci on chromosomes 5A and 5B associated with sensitivity to the NEs SnTox3 and SnTox5 in addition to the known sensitivity genes for NEs Ptr/SnToxA, SnTox1, SnTox3, and SnTox5. Sensitivity loci for SnTox267 and Ptr ToxB were not detected. Evaluation of the panel with five P. nodorum isolates for SNB development indicated the Snn3-SnTox3 and Tsn1-SnToxA interactions played significant roles in disease development along with additional QTL on chromosomes 2A and 2D, which may correspond to the Snn7-SnTox267 interaction. For tan spot, the Tsc1-Ptr ToxC interaction was associated with disease caused by two isolates, and a novel QTL on chromosome 7D was associated with a third isolate. The Tsn1-ToxA interaction was associated with SNB but not tan spot. Therefore some, but not all, of the previously characterized host gene-NE interactions in these pathosystems play significant roles in disease development in winter wheat. Based on these results, breeders should prioritize the selection of resistance alleles at the <i>Tsc1</i>, <i>Tsn1</i>, <i>Snn3</i>, and <i>Snn7</i> loci as well as the 2A and 7D QTL to obtain good levels of resistance to SNB and tan spot in winter wheat.",
     citingPapers: [
       {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
         year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
       },
       {
-        title: "Performance and stability of winter wheat cultivars to Stagonospora nodorum blotch epidemics in multi-environment trials",
-        authors: "Garnica VC, Shalizi MN, and Ojiambo PS",
-        journal: "<i>Phytopathology</i>",
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "Novel genomic regions associated with adult-plant resistance to multiple fungal pathogens in wheat (<i>Triticum aestivum</i> L.) revealed by DArT marker sequencing",
+        authors: "E Czembor, Ł Stępień, JH Czembor",
+        journal: "<i>Journal of Applied Genetics</i> 67(3)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s13353-026-01077-4"
+      },
+      {
+        title: "From pathogen to pathobiome: Rethinking helminthosporium leaf blight resistance in wheat",
+        authors: "M Rathore, N Aggarwal, F Jan, RT Nisa, M Shakeel, MA Khan, MA Bhat, X He, F Naim, PK Singh, RR Mir",
+        journal: "<i>Current Plant Biology</i> 49",
+        year: 2026,
+        url: "https://doi.org/10.1016/j.cpb.2026.100650"
+      },
+      {
+        title: "ToxA and ToxB have minimal effect on tan spot epidemics of spring wheat in the Nordics",
+        authors: "A Johansson, P Karisto, S Latvala, PT See, M Lillemo, PB Hansen, M Jalli",
+        journal: "<i>European Journal of Plant Pathology</i> 174(5)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s10658-025-03173-3"
+      },
+      {
+        title: "Performance and Stability of Winter Wheat Cultivars to <i>Stagonospora nodorum</i> Blotch Epidemics in Multi-Environment Trials",
+        authors: "VC Garnica, MN Shalizi, PS Ojiambo",
+        journal: "<i>Phytopathology</i> 116(3)",
         year: 2026,
         url: "https://doi.org/10.1094/PHYTO-12-24-0398-R"
       },
       {
+        title: "Identification of Septoria nodorum Blotch Susceptibility Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
+        year: 2025,
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
+      },
+      {
         title: "Fair-weather friends: Unequal partnerships between <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i> define disease dynamics in wheat",
-        authors: "Lenzo LV, John E, Bradley J, Thomas G, Bennett D, Tan K",
-        journal: "<i>bioRxiv Preprint</i>",
+        authors: "L Lenzo, E John, J Bradley, G Thomas, D Bennett, K-C Tan",
+        journal: "<i>bioRxiv</i> preprint",
         year: 2025,
         url: "https://doi.org/10.1101/2025.10.09.681059"
       },
       {
         title: "Identification and validation of a major QTL on chromosome 2A for wheat-<i>Parastagonospora nodorum</i> interactions",
-        authors: "Li C, He X, Ma J, and Singh PK",
-        journal: "<i>Phytopathology Research</i>",
+        authors: "C Li, X He, J Ma, PK Singh",
+        journal: "<i>Phytopathology Research</i> 7",
         year: 2025,
         url: "https://doi.org/10.1186/s42483-025-00371-z"
       },
       {
-        title: "Genetics of host resistance and pathogen virulence in wheat bacterial leaf streak",
-        authors: "Manan F",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
-        year: 2025,
-        url: "https://www.proquest.com/docview/3248171177?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
-      },
-      {
-        title: "Genomic and functional characterization of the tan spot susceptibility gene <i>Tsc2</i> in wheat",
-        authors: "Singh Gurminder",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
-        year: 2025,
-        url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
-      },
-      {
-        title: "ToxA and ToxB have minimal effect on tan spot epidemics of spring wheat in the Nordics",
-        authors: "Johansson A, Karisto P, Latvala S, See PT, Lillemo M, Hansen PB, and Jalli M",
-        journal: "<i>European Journal of Plant Pathology</i>",
-        year: 2025,
-        url: "https://doi.org/10.21203/rs.3.rs-6547012/v1"
-      },
-      {
         title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
-        authors: "Running K, Acharya K, Roth T, Singh G, Szabo-Hever A, Haugrud A, Fiedler J, Friesen TL, and Faris JD",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "KLD Running, K Acharya, TM Roth, G Singh, A Szabo-Hever, AR Peters Haugrud, JD Fiedler, TL Friesen, JD Faris",
+        journal: "<i>Theoretical and Applied Genetics</i> 138(7)",
         year: 2025,
         url: "https://doi.org/10.1007/s00122-025-04952-6"
       },
       {
-        title: "Evaluation of durum and hard red spring wheat panels for sensitivity to necrotrophic effectors produced by <i>Parastagonospora nodorum</i>",
-        authors: "Szabo-Hever A, Running K, Seneviratne S, Singh G, Zhang Z, Haugrud A, Maccaferri M, Tuberosa R, Friesen TL, Xu SS, Faris JD",
-        journal: "<em>Plant Disease</em>",
-        year: 2024,
+        title: "Genomic and Functional Characterization of the Tan Spot Susceptibility Gene <i>Tsc2</i> in Wheat",
+        authors: "G Singh",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3217054618"
+      },
+      {
+        title: "Genetics of host resistance and pathogen virulence in wheat bacterial leaf streak",
+        authors: "F Manan",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3248171177"
+      },
+      {
+        title: "Evaluation of Durum and Hard Red Spring Wheat Panels for Sensitivity to Necrotrophic Effectors Produced by <i>Parastagonospora nodorum</i>",
+        authors: "A Szabo-Hever, KLD Running, S Seneviratne, G Singh, Z Zhang, AR Peters Haugrud, M Maccaferri, R Tuberosa, TL Friesen, SS Xu, JD Faris",
+        journal: "<i>Plant Disease</i> 109(4)",
+        year: 2025,
         url: "https://doi.org/10.1094/PDIS-05-24-0990-RE"
       },
       {
+        title: "Survival of the <i>Exserohilum rostratum</i> causal leaf spot of wheat and dissemination, infection behaviour from flower-seed-seedlings",
+        authors: "T Korra, Thirunarayanan P., R Chandra",
+        journal: "<i>Cereal Research Communications</i> 53(2)",
+        year: 2025,
+        url: "https://doi.org/10.1007/s42976-024-00575-7"
+      },
+      {
         title: "Association mapping of tan spot and septoria nodorum blotch resistance in cultivated emmer wheat",
-        authors: "Lhamo D, Sun Q, Friesen TL, Karmacharya A, Li X, Fiedler J, Faris JD, Xia G, Luo M, Gu Y, Liu Z, Xu SS",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "D Lhamo, Q Sun, TL Friesen, A Karmacharya, X Li, JD Fiedler, JD Faris, G Xia, M Luo, Y-Q Gu, Z Liu, SS Xu",
+        journal: "<i>Theoretical and Applied Genetics</i> 137(8)",
         year: 2024,
         url: "https://doi.org/10.1007/s00122-024-04700-2"
       },
       {
         title: "Interaction of wheat-<i>Parastagonospora nodorum</i> isolates: Exploring host susceptibility and fungal virulence",
-        authors: "Choupannejad R, Sharifnabi B, Collemare J, Massah A, Gholami J, Mehrabi R",
-        journal: "<em>Physiological and Molecular Plant Pathology</em>",
+        authors: "R Choupannejad, B Sharifnabi, J Collemare, A Massah, J Gholami, R Mehrabi",
+        journal: "<i>Physiological and Molecular Plant Pathology</i> 130",
         year: 2024,
-        url: "https://doi.org/10.1016/j.pmpp.2023.102235"
-      },
-      {
-        title: "Survival of the Exserohilum rostratum causal leaf spot of wheat and dissemination, infection behaviour from flower-seed-seedlings",
-        authors: "Korra T, P. T, Chandra R",
-        journal: "<em>Cereal Research Communications</em>",
-        year: 2024,
-        url: "https://doi.org/10.1007/s42976-024-00575-7"
+        url: "https://doi.org/10.1016/j.pmpp.2024.102235"
       },
       {
         title: "Host susceptibility and fungal virulence in the wheat-<i>Parastagonospora nodorum</i> interactions",
-        authors: "Choupannejad R, Sharifnabi B, Collemare J, Massah A, Gholami J, Mehrabi R",
-        journal: "<em>Research Square</em> (Preprint)",
+        authors: "R Choupannejad, B Sharifnabi, J Collemare, A Massah, J Gholami, R Mehrabi",
+        journal: "<i>Research Square</i> preprint",
         year: 2023,
         url: "https://doi.org/10.21203/rs.3.rs-3198290/v1"
       },
       {
         title: "Intelligent reprogramming of wheat for enhancement of fungal and nematode disease resistance using advanced molecular techniques",
-        authors: "Jabran M, Ali MA, Zahoor A, Muhae-Ud-Din G, Liu T, Chen W, Gao L",
-        journal: "<em>Frontiers in Plant Science</em>",
+        authors: "M Jabran, MA Ali, A Zahoor, G Muhae-Ud-Din, T Liu, W Chen, L Gao",
+        journal: "<i>Frontiers in Plant Science</i> 14",
         year: 2023,
         url: "https://doi.org/10.3389/fpls.2023.1132699"
       }
