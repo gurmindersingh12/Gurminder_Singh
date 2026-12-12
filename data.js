@@ -57,20 +57,21 @@ const publications = [
     ]
   },  
   {
-    title: "Evaluation of field pea cultivars for resistance to pin nematode (<i>Paratylenchus nanus</i> type B) in North Dakota",
-    authors: "Ojha E, <u><strong>Singh G</strong></u>, Plaisance A, and Yan GP",
-    journal: "<i>Plant Disease</i> 110(2):485-493",
+    id: "2026-field-pea",
+    page: "publications/2026-field-pea/",
+    title: "Evaluation of Field Pea Cultivars for Resistance to Pin Nematode (<i>Paratylenchus nanus</i> Type B) in North Dakota",
+    authors: "Ojha E, <u><strong>Singh G</strong></u>, Plaisance A, and Yan G",
+    journal: "<i>Plant Disease</i> 110(2), 485–493",
     year: 2026,
-    citations: 1,
-    url: "https://doi.org/10.1094/PDIS-02-25-0356-RE",
-    abstract: "Pin nematodes (<i>Paratylenchus</i> spp.) are common plant-parasitic nematodes in North Dakota that can negatively impact field pea (<i>Pisum sativum</i>) production. These nematodes rely on a functional stylet to feed, which develops through molting from a non-feeding fourth-stage juvenile (J-4) into an adult. Understanding the role of host resistance and root exudates in triggering this molting process is crucial for effective nematode management. In this study, we evaluated 31 field pea cultivars for resistance to <i>P. nanus</i> type B in greenhouse experiments using naturally infested soil and investigated the influence of root exudates on J-4 molting under laboratory conditions. Reproductive factor (RF) was calculated as the final nematode population density divided by the initial density. Among the tested cultivars, six were classified as susceptible (Columbia, Carousel, Mystique, Flute, Banner, and Arcadia), twenty were moderately susceptible (DS Admiral, Ginny, Melrose, Korando, Capella, Bacurra, LG Amigo, CDC Striker, Granger, Spider, LG Sunrise, LG Koda, Fergie, SW Midas, Monarch, Nette, Hampton, Greenwood, K2, and Chrome), and five were moderately resistant (Matrix, Agassiz, Salamanca, Viper, and Aragorn). Additionally, root exudates from the susceptible cultivar Columbia induced molting up to 39% in J-4 nematodes, compared to only 6% in exudates from the moderately resistant cultivar Viper. This is the first report examining the effects of field pea root exudates on the molting of J-4 pin nematodes. Further studies on root exudate chemistry could provide deeper insights into host-nematode interactions. Overall, most cultivars supported nematode reproduction, underscoring the need for effective management strategies to mitigate nematode infestations.",
+    url: "https://apsjournals.apsnet.org/doi/abs/10.1094/PDIS-02-25-0356-RE",
+    abstract: "<strong>Abstract:</strong> Pin nematodes (<i>Paratylenchus</i> spp.) are common plant-parasitic nematodes in North Dakota that can negatively impact field pea (<i>Pisum sativum</i>) production. These nematodes rely on a functional stylet to feed, which develops through molting from a nonfeeding fourth-stage juvenile (J-4) into an adult. Understanding the role of host resistance and root exudates in triggering this molting process is crucial for effective nematode management. In this study, we evaluated 31 field pea cultivars for resistance to <i>P. nanus</i> type B in greenhouse experiments using naturally infested soil and investigated the influence of root exudates on J-4 molting under laboratory conditions. Reproductive factor was calculated as the final nematode population density divided by the initial density. Among the tested cultivars, six were classified as susceptible (Columbia, Carousel, Mystique, Flute, Banner, and Arcadia), 20 were moderately susceptible (DS Admiral, Ginny, Melrose, Korando, Capella, Bacurra, LG Amigo, CDC Striker, Granger, Spider, LG Sunrise, LG Koda, Fergie, SW Midas, Monarch, Nette, Hampton, Greenwood, K2, and Chrome), and five were moderately resistant (Matrix, Agassiz, Salamanca, Viper, and Aragorn). Additionally, root exudates from the susceptible cultivar Columbia induced molting up to 39% in J-4 nematodes, compared with only 6% in exudates from the moderately resistant cultivar Viper. This is the first report examining the effects of field pea root exudates on the molting of J-4 pin nematodes. Further studies on root exudate chemistry could provide deeper insights into host-nematode interactions. Overall, most cultivars supported nematode reproduction, underscoring the need for effective management strategies to mitigate nematode infestations.",
     citingPapers: [
       {
-        title: "Advancing molecular diagnostics and resistance assessment of a new root-lesion nematode, <i>Pratylenchus dakotaensis</i> on soybean",
-        authors: "Ranabhat S",
-        journal: "<i>MS Thesis</i>, North Dakota State University, Fargo, ND, USA",
+        title: "Advancing Molecular Diagnostics and Resistance Assessment of a New Root-Lesion Nematode, <i>Pratylenchus dakotaensis</i> on Soybean",
+        authors: "S Ranabhat",
+        journal: "Master’s thesis, North Dakota State University",
         year: 2025,
-        url: "https://www.proquest.com/docview/3248170780/fulltextPDF/640077CA10604592PQ/1?accountid=6766&sourcetype=Dissertations%20&%20Theses"
+        url: "https://search.proquest.com/openview/4d56bbdf8f3bbc9f1270f82f527ce096/1?pq-origsite=gscholar&cbl=18750&diss=y"
       }
     ]
   },
