@@ -512,6 +512,13 @@ const publications = [
         url: "https://doi.org/10.1038/s41467-026-77720-9"
       },
       {
+        title: "A reference-grade chromosome-level genome assembly of a historically important U.S. bread wheat cultivar Timstein",
+        authors: "J Singh, S Gudi, PJ Maughan, S Seneviratne, KLD Running, G Singh, U Gill, JD Faris, R Gupta",
+        journal: "<i>Scientific Data</i> 13",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41597-026-07930-9"
+      },
+      {
         title: "Novel genomic regions associated with adult-plant resistance to multiple fungal pathogens in wheat (<i>Triticum aestivum</i> L.) revealed by DArT marker sequencing",
         authors: "E Czembor, Ł Stępień, JH Czembor",
         journal: "<i>Journal of Applied Genetics</i> 67(3)",
@@ -601,6 +608,13 @@ const publications = [
         journal: "<i>Theoretical and Applied Genetics</i> 137(8)",
         year: 2024,
         url: "https://doi.org/10.1007/s00122-024-04700-2"
+      },
+      {
+        title: "Influence of Environment, Risk of Disease Occurrence and Cultivar Stability to <i>Stagonospora nodorum</i> Blotch in Winter Wheat",
+        authors: "VC Garnica",
+        journal: "Doctoral dissertation, North Carolina State University",
+        year: 2024,
+        url: "https://www.lib.ncsu.edu/resolver/1840.20/4445"
       },
       {
         title: "Interaction of wheat-<i>Parastagonospora nodorum</i> isolates: Exploring host susceptibility and fungal virulence",
