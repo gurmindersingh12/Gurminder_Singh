@@ -159,42 +159,85 @@ const publications = [
     ]
   },    
   {
-    title: "Protein kinase-major sperm protein (PK-MSP) genes mediate recognition of the fungal necrotrophic effector SnTox3 to cause septoria nodorum blotch in wheat",
-    authors: "Zhang Z, Running K, Seneviratne S, Haugrud A, Szabo-Hever A, <u><strong>Singh G</strong></u>, Holušová K, Molnár I, Doležel J, Friesen TL, and Faris JD",
-    journal: "<i>Molecular Plant-Microbe Interactions</i> 38:315-327",
+    id: "2025-pk-msp-sntox3",
+    page: "publications/2025-pk-msp-sntox3/",
+    title: "Protein Kinase-Major Sperm Protein (PK-MSP) Genes Mediate Recognition of the Fungal Necrotrophic Effector SnTox3 to Cause Septoria nodorum Blotch in Wheat",
+    authors: "Zhang Z, Running KLD, Seneviratne S, Peters Haugrud AR, Szabo-Hever A, <u><strong>Singh G</strong></u>, Holušová K, Molnár I, Doležel J, Friesen TL, and Faris JD",
+    journal: "<i>Molecular Plant-Microbe Interactions</i> 38(2), 315–327",
     year: 2025,
-    citations: 4,
-    url: "https://doi.org/10.1094/MPMI-10-24-0125-FI",
-    abstract: "The wheat-Parastagonospora nodorum pathosystem has emerged as a model system for plant-necrotrophic fungal pathogen interactions. In this system, fungal necrotrophic effectors (NEs) are recognized by specific host genes in an inverse gene-for-gene manner to induce programmed cell death (PCD) and other host responses, which leads to disease. We previously cloned a wheat gene (Snn3-D1) encoding protein kinase (PK) and major sperm protein (MSP) domains that recognizes the P. nodorum NE SnTox3. Here, we identified an Snn3-D1 homoeolog (Snn3-B1) and a paralog (Snn3-B2) that also recognize SnTox3 leading to susceptibility. DNA sequence divergence of Snn3-B1 and Snn3-B2 and differences in transcriptional expression patterns and 3D protein conformation were associated with a more severe PCD response conferred by Snn3-B2 compared to Snn3-B1. Both Snn3 proteins were localized to the nucleus and cytoplasm in wheat protoplasts suggesting they may have acquired novel functions compared to previously characterized MSP domain-containing proteins in other species. Snn3-B2 was previously shown to govern osmotic stress and salt tolerance indicating that PK-MSP genes can act in plant defense responses to both biotic and abiotic stresses. Evaluation of a large collection of wheat lines showed that several alleles of each gene, including absent alleles, exist within the germplasm. Diagnostic markers were developed for the absent alleles of both genes, which will prove useful for marker-assisted selection in wheat to eliminate SnTox3 sensitivity and achieve better disease resistance.",
+    url: "https://apsjournals.apsnet.org/doi/abs/10.1094/MPMI-10-24-0125-FI",
+    abstract: "<strong>Abstract:</strong> The wheat-<i>Parastagonospora nodorum</i> pathosystem has emerged as a model system for plant-necrotrophic fungal pathogen interactions. In this system, fungal necrotrophic effectors are recognized by specific host genes in an inverse gene-for-gene manner to induce programmed cell death and other host responses, which leads to disease. We previously cloned a wheat gene (<i>Snn3-D1</i>) encoding protein kinase and major sperm protein domains that recognizes the <i>P. nodorum</i> necrotrophic effector SnTox3. Here, we identified an <i>Snn3-D1</i> homoeolog (<i>Snn3-B1</i>) and a paralog (<i>Snn3-B2</i>) that also recognize SnTox3, leading to susceptibility. DNA sequence divergence of <i>Snn3-B1</i> and <i>Snn3-B2</i> and differences in transcriptional expression patterns and three-dimensional protein conformation were associated with a more severe programmed cell death response conferred by <i>Snn3-B2</i> compared with <i>Snn3-B1</i>. Both Snn3 proteins were localized to the nucleus and cytoplasm in wheat protoplasts, suggesting that they may have acquired novel functions compared with previously characterized major sperm protein domain-containing proteins in other species. <i>Snn3-B2</i> was previously shown to govern osmotic stress and salt tolerance, indicating that protein kinase-major sperm protein genes can act in plant defense responses to both biotic and abiotic stresses. Evaluation of a large collection of wheat lines showed that several alleles of each gene, including absent alleles, exist within the germplasm. Diagnostic markers were developed for the absent alleles of both genes, which will prove useful for marker-assisted selection in wheat to eliminate SnTox3 sensitivity and achieve better disease resistance.",
     citingPapers: [
       {
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
+      },
+      {
+        title: "Genetic dissection of seedling resistance to septoria nodorum blotch resistance in a nested association mapping panel derived from synthetic hexaploid wheat lines and bread wheat",
+        authors: "A Karmacharya, D Lhamo, H-C Chang, J Fiedler, TL Friesen, JD Faris, S Yang, YQ Gu, SS Xu, Z Liu, X Zhang",
+        journal: "<i>Plant Disease</i>",
+        year: 2026,
+        url: "https://doi.org/10.1094/PDIS-01-26-0156-RE"
+      },
+      {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
+        year: 2026,
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
+      },
+      {
+        title: "Transcriptomic analysis reveals SnTox8-mediated reprogramming of wheat defence signalling",
+        authors: "AA Padukka Vidanalage, KK Gagalova, E Furuki, F Kamphuis, K Rybak, S Periyannan, M Gibberd, HTT Phan",
+        journal: "<i>bioRxiv</i> preprint",
+        year: 2026,
+        url: "https://doi.org/10.64898/2026.07.02.736222"
+      },
+      {
+        title: "Fluorescence-Based Absent Allele-Specific Amplification (FAASA) for High-Throughput Detection of Absent Alleles",
+        authors: "KLD Running, S Seneviratne, Z Zhang, G Singh, JD Fiedler, JD Faris",
+        journal: "<i>Bio-protocol</i> 16(6)",
+        year: 2026,
+        url: "https://doi.org/10.21769/BioProtoc.5633"
+      },
+      {
+        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Research Square</i> preprint",
         year: 2026,
         url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
-        title: "Fluorescence-based absent allele-specific amplification (FAASA) for high-throughput detection of absent alleles",
-        authors: "Running KLD, Seneviratne S, Zhang Z, Singh G, Fiedler J, and Faris JD",
-        journal: "<i>Bio-protocol</i>",
-        year: 2026,
-        url: ""
-      },
-      {
-        title: "A viral brake on bloom: BYDV-GAV delays flowering via VOZ degradation",
-        authors: "Prakash V, and Singh J",
-        journal: "<i>Molecular Plant-Microbe Interactions</i>",
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
-        url: "https://doi.org/10.1094/MPMI-05-25-0060-CM"
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
       },
       {
-        title: "Fine grain: molecular, cellular, and genomic details of cereal crop diseases",
-        authors: "Derevnina L, Krasileva KV, Schwessinger B, and Wilson RA",
-        journal: "<i>Molecular Plant-Microbe Interactions</i>",
+        title: "Fine Grain: Molecular, Cellular, and Genomic Details of Cereal Crop Diseases",
+        authors: "L Derevnina, KV Krasileva, B Schwessinger, RA Wilson",
+        journal: "<i>Molecular Plant-Microbe Interactions</i> 38(2)",
         year: 2025,
         url: "https://doi.org/10.1094/MPMI-04-25-0040-CM"
-      }      
+      },
+      {
+        title: "Elucidating the Mechanism of Necrotrophic Effector Regulation in a Fungal Pathogen of Wheat",
+        authors: "S Morikawa",
+        journal: "Doctoral dissertation, Curtin University",
+        year: 2025,
+        url: "https://curate.curtin.edu.au/articles/thesis/Elucidating_the_Mechanism_of_Necrotrophic_Effector_Regulation_in_a_Fungal_Pathogen_of_Wheat/31741237"
+      },
+      {
+        title: "Identification, introgression, and validation of major resistance genes involved in rapeseed quantitative resistance to <i>Leptosphaeria maculans</i>, identified by an innovative effectoromics approach",
+        authors: "C Rabeau",
+        journal: "Doctoral dissertation, Université Paris-Saclay",
+        year: 2025,
+        url: "https://theses.hal.science/tel-05890511"
+      }
     ]
   },  
   {
