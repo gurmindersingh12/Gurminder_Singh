@@ -19,16 +19,7 @@ const publications = [
     year: 2026,
     url: "https://www.nature.com/articles/s41467-026-77720-9",
     abstract: "<strong>Abstract:</strong> Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene <i>Tsc2</i> through positional cloning, mutagenesis, and transgenic complementation. <i>Tsc2</i> encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in <i>Tsc2</i> occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of <i>Tsc2</i> through conventional breeding using a diagnostic marker or disruption of <i>Tsc2</i> by gene editing can be used to improve tan spot resistance in wheat.",
-    citingPapers: [
-      {
-        title: "Mancha amarilla de la hoja del trigo (<i>Pyrenophora tritici-repentis</i>)",
-        authors: "Cátedra de Fitopatología, Facultad de Agronomía, Universidad de Buenos Aires",
-        journal: "<i>Herbario Virtual</i> · University resource",
-        // The guide's 2026 revision cites the published article. Its original page predates the paper.
-        citationYear: 2026,
-        url: "https://herbariofitopatologia.agro.uba.ar/?page_id=227"
-      }
-    ]
+    citingPapers: []
   },
   {
     id: "2026-timstein",
