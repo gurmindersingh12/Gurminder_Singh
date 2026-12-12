@@ -66,34 +66,56 @@ const publications = [
     ]
   },
   {
+    id: "2025-phd-dissertation",
+    page: "publications/2025-phd-dissertation/",
     title: "Genomic and Functional Characterization of the Tan Spot Susceptibility Gene <i>Tsc2</i> in Wheat",
     authors: "<u><strong>Singh, Gurminder</strong></u>",
-    journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
+    journal: "<i>Doctoral dissertation</i>, North Dakota State University, Fargo, ND, USA",
     year: 2025,
-    citations: 3,
-    url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses",
+    url: "https://www.proquest.com/docview/3217054618",
     abstract: "Tan spot, caused by the necrotrophic fungus <i>Pyrenophora tritici-repentis</i>, continues to threaten global wheat production, sometimes reducing yields by over 50% under conducive conditions. The interaction between the fungal necrotrophic effector Ptr ToxB and the host susceptibility gene <i>Tsc2</i> initiates leaf chlorosis and drives disease progression. Although <i>Tsc2</i> was previously localized to chromosome arm 2BS, the underlying gene has not been identified. In this thesis, I used high-resolution genetic mapping, EMS mutagenesis, TILLING, and transgenic complementation to demonstrate that <i>Tsc2</i> is a member of an unconventional exocyst subunit encoded by the gene <i>TtExo70FX15</i>. Functional analyses revealed that <i>Tsc2</i> was broadly expressed in various wheat tissues but downregulated in leaves after Ptr ToxB exposure. Structural modeling and subcellular localization experiments suggest that Tsc2 has diverged from canonical exocyst functions, highlighting a unique “hijacking” scenario by a necrotrophic pathogen. Yeast two-hybrid assays revealed no direct binding between Tsc2 and Ptr ToxB, implying that additional host factors mediate susceptibility. Sequencing of 409 diverse wheat accessions uncovered five major <i>Tsc2</i> haplotypes. One canonical haplotype consistently correlated with sensitivity, whereas others often lacking a 21-nucleotide deletion or bearing nonsynonymous SNPs abolished or reduced Ptr ToxB-induced chlorosis. To support breeding applications, I developed a high-throughput marker (<i>fcp1066</i>) that specifically detected absent alleles of <i>Tsc2</i> associated with insensitivity. Validation in over 1,500 wheat lines confirmed its efficacy, opening avenues for marker-assisted selection aimed at eliminating this susceptibility gene from breeding pipelines. These findings provide insights into how necrotrophic effectors may exploit host exocyst components for disease development. By elucidating the role of <i>Tsc2</i> in Ptr ToxB susceptibility and establishing a rapid genotyping assay, this work offers a foundation for reducing tan spot severity in both durum and bread wheat, supporting more resilient wheat production.",
     citingPapers: [
       {
-        title: "Improved reannotations of <i>Aegilops umbellulata</i> (PI 554389) genome and transcriptomics data provides candidates for leaf rust resistance for wheat improvement",
-        authors: "Singh J, Gudi S, Maughan PJ, Gupta R, and Gill U",
-        journal: "<i>Scientific Reports</i>",
-        year: 2025,
-        url: "https://doi.org/10.21203/rs.3.rs-7539367/v1"
+        title: "Resistance to the oat leaf blotch pathogen (<i>Pyrenophora avenae</i>) is delimited to a region of chromosome 1D that harbors a candidate resistance kinase fusion protein",
+        authors: "AD Beattie, PE Eckstein, A Woitas, TS Grewal, LJ Griffith, XM Zhang, N Kamal, N Pavuluri, C McCartney",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(8)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05313-7"
       },
       {
-        title: "Development of genomic resources and exploration of disease resistance in <i>Aegilops umbellulata</i> to improve the cultivated wheat",
-        authors: "Singh, J",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
-        year: 2025,
-        url: "https://www.proquest.com/docview/3248177347/E98FD438024B4F25PQ/1?accountid=6766&sourcetype=Dissertations%20&%20Theses"
+        title: "Functional Characterization of the <i>Colletotrichum lentis</i> Effector ClToxB",
+        authors: "C Kolb",
+        journal: "Master’s thesis, University of Saskatchewan",
+        year: 2026,
+        url: "https://harvest.usask.ca/items/2d69de42-9fa2-4bda-944e-b2444dbba832"
       },
       {
         title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "Singh G, Acharya K, Mumia B, Ranabhat S, Ojha E, Singh J, Gill U, Walkowiak S, Chawla HS, Li X, Faris JD, Liu Z, and Yan G",
-        journal: "<i>Theoretical and Applied Genetics</i>",
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(1)",
         year: 2026,
         url: "https://doi.org/10.1007/s00122-025-05112-6"
+      },
+      {
+        title: "Improved reannotations of <i>Aegilops umbellulata</i> (PI 554389) genome and transcriptomics data provide candidates for leaf rust resistance for wheat improvement",
+        authors: "J Singh, S Gudi, PJ Maughan, R Gupta, U Gill",
+        journal: "<i>Scientific Reports</i> 15(1)",
+        year: 2025,
+        url: "https://doi.org/10.1038/s41598-025-29241-6"
+      },
+      {
+        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
+        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
+        journal: "<i>Research Square</i> preprint",
+        year: 2025,
+        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
+      },
+      {
+        title: "Development of genomic resources and exploration of disease resistance in <i>Aegilops umbellulata</i> to improve the cultivated wheat",
+        authors: "J Singh",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3248177347"
       }
     ]
   },  
