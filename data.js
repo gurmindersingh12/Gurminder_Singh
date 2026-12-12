@@ -547,7 +547,7 @@ const publications = [
         url: "https://doi.org/10.1094/PHYTO-12-24-0398-R"
       },
       {
-        title: "Identification of Septoria nodorum Blotch Susceptibility Genes in Hard Winter Wheat",
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
         authors: "AM Ara",
         journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
@@ -791,13 +791,29 @@ const conferences = [
     citingPapers: []
   },
   {
-    title: "Molecular cloning of the septoria nodorum blotch susceptibility gene <i>Snn2</i> in wheat",
+    title: "Molecular Cloning of the Septoria nodorum Blotch Susceptibility Gene <i>Snn2</i> in Wheat",
     authors: "Seneviratne S, Zhang Z, Running K, Peters Haugrud AR, Szabo-Hever A, <u><strong>Singh G</strong></u>, Acharya K, Fiedler JD, Mclean P, Xu SS, Yang S, Friesen TL, and Faris JD",
     conference: "<i>Plant and Animal Genome XXXI (PAG 31)</i> Conference, San Diego, California",
     year: 2024,
+    page: "publications/2024-snn2-wheat/",
     url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=410372",
-    abstract: "Septoria nodorum blotch (SNB) of wheat is a destructive foliar and glume disease caused by the necrotrophic fungal pathogen <i>Parastagonospora nodorum</i>. The disease is initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by dominant host sensitivity genes in wheat in an inverse gene-for-gene manner. Multiple host sensitivity genes and NEs have been identified in this pathosystem, and some NEs interact with more than one host sensitivity gene. <i>Snn2</i>, which is located on the chromosome 2DS, is the first host gene that was found to be interacting with the necrotrophic effector SnTox267. The objective of this study is to clone and characterize the Snn2 gene. Towards the molecular cloning of <i>Snn2</i>, a saturated genetic linkage map was constructed using a segregating population of 164 F<sub>7:8</sub> recombinant inbred lines. The map was saturated with markers identified through SNP genotyping using the 90K iSelect wheat SNP chip, as well as simple sequence repeat (SSR) markers developed based on whole-genome sequence scaffolds, wheat survey sequences, and the IWGSC RefSeq v1.0 reference genome. A high-resolution map was then developed using an F<sub>2</sub> population derived from a cross between the SnTox267-insensitive wheat line BR34 and the SnTox267-sensitive line BG301. Over 10,000 gametes were screened for high resolution mapping, and <i>Snn2</i> was delineated to a genetic interval of 0.58 cM, which corresponds to a physical segment of 0.96 Mb on Chinese Spring reference genome. A total of 45 high confidence genes were identified in this region, which included eight NB-ARC domain-containing genes and ten protein kinase (PK)-containing genes. Analyses of EMS-induced SnTox267-insensitive mutants and genome-wide association studies indicated that one of the PK-major sperm protein (PK-MSP) genes is a strong candidate for Snn2. CRISPR/Cas9-mediated gene editing revealed that the inactivation of this candidate gene can transform the sensitive wheat variety Bobwhite to become insensitive to SnTox267, confirming it as the <i>Snn2</i> gene. Currently, a gene complementation experiment is being carried out to further validate the cloning of Snn2. Additionally, work is in progress to characterize <i>Snn2</i> and other SnTox267-sensitivity genes. The findings of this study increase our understanding of wheat-<i>P. nodorum</i> pathosystem and will help to develop better host resistance against SNB through genetic manipulation.",
-    citingPapers: []
+    abstract: "Septoria nodorum blotch (SNB) of wheat is a destructive foliar and glume disease caused by the necrotrophic fungal pathogen <i>Parastagonospora nodorum</i>. The disease is initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by dominant host sensitivity genes in wheat in an inverse gene-for-gene manner. Multiple host sensitivity genes and NEs have been identified in this pathosystem, and some NEs interact with more than one host sensitivity gene. <i>Snn2</i>, which is located on the chromosome 2DS, is the first host gene that was found to be interacting with the necrotrophic effector SnTox267. The objective of this study is to clone and characterize the <i>Snn2</i> gene. Towards the molecular cloning of <i>Snn2</i>, a saturated genetic linkage map was constructed using a segregating population of 164 F<sub>7:8</sub> recombinant inbred lines. The map was saturated with markers identified through SNP genotyping using the 90K iSelect wheat SNP chip, as well as simple sequence repeat (SSR) markers developed based on whole-genome sequence scaffolds, wheat survey sequences, and the IWGSC RefSeq v1.0 reference genome. A high-resolution map was then developed using an F<sub>2</sub> population derived from a cross between the SnTox267-insensitive wheat line BR34 and the SnTox267-sensitive line BG301. Over 10,000 gametes were screened for high resolution mapping, and <i>Snn2</i> was delineated to a genetic interval of 0.58 cM, which corresponds to a physical segment of 0.96 Mb on Chinese Spring reference genome. A total of 45 high confidence genes were identified in this region, which included eight NB-ARC domain-containing genes and ten protein kinase (PK)-containing genes. Analyses of EMS-induced SnTox267-insensitive mutants and genome-wide association studies indicated that one of the PK-major sperm protein (PK-MSP) genes is a strong candidate for <i>Snn2</i>. CRISPR/Cas9-mediated gene editing revealed that the inactivation of this candidate gene can transform the sensitive wheat variety Bobwhite to become insensitive to SnTox267, confirming it as the <i>Snn2</i> gene. Currently, a gene complementation experiment is being carried out to further validate the cloning of <i>Snn2</i>. Additionally, work is in progress to characterize <i>Snn2</i> and other SnTox267-sensitivity genes. The findings of this study increase our understanding of wheat-<i>P. nodorum</i> pathosystem and will help to develop better host resistance against SNB through genetic manipulation.",
+    citingPapers: [
+      {
+        title: "Identification of septoria nodorum blotch susceptibility genes in hard winter wheat",
+        authors: "AM Ara, DJ Holmes, TL Friesen, BF Carver, G Bai, P St. Amand, A Bernado, R Sharma, M Aoun",
+        journal: "<i>Theoretical and Applied Genetics</i> 139(10)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s00122-026-05359-7"
+      },
+      {
+        title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
+        authors: "AM Ara",
+        journal: "Master’s thesis, Oklahoma State University",
+        year: 2025,
+        url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
+      }
+    ]
   },
   {
     title: "Molecular mapping of a novel genetic locus governing enhanced susceptibility to tan spot in durum wheat",
