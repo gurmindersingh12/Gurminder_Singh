@@ -8,7 +8,7 @@
   <meta name="author" content="Gurminder Singh">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Portfolio | Gurminder Singh, PhD">
-  <meta property="og:description" content="Research, experience and conference presentations in plant pathology, genetics and bioinformatics.">
+  <meta property="og:description" content="Research, experience and selected awards in plant pathology, genetics and bioinformatics.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://gurmindersingh12.github.io/Gurminder_Singh/portfolio.html">
   <meta property="og:image" content="https://gurmindersingh12.github.io/Gurminder_Singh/assets/profile.webp">
@@ -16,6 +16,7 @@
   <link rel="canonical" href="https://gurmindersingh12.github.io/Gurminder_Singh/portfolio.html">
   <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml">
   <script>
+    if (location.hash === '#talks') location.replace('talks/' + location.search);
     try {
       if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch (_) {}
@@ -67,7 +68,7 @@
     </section>
 
     <nav class="section-nav" aria-label="Portfolio sections">
-      <a href="#work">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#talks">Presentations</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
+      <a href="#work">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
     </nav>
 
     <section id="work" class="cv-section" aria-labelledby="work-title">
@@ -122,22 +123,6 @@
       </dl>
     </section>
 
-    <section id="talks" class="cv-section" aria-labelledby="talks-title">
-      <div class="section-label">
-        <h2 id="talks-title">Talks and posters</h2>
-        <a href="talks/">All conference abstracts</a>
-      </div>
-      <div class="conference-browser" hidden>
-        <div class="toolbar" role="search" aria-label="Filter conference presentations">
-          <label>Search talks and posters<input id="conference-search" type="search" autocomplete="off"></label>
-          <label>Year<select id="conference-year"><option value="all">All years</option></select></label>
-        </div>
-        <p id="conference-summary" class="count" role="status"></p>
-        <div id="conferences-list"></div>
-        <button id="toggle-conferences" class="text-button" type="button" hidden>Show all talks</button>
-      </div>
-    </section>
-
     <section id="recognition" class="cv-section" aria-labelledby="recognition-title">
       <h2 id="recognition-title">Awards and leadership</h2>
       <ul class="awards-list">
@@ -157,11 +142,6 @@
     </section>
   </main>
 
-  <dialog id="detail-dialog" aria-labelledby="dialog-title">
-    <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
-    <div id="dialog-content"></div>
-  </dialog>
-  <template id="empty-state-template"><p class="empty-state">No matching presentations. Try another keyword or year.</p></template>
   <script src="data.js?v=3"></script>
   <script src="scripts.js"></script>
 </body>
