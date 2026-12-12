@@ -23,10 +23,22 @@
   }
   if (!totals.size) return;
 
+  function renderMetrics(period, since) {
+    const counts = works.map(({ citations }) => since
+      ? citations.filter(entry => yearOf(entry) >= since).length
+      : citations.length
+    ).sort((a, b) => b - a);
+    const hIndex = counts.filter((count, index) => count >= index + 1).length;
+    const i10Index = counts.filter(count => count >= 10).length;
+    document.getElementById('citation-' + period).textContent = counts.reduce((sum, count) => sum + count, 0);
+    document.getElementById('h-index-' + period).textContent = hIndex;
+    document.getElementById('i10-index-' + period).textContent = i10Index;
+  }
+
   const since = new Date().getFullYear() - 5;
   document.getElementById('recent-period').textContent = 'Since ' + since;
-  document.getElementById('citation-total').textContent = citations.length;
-  document.getElementById('citation-recent').textContent = citations.filter(entry => yearOf(entry) >= since).length;
+  renderMetrics('total');
+  renderMetrics('recent', since);
 
   const dialog = document.getElementById('citation-details');
   const select = document.getElementById('citation-year');
