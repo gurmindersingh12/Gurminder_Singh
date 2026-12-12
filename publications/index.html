@@ -8,6 +8,9 @@
   <link rel="canonical" href="https://gurmindersingh12.github.io/Gurminder_Singh/publications/">
   <link rel="icon" href="../assets/site-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="publications.css">
+  <link rel="stylesheet" href="citations.css">
+  <script src="../data.js" defer></script>
+  <script src="citations.js" defer></script>
   <meta property="og:title" content="Publications | Gurminder Singh">
   <meta property="og:description" content="Journal publications, theses and conference abstracts by Gurminder Singh.">
   <meta property="og:type" content="website">
@@ -32,6 +35,24 @@
         </div>
       </div>
     </div>
+    <aside class="citation-panel" aria-labelledby="citation-heading" hidden>
+      <div class="citation-heading">
+        <h2 id="citation-heading">Cited by</h2>
+        <button type="button" id="all-citations" aria-haspopup="dialog">View all</button>
+      </div>
+      <table class="citation-metrics" aria-label="Citation totals">
+        <thead>
+          <tr><th></th><th scope="col">All</th><th scope="col" id="recent-period"></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Citations</th><td id="citation-total"></td><td id="citation-recent"></td></tr>
+        </tbody>
+      </table>
+      <div class="citation-chart" role="group" aria-label="Citations by year">
+        <div class="chart-scale" aria-hidden="true"></div>
+        <div class="chart-years"></div>
+      </div>
+    </aside>
     <table aria-label="Publications">
       <thead>
         <tr><th scope="col">Title</th><th scope="col">Cited by</th><th scope="col">Year</th></tr>
@@ -193,5 +214,13 @@
       </tbody>
     </table>
   </main>
+  <dialog id="citation-details" aria-labelledby="detail-title">
+    <form method="dialog">
+      <h2 id="detail-title">Citations</h2>
+      <select id="citation-year" aria-label="Citation year"></select>
+      <button type="submit" aria-label="Close" autofocus>×</button>
+    </form>
+    <div class="citation-results"></div>
+  </dialog>
 </body>
 </html>

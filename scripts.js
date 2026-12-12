@@ -358,7 +358,8 @@
   }
 
   function renderStats() {
-    const citationTotal = publicationData.reduce((sum, item) => sum + getCitationCount(item), 0);
+    const citedWorks = [...publicationData, ...conferenceEntries.filter(item => item.page)];
+    const citationTotal = citedWorks.reduce((sum, item) => sum + getCitationCount(item), 0);
     const stats = {
       '#stat-publications': publicationData.length,
       '#stat-conferences': conferenceEntries.length,

@@ -24,6 +24,8 @@ const publications = [
         title: "Mancha amarilla de la hoja del trigo (<i>Pyrenophora tritici-repentis</i>)",
         authors: "Cátedra de Fitopatología, Facultad de Agronomía, Universidad de Buenos Aires",
         journal: "<i>Herbario Virtual</i> · University resource",
+        // The guide's 2026 revision cites the published article. Its original page predates the paper.
+        citationYear: 2026,
         url: "https://herbariofitopatologia.agro.uba.ar/?page_id=227"
       }
     ]
