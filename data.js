@@ -86,13 +86,6 @@ const publications = [
         journal: "<i>Phytopathology</i>",
         year: 2026,
         url: "https://doi.org/10.1094/PHYTO-05-26-0166-R"
-      },
-      {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
-        journal: "<i>Research Square</i> preprint",
-        year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       }
     ]
   },
@@ -171,13 +164,6 @@ const publications = [
         journal: "<i>Scientific Reports</i> 15(1)",
         year: 2025,
         url: "https://doi.org/10.1038/s41598-025-29241-6"
-      },
-      {
-        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
-        journal: "<i>Research Square</i> preprint",
-        year: 2025,
-        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
       },
       {
         title: "Development of genomic resources and exploration of disease resistance in <i>Aegilops umbellulata</i> to improve the cultivated wheat",
@@ -262,13 +248,6 @@ const publications = [
         url: "https://doi.org/10.1007/s00122-025-05112-6"
       },
       {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
-        journal: "<i>Research Square</i> preprint",
-        year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
-      },
-      {
         title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
         authors: "AM Ara",
         journal: "Master’s thesis, Oklahoma State University",
@@ -281,13 +260,6 @@ const publications = [
         journal: "<i>Вестник защиты растений</i> (Plant Protection News) 108(3)",
         year: 2025,
         url: "https://doi.org/10.31993/2308-6459-2025-108-3-17254"
-      },
-      {
-        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
-        journal: "<i>Research Square</i> preprint",
-        year: 2025,
-        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
       }
     ]
   },    
@@ -335,13 +307,6 @@ const publications = [
         journal: "<i>Bio-protocol</i> 16(6)",
         year: 2026,
         url: "https://doi.org/10.21769/BioProtoc.5633"
-      },
-      {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
-        journal: "<i>Research Square</i> preprint",
-        year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
         title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
@@ -410,13 +375,6 @@ const publications = [
         journal: "<i>bioRxiv</i> preprint",
         year: 2026,
         url: "https://doi.org/10.64898/2026.09.14.751556"
-      },
-      {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
-        journal: "<i>Research Square</i> preprint",
-        year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
       },
       {
         title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
@@ -501,13 +459,6 @@ const publications = [
         url: "https://doi.org/10.21769/BioProtoc.5633"
       },
       {
-        title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "G Singh, KLD Running, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, Z Zhang, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
-        journal: "<i>Research Square</i> preprint",
-        year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
-      },
-      {
         title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
         authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
         journal: "<i>Theoretical and Applied Genetics</i> 139(1)",
@@ -520,13 +471,6 @@ const publications = [
         journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
         url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
-      },
-      {
-        title: "Genetic analysis of a quantitative trait locus associated with resistance to the root-lesion nematode <i>Pratylenchus neglectus</i> in triticale",
-        authors: "G Singh, K Acharya, B Mumia, S Ranabhat, E Ojha, J Singh, U Gill, S Walkowiak, HS Chawla, X Li, J Faris, Z Liu, G Yan",
-        journal: "<i>Research Square</i> preprint",
-        year: 2025,
-        url: "https://doi.org/10.21203/rs.3.rs-7585385/v1"
       },
       {
         title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
@@ -742,13 +686,6 @@ const publications = [
         url: "https://www.proquest.com/docview/3106536557"
       },
       {
-        title: "Evolution, diversity, function, and marker-based elimination of the disease susceptibility gene <i>Snn1</i> in wheat",
-        authors: "S Seneviratne, G Shi, A Szabo-Hever, Z Zhang, AR Peters Haugrud, KLD Running, G Singh, RS Nandety, JD Fiedler, PE McClean, SS Xu, TL Friesen, JD Faris",
-        journal: "<i>bioRxiv</i> preprint",
-        year: 2024,
-        url: "https://doi.org/10.1101/2024.01.24.577084"
-      },
-      {
         title: "Genome-wide association mapping of resistance to the foliar diseases septoria nodorum blotch and tan spot in a global winter wheat collection",
         authors: "AR Peters Haugrud, G Shi, S Seneviratne, KLD Running, Z Zhang, G Singh, A Szabo-Hever, K Acharya, TL Friesen, Z Liu, JD Faris",
         journal: "<i>Molecular Breeding</i> 43(7)",
@@ -817,18 +754,18 @@ const publications = [
         url: "https://doi.org/10.1094/PHYTO-12-24-0398-R"
       },
       {
+        title: "Fair-Weather Friends: Sequential Coinfection Demonstrates Priority Effects in the Outcome of <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i> Polymicrobial Foliar Disease of Wheat",
+        authors: "L Lenzo, E John, J Bradley, G Thomas, D Bennett, K-C Tan",
+        journal: "<i>Plant Disease</i> 110(10)",
+        year: 2026,
+        url: "https://doi.org/10.1094/PDIS-11-25-2324-RE"
+      },
+      {
         title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
         authors: "AM Ara",
         journal: "Master’s thesis, Oklahoma State University",
         year: 2025,
         url: "https://search.proquest.com/openview/5e5a5bb28eff7487f8b8eeef4a69a581/1?pq-origsite=gscholar&cbl=18750&diss=y"
-      },
-      {
-        title: "Fair-weather friends: Unequal partnerships between <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i> define disease dynamics in wheat",
-        authors: "L Lenzo, E John, J Bradley, G Thomas, D Bennett, K-C Tan",
-        journal: "<i>bioRxiv</i> preprint",
-        year: 2025,
-        url: "https://doi.org/10.1101/2025.10.09.681059"
       },
       {
         title: "Identification and validation of a major QTL on chromosome 2A for wheat-<i>Parastagonospora nodorum</i> interactions",
@@ -892,13 +829,6 @@ const publications = [
         journal: "<i>Physiological and Molecular Plant Pathology</i> 130",
         year: 2024,
         url: "https://doi.org/10.1016/j.pmpp.2024.102235"
-      },
-      {
-        title: "Host susceptibility and fungal virulence in the wheat-<i>Parastagonospora nodorum</i> interactions",
-        authors: "R Choupannejad, B Sharifnabi, J Collemare, A Massah, J Gholami, R Mehrabi",
-        journal: "<i>Research Square</i> preprint",
-        year: 2023,
-        url: "https://doi.org/10.21203/rs.3.rs-3198290/v1"
       },
       {
         title: "Intelligent reprogramming of wheat for enhancement of fungal and nematode disease resistance using advanced molecular techniques",
