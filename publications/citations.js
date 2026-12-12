@@ -6,7 +6,7 @@
   const byPath = new Map();
   for (const work of records) {
     const path = work.page || (work.id && 'publications/' + work.id + '/');
-    if (path) byPath.set(new URL('../' + path, document.baseURI).href, work);
+    if (path) byPath.set(new URL(path, document.baseURI).href, work);
   }
 
   // Count each citation once per cited work, including the two poster abstracts.

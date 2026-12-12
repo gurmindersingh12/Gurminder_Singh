@@ -10,7 +10,6 @@
   const dialogContent = document.querySelector('#dialog-content');
   const dialogClose = document.querySelector('.dialog-close');
   const toggleConferencesButton = document.querySelector('#toggle-conferences');
-  const togglePublicationsButton = document.querySelector('#toggle-publications');
 
   const rawPublications = (() => {
     try {
@@ -32,11 +31,9 @@
     return [];
   })();
 
-  const publicationData = rawPublications.map((item, index) => ({ ...item, _index: index, _type: 'publication' }));
   const conferenceEntries = rawConferences.map((item, index) => ({ ...item, _index: index, _type: 'conference-entry' }));
   const conferenceData = groupConferences(conferenceEntries);
   let showAllConferences = false;
-  let showAllPublications = false;
 
   const allowedInlineTags = new Set(['I', 'EM', 'STRONG', 'B', 'U', 'SUB', 'SUP', 'BR']);
 
@@ -138,14 +135,6 @@
     return Number.parseInt(item?.citations ?? item?.citingPapers?.length, 10) || 0;
   }
 
-  // Use a publication's ID as its directory once the static page is available.
-  const publishedIds = new Set(['2020-ms-thesis']);
-
-  function publicationPage(item) {
-    const path = item.page || (publishedIds.has(item.id) ? `publications/${item.id}/` : '');
-    return isSafeURL(path) ? escapeHTML(path) : '';
-  }
-
   function getYears(items) {
     return [...new Set(items.map((item) => Number(item.year)).filter(Boolean))]
       .sort((a, b) => b - a);
@@ -161,59 +150,29 @@
     });
   }
 
-  function getSearchText(item, type) {
+  function getSearchText(item) {
     const fieldsFor = (entry) => [
       entry.title,
       entry.authors,
-      type === 'publication' ? entry.journal : entry.conference,
+      entry.conference,
       entry.abstract,
       entry.year,
     ];
 
-    const fields = type === 'conference' && Array.isArray(item._items)
+    const fields = Array.isArray(item._items)
       ? item._items.flatMap(fieldsFor)
       : fieldsFor(item);
 
     return fields.map(stripHTML).join(' ').toLowerCase();
   }
 
-  function matchesSearch(item, query, type) {
+  function matchesSearch(item, query) {
     if (!query) return true;
-    return getSearchText(item, type).includes(query.toLowerCase());
+    return getSearchText(item).includes(query.toLowerCase());
   }
 
-  function sortPublications(items, sortMode) {
-    const sorted = [...items];
-    if (sortMode === 'citations') {
-      return sorted.sort((a, b) => getCitationCount(b) - getCitationCount(a) || Number(b.year) - Number(a.year) || a._index - b._index);
-    }
-    if (sortMode === 'title') {
-      return sorted.sort((a, b) => stripHTML(a.title).localeCompare(stripHTML(b.title)));
-    }
-    if (sortMode === 'newest') {
-      return sorted.sort((a, b) => Number(b.year) - Number(a.year) || a._index - b._index);
-    }
-
-    return sorted.sort((a, b) => {
-      const priorityA = getPriorityScore(a);
-      const priorityB = getPriorityScore(b);
-      return priorityB - priorityA || Number(b.year) - Number(a.year) || a._index - b._index;
-    });
-  }
-
-  function getPriorityScore(item) {
-    const text = getSearchText(item, 'publication');
-    let score = 0;
-    if (text.includes('exo70') || text.includes('tsc2')) score += 50;
-    if (text.includes('crisper') || text.includes('crispr')) score += 20;
-    if (text.includes('nature communications')) score += 20;
-    if (text.includes('kasp') || text.includes('faasa') || text.includes('marker')) score += 10;
-    score += Math.min(getCitationCount(item), 20);
-    return score;
-  }
-
-  function inferTags(item, type) {
-    const text = getSearchText(item, type);
+  function inferTags(item) {
+    const text = getSearchText(item);
     const rules = [
       [/\b(tsc2|exo70|tan spot|ptr toxb)\b/i, 'Tsc2 / tan spot'],
       [/\bcrispr|gene editing|knockout\b/i, 'CRISPR validation'],
@@ -242,31 +201,25 @@
     return template ? template.innerHTML : '<div class="empty-state"><strong>No matches found.</strong></div>';
   }
 
-  function createResultCard(item, type) {
-    const isPublication = type === 'publication';
-    const isConferenceGroup = type === 'conference' && item.presentationCount > 1;
-    const venue = isPublication ? item.journal : item.conference;
-    const citationCount = getCitationCount(item);
-    const tags = inferTags(item, type);
+  function createConferenceCard(item) {
+    const isConferenceGroup = item.presentationCount > 1;
+    const venue = item.conference;
+    const tags = inferTags(item);
     const year = item.year || 'Year n/a';
     const title = sanitizeHTML(item.title || 'Untitled');
-    const page = isPublication ? publicationPage(item) : '';
     const venueText = venue ? sanitizeHTML(venue) : 'Not listed';
     const authors = truncate(item.authors || 'Authors not listed', 178);
-    const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
+    const venueLabel = isConferenceGroup ? 'Latest meeting' : 'Meeting';
 
     return `
       <article class="result-card" data-year="${escapeHTML(year)}">
         <div class="result-card-top">
           <span class="meta-pill accent">${escapeHTML(year)}</span>
-          ${isPublication && citationCount > 0 ? `<span class="meta-pill">${citationCount} citation${citationCount === 1 ? '' : 's'}</span>` : ''}
           ${isConferenceGroup ? `<span class="meta-pill">${item.presentationCount} presentations</span>` : ''}
         </div>
 
         <h3>
-          ${page
-            ? `<a class="title-button" href="${page}">${title}</a>`
-            : `<button class="title-button" type="button" data-detail-type="${type}" data-detail-index="${item._index}">${title}</button>`}
+          <button class="title-button" type="button" data-detail-index="${item._index}">${title}</button>
         </h3>
 
         <p class="card-meta-line"><strong>${venueLabel}:</strong> ${venueText}</p>
@@ -275,47 +228,11 @@
         ${tags.length ? `<div class="tag-row">${tags.map((tag) => `<span class="tag-pill">${escapeHTML(tag)}</span>`).join('')}</div>` : ''}
 
         <div class="card-actions">
-          <button class="card-button primary-action" type="button" data-detail-type="${type}" data-detail-index="${item._index}">${isPublication ? 'Abstract' : 'Details'}</button>
-          ${externalButton(item, isPublication ? 'Publication' : 'Abstract')}
+          <button class="card-button primary-action" type="button" data-detail-index="${item._index}">Details</button>
+          ${externalButton(item, 'Abstract')}
         </div>
       </article>
     `;
-  }
-
-  function renderPublications() {
-    const list = document.querySelector('#publications-list');
-    const summary = document.querySelector('#publication-summary');
-    const query = document.querySelector('#publication-search')?.value.trim() || '';
-    const year = document.querySelector('#publication-year')?.value || 'all';
-    const sortMode = document.querySelector('#publication-sort')?.value || 'newest';
-
-    if (!list) return;
-
-    if (!publicationData.length) {
-      list.innerHTML = '<div class="empty-state"><strong>Publication data did not load.</strong><p>Check that <code>data.js</code> is committed beside <code>index.html</code>.</p></div>';
-      if (summary) summary.textContent = '0 publications loaded';
-      return;
-    }
-
-    const filtered = sortPublications(publicationData.filter((item) => {
-      const yearMatch = year === 'all' || String(item.year) === year;
-      return yearMatch && matchesSearch(item, query, 'publication');
-    }), sortMode);
-
-    const shouldLimit = !showAllPublications && !query && year === 'all';
-    const visible = shouldLimit ? filtered.slice(0, 6) : filtered;
-
-    list.innerHTML = visible.length ? visible.map((item) => createResultCard(item, 'publication')).join('') : emptyStateHTML();
-
-    if (summary) {
-      summary.textContent = `${visible.length} of ${filtered.length} shown`;
-    }
-
-    if (togglePublicationsButton) {
-      const canToggle = !query && year === 'all' && filtered.length > 6;
-      togglePublicationsButton.hidden = !canToggle;
-      togglePublicationsButton.textContent = showAllPublications ? 'Show fewer publications' : `Show all ${filtered.length} publications`;
-    }
   }
 
   function renderConferences() {
@@ -335,14 +252,14 @@
     const filtered = conferenceData
       .filter((item) => {
         const yearMatch = year === 'all' || (Array.isArray(item._items) && item._items.some((entry) => String(entry.year) === year));
-        return yearMatch && matchesSearch(item, query, 'conference');
+        return yearMatch && matchesSearch(item, query);
       })
       .sort((a, b) => Number(b.year) - Number(a.year) || a._index - b._index);
 
     const shouldLimit = !showAllConferences && !query && year === 'all';
     const visible = shouldLimit ? filtered.slice(0, 6) : filtered;
 
-    list.innerHTML = visible.length ? visible.map((item) => createResultCard(item, 'conference')).join('') : emptyStateHTML();
+    list.innerHTML = visible.length ? visible.map(createConferenceCard).join('') : emptyStateHTML();
 
     if (summary) {
       const shown = visible.length;
@@ -357,10 +274,10 @@
   }
 
   function renderStats() {
-    const citedWorks = [...publicationData, ...conferenceEntries.filter(item => item.page)];
+    const citedWorks = [...rawPublications, ...conferenceEntries.filter(item => item.page)];
     const citationTotal = citedWorks.reduce((sum, item) => sum + getCitationCount(item), 0);
     const stats = {
-      '#stat-publications': publicationData.length,
+      '#stat-publications': rawPublications.length,
       '#stat-conferences': conferenceEntries.length,
       '#stat-citations': citationTotal,
     };
@@ -369,11 +286,6 @@
       const element = document.querySelector(selector);
       if (element) element.textContent = String(value);
     });
-  }
-
-  function getItem(type, index) {
-    const collection = type === 'publication' ? publicationData : conferenceData;
-    return collection[Number(index)];
   }
 
   function showDialog(html) {
@@ -386,34 +298,29 @@
     }
   }
 
-  function openDetail(item, type) {
+  function openDetail(item) {
     if (!item) return;
-    const isPublication = type === 'publication';
-    const isConferenceGroup = type === 'conference' && Array.isArray(item._items) && item._items.length > 1;
-    const venueLabel = isPublication ? 'Journal' : (isConferenceGroup ? 'Latest meeting' : 'Meeting');
-    const venue = isPublication ? item.journal : item.conference;
-    const citationCount = getCitationCount(item);
-    const page = isPublication ? publicationPage(item) : '';
+    const isConferenceGroup = Array.isArray(item._items) && item._items.length > 1;
+    const venueLabel = isConferenceGroup ? 'Latest meeting' : 'Meeting';
+    const venue = item.conference;
     const presentationList = isConferenceGroup
       ? `<div class="presentation-list"><strong>Presented at:</strong><ul>${item._items.map((entry) => `<li><span>${escapeHTML(entry.year || '')}</span>${sanitizeHTML(entry.conference || 'Not listed')}</li>`).join('')}</ul></div>`
       : '';
 
     showDialog(`
-      <p class="dialog-kicker">${isPublication ? 'Publication' : 'Conference output'} · ${escapeHTML(item.year || '')}</p>
+      <p class="dialog-kicker">Conference output · ${escapeHTML(item.year || '')}</p>
       <h2 id="dialog-title" class="dialog-title">${sanitizeHTML(item.title || 'Untitled')}</h2>
       <div class="dialog-meta">
         <div><strong>Authors:</strong> ${sanitizeHTML(item.authors || 'Not listed')}</div>
         <div><strong>${venueLabel}:</strong> ${sanitizeHTML(venue || 'Not listed')}</div>
         ${isConferenceGroup ? `<div><strong>Presentations:</strong> ${item._items.length}</div>` : ''}
-        ${isPublication && citationCount > 0 ? `<div><strong>Citations:</strong> ${citationCount}</div>` : ''}
       </div>
       <div class="dialog-body">
         ${item.abstract ? `<p>${sanitizeHTML(item.abstract)}</p>` : '<p>No abstract text is currently listed for this item.</p>'}
         ${presentationList}
       </div>
       <div class="dialog-actions">
-        ${page ? `<a class="button button-primary" href="${page}">View publication page</a>` : ''}
-        ${isSafeURL(item.url) ? `<a class="button ${page ? 'button-secondary' : 'button-primary'}" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Open ${isPublication ? 'publication' : 'abstract'} ↗</a>` : ''}
+        ${isSafeURL(item.url) ? `<a class="button button-primary" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">Open abstract ↗</a>` : ''}
       </div>
     `);
   }
@@ -477,27 +384,12 @@
   }
 
   function initEvents() {
-    const debouncedPubRender = debounce(renderPublications);
     const debouncedConfRender = debounce(renderConferences);
 
-    document.querySelector('#publication-search')?.addEventListener('input', debouncedPubRender);
-    document.querySelector('#publication-year')?.addEventListener('change', () => {
-      showAllPublications = false;
-      renderPublications();
-    });
-    document.querySelector('#publication-sort')?.addEventListener('change', () => {
-      showAllPublications = false;
-      renderPublications();
-    });
     document.querySelector('#conference-search')?.addEventListener('input', debouncedConfRender);
     document.querySelector('#conference-year')?.addEventListener('change', () => {
       showAllConferences = false;
       renderConferences();
-    });
-
-    togglePublicationsButton?.addEventListener('click', () => {
-      showAllPublications = !showAllPublications;
-      renderPublications();
     });
 
     toggleConferencesButton?.addEventListener('click', () => {
@@ -506,10 +398,9 @@
     });
 
     document.addEventListener('click', (event) => {
-      const detailButton = event.target.closest('[data-detail-type]');
+      const detailButton = event.target.closest('[data-detail-index]');
       if (detailButton) {
-        const item = getItem(detailButton.dataset.detailType, detailButton.dataset.detailIndex);
-        openDetail(item, detailButton.dataset.detailType);
+        openDetail(conferenceData[Number(detailButton.dataset.detailIndex)]);
       }
     });
 
@@ -531,10 +422,8 @@
   }
 
   function init() {
-    populateYearSelect(document.querySelector('#publication-year'), publicationData);
     populateYearSelect(document.querySelector('#conference-year'), conferenceEntries);
     renderStats();
-    renderPublications();
     renderConferences();
     initTheme();
     initNavigation();

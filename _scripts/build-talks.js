@@ -73,7 +73,7 @@ function abstractPage(group) {
 <body>
   <header>
     <nav aria-label="Site navigation">
-      <a class="name" href="../../publications/">Gurminder Singh</a>
+      <a class="name" href="../../">Gurminder Singh</a>
       <a href="../">Talks and posters</a>
     </nav>
   </header>
@@ -142,7 +142,7 @@ writePage('', `<!DOCTYPE html>
         <p>Plant pathology, genetics and bioinformatics</p>
         <div class="links">
           <a href="../portfolio.html">Portfolio</a>
-          <a href="../publications/">Publications</a>
+          <a href="../">Publications</a>
         </div>
       </div>
     </div>
@@ -169,7 +169,7 @@ ${[...talks.values()].map(row).join('\n')}
 
 for (const [id, group] of talks) writePage(id, abstractPage(group));
 
-const urls = ['publications/', 'talks/', 'portfolio.html'];
+const urls = ['', 'talks/', 'portfolio.html'];
 for (const dir of fs.readdirSync(path.join(root, 'publications'))) {
   if (fs.existsSync(path.join(root, 'publications', dir, 'index.html'))) urls.push('publications/' + dir + '/');
 }
