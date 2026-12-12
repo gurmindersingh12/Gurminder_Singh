@@ -364,88 +364,124 @@ const publications = [
     ]
   },
   {
-    title: "Association mapping of resistance to tan spot in the Global Durum Panel",
-    authors: "Szabo-Hever A, <u><strong>Singh G</strong></u>, Haugrud A, Running K, Seneviratne S, Zhang Z, Shi G, Bassi F, Maccaferri M, Cattivelli L, Tuberosa R, Friesen TL, Liu Z, Xu SS, and Faris JD",
-    journal: "<i>Phytopathology</i> 113:1967-1978",
+    id: "2023-global-durum-panel",
+    page: "publications/2023-global-durum-panel/",
+    title: "Association Mapping of Resistance to Tan Spot in the Global Durum Panel",
+    authors: "Szabo-Hever A, <u><strong>Singh G</strong></u>, Haugrud ARP, Running KLD, Seneviratne S, Zhang Z, Shi G, Bassi FM, Maccaferri M, Cattivelli L, Tuberosa R, Friesen TL, Liu Z, Xu SS, and Faris JD",
+    journal: "<i>Phytopathology</i> 113(10), 1967–1978",
     year: 2023,
-    citations: 11,
     url: "https://apsjournals.apsnet.org/doi/abs/10.1094/PHYTO-02-23-0043-R",
     abstract: "<strong>Abstract:</strong> Tan spot, caused by the necrotrophic fungal pathogen <i>Pyrenophora tritici-repentis</i> (<i>Ptr</i>), is an important disease of durum and common wheat worldwide. Compared with common wheat, less is known about the genetics and molecular basis of tan spot resistance in durum wheat. We evaluated 510 durum lines from the Global Durum Wheat Panel (GDP) for sensitivity to the necrotrophic effectors (NEs) Ptr ToxA and Ptr ToxB and for reaction to Ptr isolates representing races 1 to 5. Overall, susceptible durum lines were most prevalent in South Asia, the Middle East, and North Africa. Genome-wide association analysis showed that the resistance locus <i>Tsr7</i> was significantly associated with tan spot caused by races 2 and 3, but not races 1, 4, or 5. The NE sensitivity genes <i>Tsc1</i> and <i>Tsc2</i> were associated with susceptibility to Ptr ToxC- and Ptr ToxB-producing isolates, respectively, but <i>Tsn1</i> was not associated with tan spot caused by Ptr ToxA-producing isolates, which further validates that the <i>Tsn1</i>−Ptr ToxA interaction does not play a significant role in tan spot development in durum. A unique locus on chromosome arm 2AS was associated with tan spot caused by race 4, a race once considered avirulent. A novel trait characterized by expanding chlorosis leading to increased disease severity caused by the Ptr ToxB-producing race 5 isolate DW5 was identified, and this trait was governed by a locus on chromosome 5B. We recommend that durum breeders select resistance alleles at the <i>Tsr7</i>, <i>Tsc1</i>, <i>Tsc2</i>, and the chromosome 2AS loci to obtain broad resistance to tan spot.",
     citingPapers: [
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-        authors: "Singh G, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-        journal: "<i>Research Square; Nature Communications (under revision)</i>",
+        authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
+        journal: "<i>Nature Communications</i> 17",
         year: 2026,
-        url: "https://doi.org/10.21203/rs.3.rs-8788414/v1"
+        url: "https://doi.org/10.1038/s41467-026-77720-9"
       },
       {
-        title: "Genetic gains in durum wheat (<i>Triticum turgidum</i> ssp. <i>durum</i>) across the globe: yield, quality and adapting for variable weather patterns.",
-        authors: "Achilli AL, Avci MI, Haile TA, Martínez-Peña R, and Peters Haugrud, AR",
-        journal: "<i>Plant Breeding</i>",
-        year: 2025,
+        title: "From pathogen to pathobiome: Rethinking helminthosporium leaf blight resistance in wheat",
+        authors: "M Rathore, N Aggarwal, F Jan, RT Nisa, M Shakeel, MA Khan, MA Bhat, X He, F Naim, PK Singh, RR Mir",
+        journal: "<i>Current Plant Biology</i> 49",
+        year: 2026,
+        url: "https://doi.org/10.1016/j.cpb.2026.100650"
+      },
+      {
+        title: "Registration of ‘ND‐WGE‐23F2254’: A durum wheat breeding line with tan spot resistance adapted to the Northern Great Plains",
+        authors: "N Acharya, S Basyal, MM Islam, E Salsman, J Hegstad, Z Liu, J Fiedler, EM Elias, X Li",
+        journal: "<i>Journal of Plant Registrations</i> 20(3)",
+        year: 2026,
+        url: "https://doi.org/10.1002/plr2.70074"
+      },
+      {
+        title: "Identification of novel sources of resistance to Septoria tritici blotch, tan spot, and yellow rust in North African durum wheat landraces under field conditions",
+        authors: "S Ferjaoui, C Robbana, S Ghazouani, A Sebei, K Belguesmi, S Hamza",
+        journal: "<i>Cereal Research Communications</i> 54(3)",
+        year: 2026,
+        url: "https://doi.org/10.1007/s42976-026-00823-y"
+      },
+      {
+        title: "Functional Characterization of the <i>Colletotrichum lentis</i> Effector ClToxB",
+        authors: "C Kolb",
+        journal: "Master’s thesis, University of Saskatchewan",
+        year: 2026,
+        url: "https://harvest.usask.ca/items/2d69de42-9fa2-4bda-944e-b2444dbba832"
+      },
+      {
+        title: "Генетическая защита пшеницы от листостебельных болезней в Поволжье – проблемы и перспективы",
+        authors: "ОА Баранова, НВ Мироненко, ЭА Конькова",
+        journal: "<i>Вестник защиты растений</i> (Plant Protection News) 109(1)",
+        year: 2026,
+        url: "https://ia.spcras.ru/index.php/vizr/article/view/17386"
+      },
+      {
+        title: "Genetic Gains in Durum Wheat (<i>Triticum turgidum</i> ssp. <i>durum</i>) Across the Globe: Yield, Quality and Adapting for Variable Weather Patterns",
+        authors: "AL Achilli, MI Avci, TA Haile, R Martínez-Peña, AR Peters Haugrud",
+        journal: "<i>Plant Breeding</i> 145(1)",
+        year: 2026,
         url: "https://doi.org/10.1111/pbr.70029"
       },
       {
-        title: "Genomic and functional characterization of the tan spot susceptibility gene <i>Tsc2</i> in wheat",
-        authors: "Singh Gurminder",
-        journal: "<i>PhD Thesis</i>, North Dakota State University, Fargo, ND, USA",
-        year: 2025,
-        url: "https://www.proquest.com/docview/3217054618?pq-origsite=gscholar&fromopenview=true&sourcetype=Dissertations%20&%20Theses"
-      },
-      {
         title: "Development of diagnostic markers for the disease susceptibility gene <i>Tsn1</i> in wheat reveals novel resistance alleles and a new locus required for ToxA sensitivity",
-        authors: "Running K, Acharya K, Roth T, Singh G, Szabo-Hever A, Haugrud A, Fiedler J, Friesen TL, and Faris JD",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "KLD Running, K Acharya, TM Roth, G Singh, A Szabo-Hever, AR Peters Haugrud, JD Fiedler, TL Friesen, JD Faris",
+        journal: "<i>Theoretical and Applied Genetics</i> 138(7)",
         year: 2025,
         url: "https://doi.org/10.1007/s00122-025-04952-6"
       },
       {
-        title: "Molecular mapping of a novel tan spot susceptibility gene in durum wheat",
-        authors: "Roth TM",
-        journal: "<i>MS Thesis, North Dakota State University, Fargo, ND, USA</i>",
-        year: 2024,
-        url: "https://www.proquest.com/docview/3158247605?fromopenview=true&pq-origsite=gscholar&sourcetype=Dissertations%20&%20Theses"
+        title: "Genomic and Functional Characterization of the Tan Spot Susceptibility Gene <i>Tsc2</i> in Wheat",
+        authors: "G Singh",
+        journal: "Doctoral dissertation, North Dakota State University",
+        year: 2025,
+        url: "https://www.proquest.com/docview/3217054618"
       },
       {
-        title: "Evaluation of durum and hard red spring wheat panels for sensitivity to necrotrophic effectors produced by <i>Parastagonospora nodorum</i>",
-        authors: "Szabo-Hever A, Running K, Seneviratne S, Singh G, Zhang Z, Haugrud A, Maccaferri M, Tuberosa R, Friesen TL, Xu SS, Faris JD",
-        journal: "<em>Plant Disease</em>",
-        year: 2024,
+        title: "Evaluation of Durum and Hard Red Spring Wheat Panels for Sensitivity to Necrotrophic Effectors Produced by <i>Parastagonospora nodorum</i>",
+        authors: "A Szabo-Hever, KLD Running, S Seneviratne, G Singh, Z Zhang, AR Peters Haugrud, M Maccaferri, R Tuberosa, TL Friesen, SS Xu, JD Faris",
+        journal: "<i>Plant Disease</i> 109(4)",
+        year: 2025,
         url: "https://doi.org/10.1094/PDIS-05-24-0990-RE"
       },
       {
         title: "Evolution, diversity, and function of the disease susceptibility gene <i>Snn1</i> in wheat",
-        authors: "Seneviratne S, Shi G, Szabo-Hever A, Zhang Z, Haugrud A, Running K, <strong>Singh G</strong>, Nandety R, Fiedler J, McClean PE, Xu SS, Friesen TL, Faris JD",
-        journal: "<em>Biorxiv, 2024 - biorxiv.org</em>",
+        authors: "S Seneviratne, G Shi, A Szabo-Hever, Z Zhang, AR Peters Haugrud, KLD Running, G Singh, RS Nandety, JD Fiedler, PE McClean, SS Xu, TL Friesen, JD Faris",
+        journal: "<i>The Plant Journal</i> 119(4)",
         year: 2024,
         url: "https://doi.org/10.1111/tpj.16879"
       },
       {
         title: "Association mapping of tan spot and septoria nodorum blotch resistance in cultivated emmer wheat",
-        authors: "Lhamo D, Sun Q, Friesen TL, Karmacharya A, Li X, Fiedler J, Faris JD, Xia G, Luo M, Gu Y, Liu Z, Xu SS",
-        journal: "<em>Theoretical and Applied Genetics</em>",
+        authors: "D Lhamo, Q Sun, TL Friesen, A Karmacharya, X Li, JD Fiedler, JD Faris, G Xia, M Luo, Y-Q Gu, Z Liu, SS Xu",
+        journal: "<i>Theoretical and Applied Genetics</i> 137(8)",
         year: 2024,
         url: "https://doi.org/10.1007/s00122-024-04700-2"
       },
       {
+        title: "Molecular Mapping of a Novel Tan Spot Susceptibility Gene in Durum Wheat",
+        authors: "TM Roth",
+        journal: "Master’s thesis, North Dakota State University",
+        year: 2024,
+        url: "https://www.proquest.com/docview/3158247605"
+      },
+      {
+        title: "Marker Assisted Backcross Introgression of a Race Non-Specific QTL to Develop Durum Wheat Lines With Improved Tan Spot Resistance",
+        authors: "N Acharya",
+        journal: "Master’s thesis, North Dakota State University",
+        year: 2024,
+        url: "https://www.proquest.com/docview/3106536557"
+      },
+      {
         title: "Evolution, diversity, function, and marker-based elimination of the disease susceptibility gene <i>Snn1</i> in wheat",
-        authors: "Seneviratne S, Shi G, Szabo-Hever A, Zhang Z, Haugrud A, Running K, Singh G, Nandety R, Fiedler J, McClean PE, Xu SS, Friesen TL, Faris JD",
-        journal: "<em>The Plant Journal</em>",
+        authors: "S Seneviratne, G Shi, A Szabo-Hever, Z Zhang, AR Peters Haugrud, KLD Running, G Singh, RS Nandety, JD Fiedler, PE McClean, SS Xu, TL Friesen, JD Faris",
+        journal: "<i>bioRxiv</i> preprint",
         year: 2024,
         url: "https://doi.org/10.1101/2024.01.24.577084"
       },
       {
-        title: "Marker assisted backcross introgression of a race non-specific QTL to develop durum wheat lines with improved tan spot resistance",
-        authors: "Acharya N",
-        journal: "<i>MS Thesis, North Dakota State University, Fargo, ND, USA</i>",
-        year: 2024,
-        url: "https://www.proquest.com/docview/3106536557?fromopenview=true&pq-origsite=gscholar&sourcetype=Dissertations%20&%20Theses"
-      },
-      {
         title: "Genome-wide association mapping of resistance to the foliar diseases septoria nodorum blotch and tan spot in a global winter wheat collection",
-        authors: "Haugrud A, Shi G, Seneviratne S, Running K, Zhang Z, <strong>Singh G</strong>, Szabo-Hever A, Acharya K, Friesen TL, Liu Z, Faris JD",
-        journal: "<em>Molecular Breeding</em>",
+        authors: "AR Peters Haugrud, G Shi, S Seneviratne, KLD Running, Z Zhang, G Singh, A Szabo-Hever, K Acharya, TL Friesen, Z Liu, JD Faris",
+        journal: "<i>Molecular Breeding</i> 43(7)",
         year: 2023,
         url: "https://doi.org/10.1007/s11032-023-01400-5"
       }
