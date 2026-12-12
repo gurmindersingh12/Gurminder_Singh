@@ -1,13 +1,32 @@
 const publications = [
   {
-    title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
-    authors: "<u><strong>Singh G</strong></u>, Running KLD, Seneviratne S, Acharya K, Roth TM, Haugrud ARP, Zhang Z, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
-    journal: "<i>Nature Communications (under revision)</i>",
+    id: "2026-dry-bean-scn",
+    page: "publications/2026-dry-bean-scn/",
+    title: "Genomic Regions Associated with Resistance to Soybean Cyst Nematode (<i>Heterodera glycines</i>) Population HG Type 1.2.5.7 in Dry Beans (<i>Phaseolus vulgaris</i>)",
+    authors: "Poudyal P, Figueroa-Cerna J, Osorno JM, <u><strong>Singh G</strong></u>, and Yan G",
+    journal: "<i>Phytopathology</i> · Online ahead of print",
     year: 2026,
-    citations: 0,
-    url: "https://doi.org/10.21203/rs.3.rs-8788414/v1",
-    abstract: "Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene <i>Tsc2</i> through positional cloning, mutagenesis, and transgenic complementation. <i>Tsc2</i> encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in <i>Tsc2</i> occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of <i>Tsc2</i> through conventional breeding using a diagnostic marker or disruption of <i>Tsc2</i> by gene editing can be used to improve tan spot resistance in wheat. Target-region PCR, amplicon/Sanger sequencing, and CRISPR/Cas9 knockout validation confirmed a frameshift edit associated with conversion from Ptr ToxB sensitivity to insensitivity.",
+    url: "https://apsjournals.apsnet.org/doi/abs/10.1094/PHYTO-05-26-0166-R",
+    abstract: "<strong>Abstract:</strong> North Dakota, the largest dry bean (<i>Phaseolus vulgaris</i>) producing state in the United States, faces an emerging production threat caused by the soybean cyst nematode (SCN; <i>Heterodera glycines</i> Ichinohe, 1952). Host resistance is an effective management strategy, yet resistance to the virulent SCN population HG type 1.2.5.7 has not been genetically characterized in dry beans. In this study, 170 dry bean genotypes (113 breeding lines/cultivars and 57 germplasm accessions) were evaluated for response to HG type 1.2.5.7 under controlled conditions using the female index (FI) as the resistance phenotype. FI values ranged from 4.1 to 78.1%, with one genotype (PI 313733) classified as resistant, 35 moderately resistant, 104 moderately susceptible, and 30 susceptible. Genome-wide association analysis using 2,044 single-nucleotide polymorphism markers from the 3.8K Bean Panel chip and the BLINK model identified four significant marker–trait associations on chromosomes Pv02, Pv05, Pv07, and Pv11. Linkage disequilibrium-defined candidate intervals spanned 108 kb (Pv02), 1.50 Mb (Pv05), 798 kb (Pv07), and 1.45 Mb (Pv11), collectively containing 126 annotated genes: 20 on Pv02, 39 on Pv05, 35 on Pv07, and 32 on Pv11. The intervals contained putative genes annotated for signaling and transcriptional regulation, cell wall and carbohydrate metabolism, transport, and secondary metabolism. Together, these findings indicate that the response to HG type 1.2.5.7 in dry bean is quantitative and associated with multiple genomic regions. The identified intervals provide candidate targets for independent validation, fine mapping, functional analysis, and future marker development to support breeding for SCN resistance.",
     citingPapers: []
+  },
+  {
+    id: "2026-wheat-exo70",
+    page: "publications/2026-wheat-exo70/",
+    title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
+    authors: "<u><strong>Singh G</strong></u>, Running KLD, Zhang Z, Seneviratne S, Acharya K, Roth TM, Peters Haugrud AR, Szabo-Hever A, Kumari P, McClean PE, Liu Z, Yang S, and Faris JD",
+    journal: "<i>Nature Communications</i> 17(1), Article 10713",
+    year: 2026,
+    url: "https://www.nature.com/articles/s41467-026-77720-9",
+    abstract: "<strong>Abstract:</strong> Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene <i>Tsc2</i> through positional cloning, mutagenesis, and transgenic complementation. <i>Tsc2</i> encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in <i>Tsc2</i> occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of <i>Tsc2</i> through conventional breeding using a diagnostic marker or disruption of <i>Tsc2</i> by gene editing can be used to improve tan spot resistance in wheat.",
+    citingPapers: [
+      {
+        title: "Mancha amarilla de la hoja del trigo (<i>Pyrenophora tritici-repentis</i>)",
+        authors: "Cátedra de Fitopatología, Facultad de Agronomía, Universidad de Buenos Aires",
+        journal: "<i>Herbario Virtual</i> · University resource",
+        url: "https://herbariofitopatologia.agro.uba.ar/?page_id=227"
+      }
+    ]
   },
   {
     id: "2026-timstein",
