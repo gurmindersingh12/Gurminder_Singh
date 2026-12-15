@@ -106,12 +106,7 @@ function abstractPage(group) {
         <div><dt>Year</dt><dd>${entry.year}</dd></div>
         <div><dt>${group.length === 1 ? 'Conference' : 'Conferences'}</dt><dd>
           ${group.map(item => `<p>${meetingLink(item)}</p>`).join('\n          ')}
-        </dd></div>${[
-          ['Presenter', entry.presenter], ['Session', entry.session],
-          ['Scheduled time', entry.scheduled], ['Status', entry.status]
-        ].filter(([, value]) => value).map(([label, value]) =>
-          `\n        <div><dt>${label}</dt><dd>${inline(value)}</dd></div>`
-        ).join('')}
+        </dd></div>
       </dl>
     </article>
   </main>
