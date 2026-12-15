@@ -883,6 +883,20 @@ const publications = [
 
 const conferences = [
   {
+    title: "Exploiting Susceptibility: The Genes behind Tan Spot Chlorosis",
+    authors: "Katherine L.D. Running, Gurminder Singh, and Justin D. Faris",
+    talkId: "2027-tan-spot-chlorosis",
+    series: "Plant and Animal Genome Conference (PAG)",
+    conference: "<i>Plant and Animal Genome Conference (PAG 34)</i>, San Diego, California",
+    year: 2027,
+    presenter: "Katherine L.D. Running",
+    session: "New Approaches for Developing Disease Resistance in Cereals",
+    scheduled: "January 9, 2027 at 8:25 a.m. Pacific",
+    status: "Submitted",
+    abstract: "Tan spot is an economically important disease that affects both durum and bread wheat. In 2024, an estimated 16.7 million tons of wheat were lost globally due to tan spot infection, which would have been enough grain to produce 23.3 billion loaves of bread. Tan spot is caused by the necrotrophic fungal pathogen <i>Pyrenophora tritici-repentis</i> (<i>Ptr</i>). Susceptibility to <i>Ptr</i> is governed by compatible interactions between host-susceptibility genes and pathogen-produced necrotrophic effectors. The interaction between <i>Tsn1-B1</i> and ToxA leads to the formation of necrosis, while the <i>Tsc1</i>-ToxC and <i>Tsc2</i>-ToxB interactions lead to the formation of chlorosis. To identify and functionally validate <i>Tsc1</i> and <i>Tsc2</i>, mapped-based cloning approaches were combined with mutagenesis and transgenic complementation. <i>Tsc1</i> encodes a protein kinase-leucine rich repeat domain containing protein and likely acts as a cell surface receptor, while <i>Tsc2</i> encodes an Exo70-like protein that localizes to the nucleus and cytoplasm. Allelic diversity analyses of <i>Tsc1</i> and <i>Tsc2</i> in diversity panels identified haplotypes associated with insensitivity to ToxC and ToxB, respectively, allowing the development of diagnostic markers. We also demonstrated that tan spot resistance can be obtained through disruption of <i>Tsc2</i> with gene-based editing. Now, all three major tan spot susceptibility genes, <i>Tsn1-B1</i>, <i>Tsc1</i>, and <i>Tsc2</i>, are cloned and can be eliminated via marker assisted elimination, aiding in the development of varieties with genetic resistance to tan spot.",
+    citingPapers: []
+  },
+  {
   title: "Artificial intelligence (AI)-based detection and quantification of soybean cyst nematode",
   authors: "<u><strong>Singh G</strong></u>, Omotosho JP, Roy S, Kumar V, Poudel D, Dhami DS, Simkhada K, Plaisance A, Heilman-Morales AM, and Yan G",
   talkId: "2026-ai-soybean-cyst-nematode",
