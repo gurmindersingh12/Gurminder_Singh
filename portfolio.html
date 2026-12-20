@@ -17,10 +17,9 @@
   <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml">
   <script>
     if (location.hash === '#talks') location.replace('talks/' + location.search);
-    try {
-      if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
-    } catch (_) {}
   </script>
+  <link rel="stylesheet" href="publications/publications.css">
+  <link rel="stylesheet" href="publications/profile.css">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -28,6 +27,8 @@
     "@type": "Person",
     "@id": "https://gurmindersingh12.github.io/Gurminder_Singh/#author",
     "name": "Gurminder Singh",
+    "jobTitle": "Senior Scientist I",
+    "worksFor": {"@type": "Organization", "name": "Syngenta Seeds"},
     "description": "Plant pathology, genetics and bioinformatics",
     "image": "https://gurmindersingh12.github.io/Gurminder_Singh/assets/profile.webp",
     "email": "mailto:singh.gurminder456@outlook.com",
@@ -44,105 +45,57 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header>
-    <nav class="site-nav" aria-label="Site navigation">
-      <a href="./">Publications</a>
-      <a href="talks/">Talks and posters</a>
-      <a href="portfolio.html" aria-current="page">Portfolio</a>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme" hidden><span aria-hidden="true">☾</span></button>
+    <nav aria-label="Site navigation">
+      <span class="name" aria-current="page">Portfolio</span>
     </nav>
   </header>
-
   <main id="main-content">
-    <section id="home" class="profile" aria-labelledby="profile-name">
-      <img class="portrait" src="assets/profile.webp" width="640" height="640" alt="Portrait of Gurminder Singh" fetchpriority="high">
-      <div class="profile-copy">
-        <h1 id="profile-name">Gurminder Singh<span>, PhD</span></h1>
-        <p class="discipline">Plant pathology, genetics and bioinformatics</p>
-        <p class="intro">I study how crops resist disease. My work links genetic mapping and greenhouse experiments with molecular markers and image analysis to help breeders select resistant plants.</p>
-        <ul class="metrics" aria-label="Research outputs" hidden>
-          <li><a href="./"><strong id="stat-publications"></strong> papers and theses</a></li>
-          <li><a href="talks/"><strong id="stat-conferences"></strong> talks and posters</a></li>
-          <li><a href="./#citation-heading"><strong id="stat-citations"></strong> citations</a></li>
+    <div class="profile" id="home">
+      <img src="assets/profile.webp" width="96" height="96" alt="">
+      <div>
+        <h1>Gurminder Singh</h1>
+        <p>Plant pathology, genetics and bioinformatics</p>
+        <div class="links">
+          <a href="./">Publications</a>
+          <a href="talks/">Talks and posters</a>
+        </div>
+      </div>
+    </div>
+    <div class="career">
+      <section id="work">
+        <h2>Current role</h2>
+        <h3>Senior Scientist I, Syngenta Seeds</h3>
+        <p class="note">Field Crops · Durham, North Carolina · October 2026–present</p>
+        <p>I study how field crops resist nematodes. I use genetics and greenhouse trials to evaluate traits that could help breeders develop resistant varieties.</p>
+      </section>
+      <section id="experience">
+        <h2>Earlier experience</h2>
+        <ul>
+          <li><h3>Postdoctoral Researcher</h3><p class="note">North Dakota State University · 2025–2026</p>
+            <p>Studied soybean cyst nematode resistance in soybean and dry bean.</p></li>
+          <li><h3>Bioinformatics Data Scientist Intern</h3><p class="note">NDSU Agriculture Data Analytics · 2025</p>
+            <p>Built tools that helped breeders check field data and automate reports.</p></li>
         </ul>
-      </div>
-    </section>
-
-    <nav class="section-nav" aria-label="Portfolio sections">
-      <a href="#work">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
-    </nav>
-
-    <section id="work" class="cv-section" aria-labelledby="work-title">
-      <h2 id="work-title">Research focus</h2>
-      <div class="entries">
-        <article>
-          <h3>Disease resistance genetics</h3>
-          <p>I study the genes behind resistance and susceptibility in crops. In wheat, I mapped and validated <a href="publications/2026-wheat-exo70/"><i>Tsc2</i></a>, a gene that helps explain why some varieties are susceptible to tan spot.</p>
-        </article>
-        <article>
-          <h3>Molecular markers for breeding</h3>
-          <p>I develop and evaluate markers that breeders can use to select for disease resistance. This includes <a href="publications/2025-tsn1-markers/">diagnostic markers for <i>Tsn1</i></a> and assays that distinguish an absent gene from a failed test.</p>
-        </article>
-        <article>
-          <h3>Bioinformatics and image analysis</h3>
-          <p>I use R and Python to analyze genomic and phenotypic data, and computer vision to <a href="talks/2026-ai-soybean-cyst-nematode/">identify and count soybean cyst nematodes</a> in microscopy images.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="cv-section" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <div class="entries">
-        <article>
-          <p class="date">Started Oct 2025</p>
-          <h3>Postdoctoral Researcher</h3>
-          <p class="institution">North Dakota State University</p>
-          <p>Research on soybean cyst nematode resistance, dry bean genetics and rust, diagnostic markers, and image-based phenotyping.</p>
-        </article>
-        <article>
-          <p class="date">Jun 2025 – Oct 2025</p>
-          <h3>Bioinformatics Data Scientist Intern</h3>
-          <p class="institution">NDSU Agriculture Data Analytics</p>
-          <p>Built R Shiny and Python tools for breeders to check phenotypic data, automate reports and prepare datasets for analysis.</p>
-        </article>
-        <article>
-          <p class="date">Aug 2017 – May 2025</p>
-          <h3>Graduate Researcher, MS and PhD</h3>
-          <p class="institution">USDA Agricultural Research Service and North Dakota State University</p>
-          <p>Studied disease resistance in wheat and triticale through genetic mapping, marker development and functional genomics.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="cv-section" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <dl class="skills-list">
-        <div><dt>Genomics and bioinformatics</dt><dd>Genotyping by sequencing, sequence quality control, alignment, SNP and haplotype analysis, genome annotation, QTL mapping and GWAS.</dd></div>
-        <div><dt>Functional validation</dt><dd>CRISPR/Cas9, qRT-PCR, Sanger sequencing, EMS mutagenesis, TILLING, gene expression analysis and disease assays.</dd></div>
-        <div><dt>Data analysis</dt><dd>R, Python, SQL, R Shiny, visualization, quality control and reproducible reporting.</dd></div>
-        <div><dt>Breeding applications</dt><dd>KASP, PACE and FAASA assays, molecular diagnostics, and marker-assisted selection.</dd></div>
-      </dl>
-    </section>
-
-    <section id="recognition" class="cv-section" aria-labelledby="recognition-title">
-      <h2 id="recognition-title">Awards and leadership</h2>
-      <ul class="awards-list">
-        <li><span>NAPB Borlaug Scholar Award</span><span class="date">2025</span></li>
-        <li><span>Genomics for Plant Pathologists Workshop, co-organizer</span><span class="date">2025</span></li>
-        <li><span>NAPB George Washington Carver Scholar Award</span><span class="date">2024</span></li>
-        <li><span>NDSU GPB Outstanding Graduate Research Award</span><span class="date">2023, 2024</span></li>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <p>PhD and MS in Plant Pathology, North Dakota State University. My doctoral research examined tan spot susceptibility in wheat. My master’s research focused on root-lesion nematode resistance in wheat and triticale.</p>
+        <p>BS in Agriculture, Punjab Agricultural University.</p>
+      </section>
+      <details id="recognition">
+        <summary>Selected awards</summary>
+        <p>NAPB Borlaug Scholar (2025) · NAPB George Washington Carver Scholar (2024) · NDSU Outstanding Graduate Research Award (2023, 2024)</p>
+      </details>
+    </div>
+    <aside class="index-panel" id="contact" aria-labelledby="contact-title">
+      <div class="index-heading"><h2 id="contact-title">Contact and profiles</h2></div>
+      <ul>
+        <li><a href="mailto:singh.gurminder456@outlook.com">singh.gurminder456@outlook.com</a></li>
+        <li><a href="https://linkedin.com/in/singh-gurminder1/">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0000-0002-2637-7282">ORCID</a></li>
+        <li><a href="https://github.com/gurmindersingh12">GitHub</a></li>
       </ul>
-    </section>
-
-    <section id="contact" class="cv-section" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div class="contact-links">
-        <a href="mailto:singh.gurminder456@outlook.com">singh.gurminder456@outlook.com</a>
-        <div><a href="https://linkedin.com/in/singh-gurminder1/">LinkedIn</a><a href="https://github.com/gurmindersingh12">GitHub</a><a href="https://orcid.org/0000-0002-2637-7282">ORCID</a></div>
-      </div>
-    </section>
+    </aside>
   </main>
-
-  <script src="data.js?v=3"></script>
-  <script src="scripts.js"></script>
 </body>
 </html>
