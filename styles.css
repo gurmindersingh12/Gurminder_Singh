@@ -7,7 +7,3 @@
 .career summary { list-style: disclosure-closed inside; }
 .career details[open] summary { list-style-type: disclosure-open; }
 #contact li { margin: .55rem .5rem; }
-.affiliation { display: flex; align-items: center; gap: .75rem; }
-.institution-logo { width: 5.5rem; height: 2.3rem; object-fit: contain; flex: none; }
-.institution-logo.ndsu { background: #005643; padding: .3rem; }
-.institution-logo.usda, .institution-logo.pau { width: 2.6rem; }
