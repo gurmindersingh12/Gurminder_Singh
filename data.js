@@ -376,10 +376,10 @@ const publications = [
       },
       {
         title: "Standardized and rapid protocol for drought tolerance screening at seedling stage in small grain cereals and their wild relatives",
-        authors: "S Gudi, J Singh, U Gill, R Gupta",
-        journal: "<i>bioRxiv</i> preprint",
+        authors: "S Gudi, J Singh, Amandeep, CH Carlson, U Gill, R Gupta",
+        journal: "<i>Frontiers in Plant Science</i> 17, 1992605",
         year: 2026,
-        url: "https://doi.org/10.64898/2026.09.14.751556"
+        url: "https://doi.org/10.3389/fpls.2026.1992605"
       },
       {
         title: "Identification of Septoria nodorum Blotch Sensitivity Genes in Hard Winter Wheat",
