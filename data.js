@@ -910,7 +910,6 @@ const conferences = [
     title: "A Novel Recessive Locus on Pv04 Confers Resistance to Rust (<i>Uromyces appendiculatus</i>) in Black Bean",
     authors: "Gayatri Sharma, Gurminder Singh, Jose Figueroa Cerna, Juan M Osorno, Samuel Markell, Malaika Ebert, Marcial A Pastor-Corrales, Giseli Valentini, and Upinder Gill",
     firstAuthor: "Gayatri Sharma",
-    presentingAuthor: "Gayatri Sharma",
     talkId: "2026-pv04-black-bean-rust",
     series: "International Conference on Legume Genetics and Genomics (ICLGG)",
     conference: "<i>12th International Conference on Legume Genetics and Genomics (ICLGG 2026)</i>, Orlando, Florida",
