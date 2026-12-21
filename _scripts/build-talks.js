@@ -101,7 +101,7 @@ function abstractPage(group) {
     <article>
       <h1 class="citation_title">${inline(entry.title)}</h1>
       <dl>
-        <div class="authors"><dt>Authors</dt><dd>${authors.map(author => `<span class="citation_author">${author}</span>`).join(', ')}</dd></div>
+        <div class="authors"><dt>Authors</dt><dd>${authors.map(author => `<span class="citation_author">${author}</span>${entry.presentingAuthor && author === escape(entry.presentingAuthor) ? ' (presenting author)' : ''}`).join(', ')}</dd></div>
         <div class="abstract"><dt id="abstract-label">Abstract</dt><dd><p id="abstract" aria-labelledby="abstract-label">${inline(entry.abstract)}</p></dd></div>
         <div><dt>Year</dt><dd>${entry.year}</dd></div>
         <div><dt>${group.length === 1 ? 'Conference' : 'Conferences'}</dt><dd>

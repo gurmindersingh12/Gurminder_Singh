@@ -907,6 +907,19 @@ const conferences = [
     citingPapers: []
   },
   {
+    title: "A Novel Recessive Locus on Pv04 Confers Resistance to Rust (<i>Uromyces appendiculatus</i>) in Black Bean",
+    authors: "Gayatri Sharma, Gurminder Singh, Jose Figueroa Cerna, Juan M Osorno, Samuel Markell, Malaika Ebert, Marcial A Pastor-Corrales, Giseli Valentini, and Upinder Gill",
+    firstAuthor: "Gayatri Sharma",
+    presentingAuthor: "Gayatri Sharma",
+    talkId: "2026-pv04-black-bean-rust",
+    series: "International Conference on Legume Genetics and Genomics (ICLGG)",
+    conference: "<i>12th International Conference on Legume Genetics and Genomics (ICLGG 2026)</i>, Orlando, Florida",
+    year: 2026,
+    url: "https://pwd.aa.ufl.edu/iclgg/",
+    abstract: "Bean rust, caused by <i>Uromyces appendiculatus</i>, is a significant fungal disease of common bean across many production regions that can cause severe seed yield losses. Multiple race-specific resistance genes have been identified and successfully deployed. However, more than 300 races of this pathogen have been reported worldwide, highlighting its extensive virulence diversity. This underscores the need to explore novel sources of resistance, identify and characterize new resistance genes, and incorporate them into breeding programs. ‘ND Twilight’, a black bean cultivar, is resistant to predominant race 20-3 in North Dakota. Previous research conducted at the USDA-ARS in Beltsville MD identified a unique resistance pattern when ND Twilight was inoculated with multiple races, which suggested that this resistance may not be conferred by one of the ten previously mapped <i>Ur</i> genes. To investigate this, we developed a biparental mapping population derived from a cross of UI114 (susceptible) and ND Twilight (resistant) and inoculated 182 F<sub>2</sub> plants with race 20-3. The population segregated in a 1:3 ratio of resistant to susceptible plants (χ² = 1.64, p = 0.19), suggesting that resistance is controlled by a single recessive gene. Bulked segregant analysis (BSA) using the genomic DNA sequencing data from resistant and susceptible bulks revealed a major quantitative trait locus (QTL) on chromosome Pv04, spanning 5,820-6,278,511 bp (approximately 6.27 Mb). To further validate the QTL, Kompetitive Allele Specific PCR (KASP) markers were developed from single nucleotide polymorphisms within the region and genotyped on an additional independent set of 202 F<sub>2</sub> plants. Marker genotypes and phenotypic rust scores showed cosegregation across a 6.4-cM region on Pv04, providing independent validation of the identified locus. To our knowledge, the identified region represents the first recessive rust resistance locus in common bean.",
+    citingPapers: []
+  },
+  {
   title: "Artificial intelligence (AI)-based detection and quantification of soybean cyst nematode",
   authors: "<u><strong>Singh G</strong></u>, Omotosho JP, Roy S, Kumar V, Poudel D, Dhami DS, Simkhada K, Plaisance A, Heilman-Morales AM, and Yan G",
   talkId: "2026-ai-soybean-cyst-nematode",
