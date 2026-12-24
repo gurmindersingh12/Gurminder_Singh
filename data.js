@@ -19,7 +19,15 @@ const publications = [
     year: 2026,
     url: "https://www.nature.com/articles/s41467-026-77720-9",
     abstract: "<strong>Abstract:</strong> Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene <i>Tsc2</i> through positional cloning, mutagenesis, and transgenic complementation. <i>Tsc2</i> encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in <i>Tsc2</i> occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of <i>Tsc2</i> through conventional breeding using a diagnostic marker or disruption of <i>Tsc2</i> by gene editing can be used to improve tan spot resistance in wheat.",
-    citingPapers: []
+    citingPapers: [
+      {
+        title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
+        authors: "P Kumari",
+        journal: "<i>PhD dissertation, North Dakota State University</i>",
+        year: 2026,
+        url: ""
+      }
+    ]
   },
   {
     id: "2026-timstein",
@@ -64,6 +72,13 @@ const publications = [
     url: "https://en.bio-protocol.org/en/bpdetail?id=5633&type=0",
     abstract: "<strong>Abstract:</strong> In wheat and other crops, some genes display presence/absence variation, and it is occasionally beneficial to select for the absent allele to remove a functional gene. However, current high-throughput genotyping methods used to detect the absence of genes tend to be inconsistent and inconclusive. Kompetitive allele-specific PCR (KASP) and PCR allele competitive extension (PACE) are two well-established methods for allele-specific polymerase chain reaction (AS-PCR) assays, each using fluorescence resonance energy transfer (FRET) to generate a signal for each allele, typically targeting biallelic single-nucleotide polymorphisms. KASP and PACE methods are more difficult to apply to alleles with presence/absence variation because the lack of amplification of the absent allele is indistinguishable from a failed PCR. Here, we present a multiplex fluorescence-based absent allele–specific amplification (FAASA) method using the PACE marker system (compatible with KASP markers) to detect the absence of one particular or all alleles of a target sequence using a primer mix consisting of one target-specific primer pair (TSP) and a second primer set specific to a highly conserved endogenous gene known as a core gene–specific primer pair (CGSP). The forward primer of each pair is tagged with a 5′ terminal tail complementary to dye-labeled oligonucleotides in commercially available FRET cassettes. Lines that amplify only the core gene do not carry the target, while lines that amplify both the core gene and the target carry alleles of both the core gene and the target. The inclusion of the CGSPs allows researchers to confidently distinguish lines with absent alleles of the target from lines with failed PCR reactions, which can happen due to various reasons, including inadequate DNA quality or quantity.",
     citingPapers: [
+      {
+        title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
+        authors: "P Kumari",
+        journal: "<i>PhD dissertation, North Dakota State University</i>",
+        year: 2026,
+        url: ""
+      },
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
         authors: "G Singh, KLD Running, Z Zhang, S Seneviratne, K Acharya, TM Roth, AR Peters Haugrud, A Szabo-Hever, P Kumari, PE McClean, Z Liu, S Yang, JD Faris",
@@ -421,6 +436,13 @@ const publications = [
     url: "https://onlinelibrary.wiley.com/doi/abs/10.1111/tpj.16879",
     abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB), caused by <i>Parastagonospora nodorum</i>, is a disease of durum and common wheat initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by specific wheat genes. The wheat gene <i>Snn1</i> was previously cloned, and it encodes a wall-associated kinase that directly interacts with the NE SnTox1 leading to programmed cell death and ultimately the development of SNB. Here, sequence analysis of <i>Snn1</i> from 114 accessions including diploid, tetraploid, and hexaploid wheat species revealed that some wheat lines possess two copies of <i>Snn1</i> (designated <i>Snn1-B1</i> and <i>Snn1-B2</i>) approximately 120 kb apart. <i>Snn1-B2</i> evolved relatively recently as a paralog of <i>Snn1-B1</i>, and both genes have undergone diversifying selection. Three point mutations associated with the formation of the first SnTox1-sensitive <i>Snn1-B1</i> allele from a primitive wild wheat were identified. Four subsequent and independent SNPs, three in <i>Snn1-B1</i> and one in <i>Snn1-B2</i>, converted the sensitive alleles to insensitive forms. Protein modeling indicated these four mutations could abolish Snn1–SnTox1 compatibility either through destabilization of the Snn1 protein or direct disruption of the protein–protein interaction. A high-throughput marker was developed for the absent allele of <i>Snn1</i>, and it was 100% accurate at predicting SnTox1-insensitive lines in both durum and spring wheat. Results of this study increase our understanding of the evolution, diversity, and function of <i>Snn1-B1</i> and <i>Snn1-B2</i> genes and will be useful for marker-assisted elimination of these genes for better host resistance.",
     citingPapers: [
+      {
+        title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
+        authors: "P Kumari",
+        journal: "<i>PhD dissertation, North Dakota State University</i>",
+        year: 2026,
+        url: ""
+      },
       {
         title: "Differential genetic resistance identified in <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i>-wheat pathosystems",
         authors: "HTT Phan, E Furuki, F Kamphuis, K Rybak, L Lenzo, CF Cupitt, K Marathamuthu, PT See",
