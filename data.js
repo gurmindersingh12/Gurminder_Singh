@@ -25,7 +25,7 @@ const publications = [
         authors: "P Kumari",
         journal: "<i>PhD dissertation, North Dakota State University</i>",
         year: 2026,
-        url: ""
+        url: "https://doi.org/10.13140/RG.2.2.31566.29761"
       }
     ]
   },
@@ -77,7 +77,7 @@ const publications = [
         authors: "P Kumari",
         journal: "<i>PhD dissertation, North Dakota State University</i>",
         year: 2026,
-        url: ""
+        url: "https://doi.org/10.13140/RG.2.2.31566.29761"
       },
       {
         title: "The hijacking of a wheat <i>Exo70</i>-like protein by a fungal pathogen triggers disease",
@@ -441,7 +441,7 @@ const publications = [
         authors: "P Kumari",
         journal: "<i>PhD dissertation, North Dakota State University</i>",
         year: 2026,
-        url: ""
+        url: "https://doi.org/10.13140/RG.2.2.31566.29761"
       },
       {
         title: "Differential genetic resistance identified in <i>Parastagonospora nodorum</i> and <i>Pyrenophora tritici-repentis</i>-wheat pathosystems",
