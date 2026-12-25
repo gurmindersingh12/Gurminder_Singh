@@ -1,5 +1,16 @@
 const publications = [
   {
+    "id": "2026-ft-b1-spring-wheat",
+    "page": "publications/2026-ft-b1-spring-wheat/",
+    "title": "Identification of pleiotropic yield-associated QTLs and development of a diagnostic marker for the FT-B1 gene in hard red spring wheat",
+    "authors": "P Kumari, AR Peters Haugrud, Q Zhang, K Acharya, S Seneviratne, <u><strong>G Singh</strong></u>, SS Xu, AJ Green, JD Faris",
+    "journal": "<i>Research Square</i> preprint",
+    "year": 2026,
+    "url": "https://www.researchsquare.com/article/rs-11556393/v1",
+    "abstract": "<strong>Abstract:</strong> Wheat (Triticum aestivum L.) feeds over 40% of the global population, and improving grain yield under variable environments remains a critical breeding objective. In spring wheat-growing regions, breeding for early heading is an effective strategy for avoiding yield loss caused by terminal seasonal stress, such as frost damage. Earliness is genetically controlled by interactions among genes that control vernalization, photoperiod, and earliness per se. To investigate the genetic basis of earliness, we evaluated a bi-parental population derived from a cross between hard red spring wheat (HRSW) varieties Faller (mid- to late-heading) and Jianquing-5 (JQ5, extremely early heading). We also evaluated 11 traits associated with yield components and kernel morphology. Most of the variation in JQ5 for earliness was governed by the FT-B1 locus on chromosome 7B, and sequence analysis revealed that it carried the rare allele known as HopeFT-B1. A robust high-throughput diagnostic marker was developed and validated using a set of 10 near-isogenic lines and 92 lines from a diverse HRSW panel. Additionally, QTL associated with yield components, kernel morphology, grain filling duration, and plant height were identified. Among these, three novel QTLs with pleiotropic effects on two or more traits were detected on chromosomes 5A, 6A, and 7A. The genetic loci identified in this study, particularly those influencing multiple yield traits, provide future opportunities for dissecting the genetic basis of these traits, and the diagnostic marker will prove a robust tool for breeders to enable rapid germplasm screening and marker-assisted selection for earliness.",
+    "citingPapers": []
+  },
+  {
     id: "2026-dry-bean-scn",
     page: "publications/2026-dry-bean-scn/",
     title: "Genomic Regions Associated with Resistance to Soybean Cyst Nematode (<i>Heterodera glycines</i>) Population HG Type 1.2.5.7 in Dry Beans (<i>Phaseolus vulgaris</i>)",
@@ -20,6 +31,13 @@ const publications = [
     url: "https://www.nature.com/articles/s41467-026-77720-9",
     abstract: "<strong>Abstract:</strong> Tan spot is an economically important fungal disease of wheat that occurs globally. In this necrotrophic pathosystem, pathogen effectors are recognized by wheat genes in an inverse gene-for-gene manner, leading to the hijacking of host defense mechanisms and ultimately disease susceptibility. Here, we identified the tan spot susceptibility gene <i>Tsc2</i> through positional cloning, mutagenesis, and transgenic complementation. <i>Tsc2</i> encodes a diverged form of the exocyst subunit Exo70FX15 that localizes to the nucleus and cytoplasm and does not interact directly with the fungal effector. A 21‑nucleotide deletion in <i>Tsc2</i> occurred in durum wheat more than a century ago and subsequently spread to common wheat through breeding practices, which allowed recognition of the pathogen effector and subsequent hijacking of the host immune system. We demonstrate that elimination of <i>Tsc2</i> through conventional breeding using a diagnostic marker or disruption of <i>Tsc2</i> by gene editing can be used to improve tan spot resistance in wheat.",
     citingPapers: [
+      {
+        "title": "Identification of pleiotropic yield-associated QTLs and development of a diagnostic marker for the FT-B1 gene in hard red spring wheat",
+        "authors": "P Kumari, AR Peters Haugrud, Q Zhang, K Acharya, S Seneviratne, G Singh, SS Xu, AJ Green, JD Faris",
+        "journal": "<i>Research Square</i> preprint",
+        "year": 2026,
+        "url": "https://www.researchsquare.com/article/rs-11556393/v1"
+      },
       {
         title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
         authors: "P Kumari",
@@ -72,6 +90,13 @@ const publications = [
     url: "https://en.bio-protocol.org/en/bpdetail?id=5633&type=0",
     abstract: "<strong>Abstract:</strong> In wheat and other crops, some genes display presence/absence variation, and it is occasionally beneficial to select for the absent allele to remove a functional gene. However, current high-throughput genotyping methods used to detect the absence of genes tend to be inconsistent and inconclusive. Kompetitive allele-specific PCR (KASP) and PCR allele competitive extension (PACE) are two well-established methods for allele-specific polymerase chain reaction (AS-PCR) assays, each using fluorescence resonance energy transfer (FRET) to generate a signal for each allele, typically targeting biallelic single-nucleotide polymorphisms. KASP and PACE methods are more difficult to apply to alleles with presence/absence variation because the lack of amplification of the absent allele is indistinguishable from a failed PCR. Here, we present a multiplex fluorescence-based absent allele–specific amplification (FAASA) method using the PACE marker system (compatible with KASP markers) to detect the absence of one particular or all alleles of a target sequence using a primer mix consisting of one target-specific primer pair (TSP) and a second primer set specific to a highly conserved endogenous gene known as a core gene–specific primer pair (CGSP). The forward primer of each pair is tagged with a 5′ terminal tail complementary to dye-labeled oligonucleotides in commercially available FRET cassettes. Lines that amplify only the core gene do not carry the target, while lines that amplify both the core gene and the target carry alleles of both the core gene and the target. The inclusion of the CGSPs allows researchers to confidently distinguish lines with absent alleles of the target from lines with failed PCR reactions, which can happen due to various reasons, including inadequate DNA quality or quantity.",
     citingPapers: [
+      {
+        "title": "Identification of pleiotropic yield-associated QTLs and development of a diagnostic marker for the FT-B1 gene in hard red spring wheat",
+        "authors": "P Kumari, AR Peters Haugrud, Q Zhang, K Acharya, S Seneviratne, G Singh, SS Xu, AJ Green, JD Faris",
+        "journal": "<i>Research Square</i> preprint",
+        "year": 2026,
+        "url": "https://www.researchsquare.com/article/rs-11556393/v1"
+      },
       {
         title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
         authors: "P Kumari",
@@ -436,6 +461,13 @@ const publications = [
     url: "https://onlinelibrary.wiley.com/doi/abs/10.1111/tpj.16879",
     abstract: "<strong>Abstract:</strong> Septoria nodorum blotch (SNB), caused by <i>Parastagonospora nodorum</i>, is a disease of durum and common wheat initiated by the recognition of pathogen-produced necrotrophic effectors (NEs) by specific wheat genes. The wheat gene <i>Snn1</i> was previously cloned, and it encodes a wall-associated kinase that directly interacts with the NE SnTox1 leading to programmed cell death and ultimately the development of SNB. Here, sequence analysis of <i>Snn1</i> from 114 accessions including diploid, tetraploid, and hexaploid wheat species revealed that some wheat lines possess two copies of <i>Snn1</i> (designated <i>Snn1-B1</i> and <i>Snn1-B2</i>) approximately 120 kb apart. <i>Snn1-B2</i> evolved relatively recently as a paralog of <i>Snn1-B1</i>, and both genes have undergone diversifying selection. Three point mutations associated with the formation of the first SnTox1-sensitive <i>Snn1-B1</i> allele from a primitive wild wheat were identified. Four subsequent and independent SNPs, three in <i>Snn1-B1</i> and one in <i>Snn1-B2</i>, converted the sensitive alleles to insensitive forms. Protein modeling indicated these four mutations could abolish Snn1–SnTox1 compatibility either through destabilization of the Snn1 protein or direct disruption of the protein–protein interaction. A high-throughput marker was developed for the absent allele of <i>Snn1</i>, and it was 100% accurate at predicting SnTox1-insensitive lines in both durum and spring wheat. Results of this study increase our understanding of the evolution, diversity, and function of <i>Snn1-B1</i> and <i>Snn1-B2</i> genes and will be useful for marker-assisted elimination of these genes for better host resistance.",
     citingPapers: [
+      {
+        "title": "Identification of pleiotropic yield-associated QTLs and development of a diagnostic marker for the FT-B1 gene in hard red spring wheat",
+        "authors": "P Kumari, AR Peters Haugrud, Q Zhang, K Acharya, S Seneviratne, G Singh, SS Xu, AJ Green, JD Faris",
+        "journal": "<i>Research Square</i> preprint",
+        "year": 2026,
+        "url": "https://www.researchsquare.com/article/rs-11556393/v1"
+      },
       {
         title: "Genetic Analysis of Yield Component Traits and UAV-Based High Throughput Phenotyping of Bacterial Leaf Streak Resistance in Hard Red Spring Wheat",
         authors: "P Kumari",
